@@ -19,6 +19,7 @@ def digitar_palavra(g, p):
         g.tap('[data-passo="1"]')
     assert g.inner_text('#pista p >> nth=0') == p['p'], p
     for ch, j in zip(p['r'], range(20)):
+        if tela(g) != 'jogo' or not g.locator('.lampadas i:not(.on)').count(): return   # um cruzamento já terminou a fase
         l, k = (p['l'] + j, p['k']) if p['d'] == 'V' else (p['l'], p['k'] + j)
         casa = g.locator(f'.casa[data-i="{g.evaluate("""([f,l,k])=>{const t=new CL.Tabuleiro(f);return t.mapa[l+','+k]}""", [FASE[0], l, k])}"]')
         if 'firme' in casa.get_attribute('class'): continue
@@ -42,8 +43,8 @@ with sync_playwright() as pw:
         g.on('request', lambda r: r.url.startswith('http') and erros.append('rede: ' + r.url)); g.goto(url); g.wait_for_timeout(300); return g
     c = abrir(); g = pagina(c); foto(g, '01-inicio')
     ok(tela(g) == 'inicio', 'abre sem internet na tela inicial')
-    g.tap('#cont'); ok(g.locator('.painel .ajuda').count() == 1, 'primeira partida mostra como jogar'); foto(g, '02-ajuda'); g.tap('.painel [data-fechar]')
-    f = g.evaluate("CL.conteudo.achar('m1c1f1').fase"); FASE[0] = f; p0 = f['palavras'][0]
+    g.tap('#cont'); ok(g.locator('.op-nivel').count() == 3, 'primeira partida pergunta a dificuldade'); foto(g, '02a-nivel'); g.tap('.op-nivel[data-n="1"]'); ok(g.locator('.painel .ajuda').count() == 1, 'depois mostra como jogar'); foto(g, '02-ajuda'); g.tap('.painel [data-fechar]')
+    f = g.evaluate("CL.conteudo.achar('n1c1f1').fase"); FASE[0] = f; p0 = f['palavras'][0]
     digitar_palavra(g, dict(p0, r='X' * len(p0['r']))); ok('ruim' in g.get_attribute('#aviso', 'class'), 'resposta errada avisa')
     foto(g, '03-erro')
     g.tap('.tc[data-k="<"]'); ok(g.locator('.casa.rasc').count() == len(p0['r']) - 1, 'apagar tira a última letra')
@@ -52,11 +53,11 @@ with sync_playwright() as pw:
     digitar_palavra(g, p0); ok(g.locator('.lampadas .on').count() == 1, 'resposta certa acende a palavra')
     g.wait_for_timeout(800)
     sel = g.locator('.casa.sel').count(); ok(sel >= 3, 'palavra selecionada fica destacada')
-    vaga = g.locator('.casa.sel:not(.firme)').first.get_attribute('data-i'); g.tap(f'.casa[data-i="{vaga}"]'); g.tap('.tc[data-k="W"]'); antes = g.evaluate("JSON.stringify(CL.jogador.d.partidas['m1c1f1'])"); foto(g, '04-jogo')
+    vaga = g.locator('.casa.sel:not(.firme)').first.get_attribute('data-i'); g.tap(f'.casa[data-i="{vaga}"]'); g.tap('.tc[data-k="W"]'); antes = g.evaluate("JSON.stringify(CL.jogador.d.partidas['n1c1f1'])"); foto(g, '04-jogo')
     # fecha o "aplicativo" de repente e reabre
     c.close(); c = abrir(); g = pagina(c)
     ok('Continuar' in g.inner_text('#cont'), 'reabriu com Continuar'); g.tap('#cont'); g.wait_for_timeout(200)
-    ok(g.evaluate("JSON.stringify(CL.jogador.d.partidas['m1c1f1'])") == antes and g.locator('.casa.rasc').count() == 1, 'volta exatamente de onde parou')
+    ok(g.evaluate("JSON.stringify(CL.jogador.d.partidas['n1c1f1'])") == antes and g.locator('.casa.rasc').count() == 1, 'volta exatamente de onde parou')
     # dicas
     g.tap('#dica'); foto(g, '05-dicas'); g.tap('[data-d=letra]'); foto(g, '06-confirma'); ok(moedas(g) == 100, 'não cobra antes de confirmar'); g.tap('.painel [data-fechar] >> nth=-1'); ok(moedas(g) == 100, 'cancelar não cobra')
     g.tap('#dica'); g.tap('[data-d=letra]'); firmes = g.locator('.casa.firme').count(); g.tap('#sim'); g.wait_for_timeout(100)
@@ -70,14 +71,19 @@ with sync_playwright() as pw:
         g.tap('#dica'); g.wait_for_timeout(350); g.tap('[data-d=resolver]', force=True); ok(moedas(g) == 30 and g.locator('#sim').count() == 0, 'sem saldo: não vende'); g.tap('.painel [data-fechar] >> nth=-1')
     resolver_fase(g, f); ok(tela(g) == 'vitoria', 'fase concluída abre a vitória'); g.wait_for_timeout(1000); foto(g, '08-vitoria')
     ok(moedas(g) == 30 + g.evaluate("CL.jogador.d.historico.reduce((s,x)=>s+x.n,0)"), 'moedas somam com o histórico'); ok(g.locator('.fichas i').all_inner_texts() == list(f['secreta']['r']), 'mostra a palavra secreta')
-    g.tap('#prox'); ok(g.evaluate("CL.jogador.d.atual") == 'm1c1f2', 'próxima fase abre a 2')
+    g.tap('#prox'); ok(g.evaluate("CL.jogador.d.atual") == 'n1c1f2', 'próxima fase abre a 2')
     # secreta antecipada, digitando na bandeja
-    f = g.evaluate("CL.conteudo.achar('m1c1f2').fase"); g.tap('[data-sec]'); [g.tap(f'.tc[data-k="{x}"]') for x in f['secreta']['r']]; g.wait_for_timeout(100)
+    f = g.evaluate("CL.conteudo.achar('n1c1f2').fase"); g.tap('[data-sec]'); [g.tap(f'.tc[data-k="{x}"]') for x in f['secreta']['r']]; g.wait_for_timeout(100)
     ok('pronta' in g.get_attribute('[data-sec]', 'class') and g.locator('.casa.firme').count() == len(f['secreta']['r']), 'secreta adivinhada acende na grade'); foto(g, '09-secreta')
     resolver_fase(g, f); ok('Secreta adivinhada antes' in g.inner_text('.ganhos'), 'bônus da secreta')
-    ok(g.locator('.abriu').count() == 0, 'capítulo 2 ainda fechado'); g.tap('#sair'); ok(tela(g) == 'mapa', 'volta ao mapa'); ok(g.locator('[data-f=m1c2f1]').is_disabled(), 'fase bloqueada não abre')
-    g.tap('[data-f=m1c1f3]'); f = g.evaluate("CL.conteudo.achar('m1c1f3').fase"); resolver_fase(g, f); g.wait_for_timeout(700); ok('Matas e jardins' in g.inner_text('.abriu'), 'terceira fase abre o capítulo 2'); foto(g, '10-desbloqueio'); g.tap('#sair'); ok(g.locator('[data-f=m1c2f1]').is_enabled(), 'capítulo 2 liberado no mapa')
+    ok(g.locator('.abriu').count() == 0, 'capítulo 2 ainda fechado'); g.tap('#sair'); ok(tela(g) == 'mapa', 'volta ao mapa'); ok(g.locator('[data-f=n1c2f1]').is_disabled(), 'fase bloqueada não abre')
+    g.tap('[data-f=n1c1f3]'); f = g.evaluate("CL.conteudo.achar('n1c1f3').fase"); resolver_fase(g, f); g.wait_for_timeout(700); ok('Mentes curiosas' in g.inner_text('.abriu'), 'terceira fase abre o capítulo 2'); foto(g, '10-desbloqueio'); g.tap('#sair'); ok(g.locator('[data-f=n1c2f1]').is_enabled(), 'capítulo 2 liberado no mapa')
     g.evaluate("CL.ui.ir('mapa',{mundo:0})"); foto(g, '11-mapa'); g.tap('[data-m="1"]'); ok('Conclua mais' in g.inner_text('.trava'), 'mundo 2 mostra a condição'); foto(g, '12-mundo2'); g.tap('[data-m="2"]'); foto(g, '13-mundo3')
+    # níveis
+    g.evaluate("CL.ui.ir('mapa',{mundo:0})"); g.tap('#nv'); g.tap('.op-nivel[data-n="3"]'); ok('Difícil' in g.inner_text('#nv'), 'mapa troca a dificuldade')
+    g.tap('[data-f=n1c1f4]'); f = g.evaluate("CL.conteudo.achar('n1c1f4').fase"); ok(g.inner_text('#pista p >> nth=0') == f['palavras'][0]['m'], 'difícil usa a pista esperta'); foto(g, '13a-dificil')
+    g.tap('#dica'); g.wait_for_timeout(300); ok(g.locator('[data-d=letra] strong').inner_text() == '20' and 'Difícil' in g.inner_text('[data-d=extra]'), 'difícil: dica em dobro, sem pista extra'); foto(g, '13b-dicas-dificil')
+    g.tap('#mudaN'); g.tap('.op-nivel[data-n="1"]'); ok(g.inner_text('#pista p >> nth=0') == f['palavras'][0]['p'], 'trocar no meio da fase muda a pista')
     # diário
     g.evaluate("CL.ui.ir('diario')"); foto(g, '14-diario'); g.tap('#jogarD'); f = g.evaluate("CL.diario.gerar(CL.jogador.hoje())"); foto(g, '15-diario-jogo'); resolver_fase(g, f)
     ok('Desafio do dia' in g.inner_text('.ganhos'), 'diário paga'); m = moedas(g); g.tap('#sair'); ok(tela(g) == 'inicio' and 'Feito' in g.inner_text('[data-ir=diario]'), 'início mostra diário feito'); g.tap('[data-ir=diario]'); ok(g.locator('#jogarD').count() == 0, 'diário não paga de novo'); foto(g, '16-diario-feito')
@@ -87,11 +93,11 @@ with sync_playwright() as pw:
     for b in ('aj', 'cr', 'pv'): g.tap('#' + b); ok(g.locator('.painel').is_visible(), 'abre ' + b); g.tap('.painel [data-fechar] >> nth=-1')
     c.close(); c = abrir(); g = pagina(c); ok(moedas(g) == m, 'moedas mantidas após reabrir'); ok(g.evaluate("[CL.jogador.d.cfg.som,CL.jogador.d.cfg.musica,CL.jogador.d.cfg.vibra].join()") == 'false,false,false', 'ajustes mantidos')
     # botão Voltar do Android
-    g.evaluate("window.__s=0;window.CruzalumeNativo={sair(){window.__s++}}"); g.tap('[data-ir=mapa] >> nth=0'); g.tap('[data-f=m1c2f1]'); g.tap('#dica')
+    g.evaluate("window.__s=0;window.CruzalumeNativo={sair(){window.__s++}}"); g.tap('[data-ir=mapa] >> nth=0'); g.tap('[data-f=n1c2f1]'); g.tap('#dica')
     g.evaluate("voltarAndroid()"); ok(tela(g) == 'jogo' and not g.locator('.painel').count(), 'Voltar fecha o painel'); g.evaluate("voltarAndroid()"); ok(tela(g) == 'mapa', 'Voltar sai da fase'); g.evaluate("voltarAndroid()"); ok(tela(g) == 'inicio', 'Voltar vai ao início'); g.evaluate("voltarAndroid()"); ok(g.evaluate('__s') == 1, 'Voltar no início sai do app')
     g.evaluate("CL.ui.ir('ajustes')"); g.tap('#ap'); g.tap('#sim'); ok(moedas(g) == 100 and g.evaluate('CL.jogador.feitasTotal()') == 0, 'apagar progresso')
     # todas as telas e as 75 fases em vários tamanhos
-    g.evaluate("CL.jogador.d.visto.ajuda=1"); ruim = []; menor = 99; teclas = 99
+    g.evaluate("CL.jogador.d.visto.ajuda=1;CL.jogador.d.visto.nivel=1"); ruim = []; menor = 99; teclas = 99
     for w, h in ((320, 568), (360, 640), (360, 740), (412, 915), (600, 960), (800, 1280)):
         g.set_viewport_size({'width': w, 'height': h})
         for nome in ('inicio', 'mapa', 'diario', 'premios', 'ajustes'):
@@ -100,10 +106,10 @@ with sync_playwright() as pw:
             if v: ruim.append((w, h, nome, v[:3]))
         r = g.evaluate("""async()=>{const o=[];let m=99,tk=99;const nx=()=>new Promise(q=>setTimeout(q,0));for(const id of CL.conteudo.ordem){CL.ui.ir('jogo',{id});await nx();const p=document.querySelector('.palco').getBoundingClientRect(),q=document.querySelector('.grade').getBoundingClientRect(),k=document.querySelector('.teclado').getBoundingClientRect();
           const cs=[...document.querySelectorAll('.casa')].map(e=>e.getBoundingClientRect());m=Math.min(m,...cs.map(c=>Math.min(c.width,c.height)));tk=Math.min(tk,document.querySelector('.tc').getBoundingClientRect().height);
-          if(q.top<p.top-1||q.bottom>p.bottom+1||q.left<p.left||q.right>p.right||k.bottom>innerHeight+1||cs.some(c=>Math.abs(c.width-c.height)>1.5))o.push(id);const s=document.querySelector('.secreta div');if(s.getBoundingClientRect().right>document.querySelector('.secreta').getBoundingClientRect().right)o.push(id+' secreta'); const pi=document.querySelector('#pista');for(const p of CL.conteudo.achar(id).fase.palavras){const d=document.createElement('p');d.textContent=p.p;pi.lastElementChild.replaceWith(d);if(pi.scrollHeight>pi.parentNode.clientHeight)o.push(p.r+' pista')}} return [o,m,tk]}""")
+          if(q.top<p.top-1||q.bottom>p.bottom+1||q.left<p.left||q.right>p.right||k.bottom>innerHeight+1||cs.some(c=>Math.abs(c.width-c.height)>1.5))o.push(id);const s=document.querySelector('.secreta div');if(s.getBoundingClientRect().right>document.querySelector('.secreta').getBoundingClientRect().right)o.push(id+' secreta'); const pi=document.querySelector('#pista');for(const p of CL.conteudo.achar(id).fase.palavras.flatMap(p=>[p,{r:p.r+' esperta',p:p.m}])){const d=document.createElement('p');d.textContent=p.p;pi.lastElementChild.replaceWith(d);CL.ajustarPista();if(pi.scrollHeight>pi.parentNode.clientHeight)o.push(p.r+' pista')}} return [o,m,tk]}""")
         print(f'      {w}x{h}: menor casa {r[1]:.0f}px, tecla {r[2]:.0f}px'); r[0] and ruim.append((w, h, r[0][:5]))
     ok(not ruim, 'telas e 75 fases cabem em 6 tamanhos ' + str(ruim or ''))
     if FOTOS:
-        g.set_viewport_size({'width': 360, 'height': 640}); g.evaluate("CL.ui.ir('jogo',{id:'m3c5f3'})"); foto(g, '19-pequena'); g.evaluate("CL.ui.ir('jogo',{id:'m2c4f5'})"); foto(g, '20-ceu'); g.evaluate("CL.ui.ir('inicio')"); foto(g, '21-inicio-pequeno')
+        g.set_viewport_size({'width': 360, 'height': 640}); g.evaluate("CL.ui.ir('jogo',{id:'n3c5f3'})"); foto(g, '19-pequena'); g.evaluate("CL.ui.ir('jogo',{id:'n2c4f5'})"); foto(g, '20-ceu'); g.evaluate("CL.ui.ir('inicio')"); foto(g, '21-inicio-pequeno')
     c.close()
 print(f'\n{n} verificações, {len(erros)} problema(s)'); [print(' -', e) for e in erros]; sys.exit(bool(erros))

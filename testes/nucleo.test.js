@@ -1,7 +1,7 @@
 /* node --test testes/nucleo.test.js   (não precisa instalar nada) */
 const { test } = require('node:test'), a = require('node:assert/strict'), path = require('path');
 const CL = require('../ferramentas/base');
-['m1', 'm2', 'm3', 'diario'].forEach((f) => require(path.join('..', 'jogo', 'conteudo', f + '.js')));
+['n1', 'n2', 'n3', 'diario'].forEach((f) => require(path.join('..', 'jogo', 'conteudo', f + '.js')));
 const T = CL.texto, todas = CL.conteudo.ordem.map((id) => CL.conteudo.achar(id).fase);
 const disco = () => { const m = {}; return { m, ler: (k) => m[k] || null, gravar: (k, v) => { m[k] = v; return true; } }; };
 const jog = (d, hoje) => new CL.Jogador(new CL.Cofre(d || disco()), hoje || (() => '2026-12-21'));
@@ -14,7 +14,8 @@ test('acentuação: aceita sem acento, recusa acento errado', () => {
 });
 test('conteúdo: 3 mundos, 5 capítulos, 5 fases, sem resposta nem pista repetida', () => {
   a.equal(CL.conteudo.mundos.length, 3); CL.conteudo.mundos.forEach((m) => { a.equal(m.capitulos.length, 5); m.capitulos.forEach((c) => a.equal(c.fases.length, 5)); });
-  const r = todas.flatMap((f) => f.palavras.map((p) => p.r)), p = todas.flatMap((f) => f.palavras.map((x) => x.p));
+  const r = todas.flatMap((f) => f.palavras.map((p) => p.r)), p = todas.flatMap((f) => f.palavras.flatMap((x) => [x.p, x.m]));
+  todas.forEach((f) => f.palavras.forEach((x) => a.ok(x.p && x.x && x.m && x.c, x.r)));
   a.equal(new Set(r).size, r.length); a.equal(new Set(p).size, p.length);
 });
 test('as 75 grades: letras coerentes, tudo conectado, sem palavras acidentais, secreta correta', () => {
@@ -66,9 +67,9 @@ test('prêmio não é pago duas vezes', () => {
 });
 test('desbloqueio de capítulos e mundos', () => {
   const J = jog(), jogar = (id) => { const t = new CL.Tabuleiro(CL.conteudo.achar(id).fase); resolver(t); return J.concluir(t); };
-  a.ok(J.capituloAberto(0, 0)); a.ok(!J.capituloAberto(0, 1)); a.ok(!J.mundoAberto(1)); jogar('m1c1f1'); jogar('m1c1f2'); a.ok(!J.capituloAberto(0, 1));
-  a.deepEqual(jogar('m1c1f3').abertos, ['m1c2']); let r;
-  for (const id of CL.conteudo.ordem.slice(3, 15)) r = jogar(id); a.ok(J.mundoAberto(1)); a.deepEqual(r.abertos, ['m2', 'm2c1']); a.ok(!J.capituloAberto(1, 1)); a.ok(!J.mundoAberto(2));
+  a.ok(J.capituloAberto(0, 0)); a.ok(!J.capituloAberto(0, 1)); a.ok(!J.mundoAberto(1)); jogar('n1c1f1'); jogar('n1c1f2'); a.ok(!J.capituloAberto(0, 1));
+  a.deepEqual(jogar('n1c1f3').abertos, ['n1c2']); let r;
+  for (const id of CL.conteudo.ordem.slice(3, 15)) r = jogar(id); a.ok(J.mundoAberto(1)); a.deepEqual(r.abertos, ['n2', 'n2c1']); a.ok(!J.capituloAberto(1, 1)); a.ok(!J.mundoAberto(2));
   a.ok(J.d.historico.some((h) => h.m === 'capitulo'));
   for (const id of CL.conteudo.ordem.slice(15)) jogar(id); a.equal(J.feitasTotal(), 75); a.equal(J.proxima(null), null); a.equal(J.faseContinuar(), null); a.equal(J.d.historico.length, CL.config.historicoMax);
 });
@@ -93,5 +94,24 @@ test('desafio diário: dois anos de tabuleiros válidos, iguais no mesmo dia', (
 test('desafio diário paga uma vez e partida velha é descartada', () => {
   const J = jog(), f = CL.diario.gerar('2026-12-21'); const go = () => { const t = new CL.Tabuleiro(f); resolver(t); return J.concluir(t); };
   a.ok(go().itens.some((x) => x.m === 'diario')); a.equal(go().total, 0); a.ok(J.diarioFeito()); a.equal(J.d.atual, null); J.d.partidas['d2026-12-20'] = {}; J.limparDiariosVelhos(); a.ok(!J.d.partidas['d2026-12-20']);
+});
+test('temas variados: nenhum capítulo tem menos de 3 categorias nem repete a categoria em fases seguidas demais', () => {
+  CL.conteudo.mundos.forEach((m) => m.capitulos.forEach((c) => { const cat = c.fases.map((f) => f.palavras[0].c); a.ok(new Set(cat).size >= 3, c.nome + ': ' + cat); }));
+  a.ok(todas.filter((f) => f.palavras[0].c === 'Animais').length <= 1);
+});
+test('níveis: pista muda, difícil não vende pista extra, dica custa o dobro', () => {
+  const J = jog(), t = new CL.Tabuleiro(todas[0], null, 1), p = t.palavras[0], o = todas[0].palavras[0];
+  a.equal(t.pista(p), o.p); a.equal(t.pistaExtra(p), o.x); t.mudarNivel(2); a.equal(t.pista(p), o.m); a.equal(t.pistaExtra(p), o.p); t.mudarNivel(3); a.equal(t.pista(p), o.m); a.equal(t.abrirExtra(), false);
+  a.equal(J.custo('letra', 2), 10); a.equal(J.custo('letra', 3), 20);
+  const u = new CL.Tabuleiro(todas[0], t.salvar(), 2); a.equal(u.nivel, 3); a.equal(u.menor, 1, 'prêmio segue o nível mais fácil usado');
+});
+test('níveis: rejogar mais difícil paga só a diferença, mais fácil não paga', () => {
+  const J = jog(), go = (n) => { const t = new CL.Tabuleiro(todas[0], null, n); resolver(t); const r = J.concluir(t).itens.find((x) => x.m === 'fase'); return r ? r.n : 0; };
+  a.equal(go(1), 20); a.equal(go(3), 30); a.equal(go(2), 0); a.equal(go(3), 0); a.equal(J.d.fases[todas[0].id].n, 3);
+});
+test('atualização da 1.0: mantém moedas, sequência e estatísticas; recomeça a campanha', () => {
+  const d = disco(), c = new CL.Cofre(d);
+  c.gravar({ v: 1, moedas: 345, pagos: { 'fase:m1c1f1': 1, 'diario:2026-12-21': 1 }, historico: [], fases: { m1c1f1: { q: 1 } }, partidas: { m1c1f2: {} }, atual: 'm1c1f2', dias: { '2026-12-20': 1 }, seq: { n: 4, ultimo: '2026-12-20', melhor: 4 }, diarios: {}, cfg: { som: false }, visto: { ajuda: 1 }, est: { palavras: 50 } });
+  const J = jog(d); a.equal(J.d.moedas, 345); a.equal(J.sequenciaAtual(), 4); a.equal(J.d.est.palavras, 50); a.equal(J.d.cfg.som, false); a.equal(J.d.cfg.nivel, 2); a.equal(J.feitasTotal(), 0); a.ok(J.d.campanhaNova); a.equal(J.faseContinuar(), 'n1c1f1'); J.salvar(); a.equal(jog(d).d.v, 2);
 });
 test('config de som sobrevive ao apagar progresso', () => { const J = jog(); J.d.cfg.som = false; J.d.moedas = 5; J.apagarTudo(); a.equal(J.d.moedas, 100); a.equal(J.d.cfg.som, false); });

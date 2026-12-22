@@ -5,7 +5,9 @@
   'use strict';
   const T = CL.texto;
   class Tabuleiro {
-    constructor(fase, salvo) {
+    constructor(fase, salvo, nivel) {
+      /* nivel: o que está valendo agora; menor: o mais fácil usado na partida, que define o prêmio */
+      this.nivel = (salvo && salvo.n) || nivel || 1; this.menor = (salvo && salvo.m) || this.nivel;
       this.fase = fase; this.celulas = []; this.mapa = {}; this.palavras = [];
       fase.palavras.forEach((p) => {
         const cel = [...p.r].map((ch, j) => {
@@ -16,7 +18,7 @@
           cl.donos.push(p.id);
           return this.mapa[k];
         });
-        this.palavras.push({ id: p.id, r: p.r, p: p.p, x: p.x, cat: p.c, d: p.d, cel, pronta: false });
+        this.palavras.push({ id: p.id, r: p.r, p: p.p, x: p.x, m: p.m, cat: p.c, d: p.d, cel, pronta: false });
       });
       const s = fase.secreta;
       this.secreta = { id: 'secreta', r: s.r, p: s.p, cel: s.celulas.map(([l, c]) => this.mapa[l + ',' + c]), pronta: false, secreta: true };
@@ -28,6 +30,10 @@
       this.sel = salvo && this.palavra(salvo.s) ? salvo.s : (aberta || this.palavras[0]).id;
       this.cursor = salvo && this.palavra(this.sel).cel.includes(salvo.u) ? salvo.u : this.primeiraVaga();
     }
+    /* Fácil usa a pista direta; Médio e Difícil usam a pista esperta. */
+    pista(p) { return p.secreta || this.nivel === 1 ? p.p : p.m; }
+    pistaExtra(p) { return this.nivel === 1 ? p.x : p.p; }
+    mudarNivel(n) { this.nivel = n; this.menor = Math.min(this.menor, n); }
     numerar() {
       let n = 0; const vistos = {};
       this.palavras.slice().sort((a, b) => this.celulas[a.cel[0]].l - this.celulas[b.cel[0]].l || this.celulas[a.cel[0]].c - this.celulas[b.cel[0]].c)
@@ -135,12 +141,12 @@
       p.cel.forEach((i) => { this.celulas[i].firme = true; this.celulas[i].rasc = ''; }); this.dicas++;
       return this.conferir(false);
     }
-    abrirExtra() { const p = this.atual(); if (p.secreta || p.pronta || this.extras[p.id]) return false; this.extras[p.id] = 1; this.dicas++; return true; }
+    abrirExtra() { const p = this.atual(); if (p.secreta || p.pronta || this.extras[p.id] || this.nivel === 3) return false; this.extras[p.id] = 1; this.dicas++; return true; }
 
     salvar() {
       const f = [], r = {};
       this.celulas.forEach((c, i) => { if (c.firme) f.push(i); else if (c.rasc) r[i] = c.rasc; });
-      return { f, r, x: Object.keys(this.extras), h: this.dicas, e: this.erros, a: this.antecipada ? 1 : 0, s: this.sel, u: this.cursor };
+      return { f, r, x: Object.keys(this.extras), h: this.dicas, e: this.erros, a: this.antecipada ? 1 : 0, s: this.sel, u: this.cursor, n: this.nivel, m: this.menor };
     }
     restaurar(s) {
       (s.f || []).forEach((i) => { if (this.celulas[i]) this.celulas[i].firme = true; });

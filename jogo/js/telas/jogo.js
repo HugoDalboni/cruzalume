@@ -1,7 +1,7 @@
 /* Tela da partida: desenha o Tabuleiro e repassa toques e teclas para ele. */
 (function (CL) {
   'use strict';
-  const U = CL.ui, A = CL.arte, t = CL.t, C = CL.config;
+  const U = CL.ui, A = CL.arte, t = CL.t;
   let tab = null, r = null, el = [], escolhendo = false, info = null, obs = null, travado = false, ultimaCerta = 0;
   const J = () => CL.jogador;
 
@@ -17,7 +17,7 @@
     cena(d) { info = abrir(d); return info.cena; },
     montar(raiz) {
       r = raiz; escolhendo = false; travado = false;
-      const f = info.fase; tab = new CL.Tabuleiro(f, J().d.partidas[f.id]);
+      const f = info.fase; tab = new CL.Tabuleiro(f, J().d.partidas[f.id], J().d.cfg.nivel);
       let casas = '';
       for (let l = 0; l < f.alt; l++) for (let c = 0; c < f.larg; c++) {
         const i = tab.mapa[l + ',' + c];
@@ -38,7 +38,8 @@
       medir(); obs = new ResizeObserver(medir); obs.observe(U.$('.palco', r));
       document.addEventListener('keydown', fisico);
       pintar(); J().guardarPartida(tab);
-      if (!J().d.visto.ajuda) { J().d.visto.ajuda = 1; J().salvar(); CL.mostrarAjuda(); }
+      const v = J().d.visto, ajuda = () => { if (!v.ajuda) { v.ajuda = 1; J().salvar(); CL.mostrarAjuda(); } };
+      if (!v.nivel) { v.nivel = 1; J().salvar(); trocarNivel(ajuda); } else ajuda();
     },
     sair() { if (obs) obs.disconnect(); document.removeEventListener('keydown', fisico); if (tab && !tab.completa) J().guardarPartida(tab); tab = null; },
     voltar() { if (escolhendo) { cancelarEscolha(true); return; } if (info.fase.diario) U.ir('diario'); else U.ir('mapa', { id: info.fase.id }); }
@@ -67,15 +68,19 @@
     lp.querySelectorAll('i').forEach((e) => { e.className = tab.palavra(e.dataset.p).pronta ? 'on' : ''; });
     U.$('.pista', r).classList.toggle('mais', !!tab.extras[a.id]);
     const cab = a.secreta ? t('secreta') + ', ' + t('letras', { n: a.cel.length }) : `${a.num} ${t(a.d === 'H' ? 'horizontal' : 'vertical')}, ${t('letras', { n: a.cel.length })}`;
-    U.$('#pista').innerHTML = `<small>${a.secreta ? '' : `<u class="${a.d}"></u>`}${U.esc(cab)}${a.pronta ? A.icone('certo') : ''}</small><p>${U.esc(a.p)}</p>${tab.extras[a.id] ? `<p class="extra">${U.esc(a.x)}</p>` : ''}`;
+    U.$('#pista').innerHTML = `<small>${a.secreta ? '' : `<u class="${a.d}"></u>`}${U.esc(cab)}${a.pronta ? A.icone('certo') : ''}</small><p>${U.esc(tab.pista(a))}</p>${tab.extras[a.id] ? `<p class="extra">${U.esc(tab.pistaExtra(a))}</p>` : ''}`;
+    CL.ajustarPista();
   }
+
+  /* Pista longa em tela estreita: diminui a letra em vez de cortar. */
+  CL.ajustarPista = () => { const e = U.$('#pista'), c = e.parentNode; c.classList.remove('mini'); if (e.scrollHeight > c.clientHeight - 8) c.classList.add('mini'); };
 
   function tocarCasa(i) {
     if (bloqueado()) return;
     if (escolhendo) {
       if (!tab.vagas().includes(i)) { U.avisar(t('casaInvalida')); return; }
       escolhendo = false; r.classList.remove('escolhendo');
-      comprar(C.custos.escolher, () => tab.revelar(i)); return;
+      comprar(J().custo('escolher', tab.nivel), () => tab.revelar(i)); return;
     }
     tab.tocar(i); CL.som.tocar('selecionar'); guardar(); pintar();
   }
@@ -116,17 +121,27 @@
     setTimeout(() => { if (U.atual().nome === 'jogo' && tab === feito) U.ir('vitoria', { fase, res, nome: info.rotulo, cena: info.cena, palavras: feito.palavras.length }); }, 1300);
   }
 
+  /* Nada foi jogado ainda? Então a partida assume o nível novo por inteiro. */
+  function trocarNivel(depois) {
+    CL.escolherNivel(tab.nivel, (n) => {
+      if (!tab) return;
+      const virgem = !tab.dicas && !tab.celulas.some((c) => c.firme);
+      tab.mudarNivel(n); if (virgem) tab.menor = n; guardar(); pintar(); if (depois) depois();
+    }, tab.celulas.some((c) => c.firme) ? t('nivelMenor') : '');
+  }
+
   /* ---------- dicas ---------- */
   function menuDicas() {
     if (bloqueado()) return; cancelarEscolha();
     const a = tab.atual(); if (a.pronta) { U.avisar(t('jaPronta')); return; }
-    const op = [['extra', 'dExtra', a.secreta ? 'semExtraSecreta' : tab.extras[a.id] ? 'extraAberta' : ''], ['letra', 'dLetra'], ['escolher', 'dEscolher'], ['resolver', 'dResolver']];
+    const preco = (k) => J().custo(k, tab.nivel), op = [['extra', tab.nivel === 1 ? 'dExtra' : 'dDireta', tab.nivel === 3 ? 'semExtraDificil' : a.secreta ? 'semExtraSecreta' : tab.extras[a.id] ? 'extraAberta' : ''], ['letra', 'dLetra'], ['escolher', 'dEscolher'], ['resolver', 'dResolver']];
     const p = U.folha(`<h2>${t('dicasTitulo')}</h2><p>${t('dicasPara')}. ${t('saldo', { n: J().d.moedas })}.</p><div class="lista">${op.map(([k, n, imp]) => {
-      const falta = C.custos[k] - J().d.moedas, nao = imp || falta > 0;
-      return `<button class="item" data-d="${k}" ${nao ? 'aria-disabled="true"' : ''}><span><b>${t(n)}</b><small>${imp ? t(imp) : t(n + 'Sobre')}</small></span><strong>${A.moeda()}${C.custos[k]}</strong></button>`;
-    }).join('')}</div><button class="bt claro" data-fechar>${t('fechar')}</button>`);
+      const falta = preco(k) - J().d.moedas, nao = imp || falta > 0;
+      return `<button class="item" data-d="${k}" ${nao ? 'aria-disabled="true"' : ''}><span><b>${t(n)}</b><small>${imp ? t(imp) : t(n + 'Sobre')}</small></span><strong>${A.moeda()}${preco(k)}</strong></button>`;
+    }).join('')}</div><button class="item linha" id="mudaN"><b>${t('mudarNivel', { n: t('nomesNivel')[tab.nivel - 1] })}</b>${A.icone('dir')}</button><button class="bt claro" data-fechar>${t('fechar')}</button>`);
+    U.$('#mudaN', p).onclick = () => trocarNivel();
     p.querySelectorAll('[data-d]').forEach((b) => { b.onclick = () => {
-      const k = b.dataset.d, o = op.find((x) => x[0] === k), custo = C.custos[k], s = J().d.moedas;
+      const k = b.dataset.d, o = op.find((x) => x[0] === k), custo = preco(k), s = J().d.moedas;
       if (o[2]) { U.avisar(t(o[2])); return; }
       if (s < custo) { U.avisar(t('semSaldo', { n: custo - s }), 'ruim'); return; }
       U.confirmar({ titulo: t('gastarPergunta', { d: t(o[1]) }), texto: t('gastarConta', { a: s, b: s - custo }), sim: t('gastar', { n: custo }), acao: () => usar(k) });
@@ -134,7 +149,7 @@
   }
   function usar(k) {
     if (k === 'escolher') { escolhendo = true; r.classList.add('escolhendo'); U.avisar(t('toqueCasa')); return; }
-    comprar(C.custos[k], k === 'extra' ? () => (tab.abrirExtra() ? [] : null) : k === 'letra' ? () => tab.revelar() : () => tab.resolver());
+    comprar(J().custo(k, tab.nivel), k === 'extra' ? () => (tab.abrirExtra() ? [] : null) : k === 'letra' ? () => tab.revelar() : () => tab.resolver());
   }
   function comprar(custo, acao) {
     const x = J().comprar(custo, acao, tab); U.atualizarSaldo();

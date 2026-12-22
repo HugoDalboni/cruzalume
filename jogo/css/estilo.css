@@ -136,3 +136,13 @@ i,em,u{font-style:normal;text-decoration:none}
 @keyframes some{from{opacity:0}}@keyframes sobefolha{from{transform:translateY(40%)}}
 @media(max-height:660px){.capa{min-height:170px}.alto{min-height:76px}.bt.grande{min-height:58px}.menu{gap:11px}.secreta{min-height:40px;margin-top:4px}.secreta i{height:28px}.pista{height:78px;margin-bottom:5px;padding:4px 6px}.pista.mais{min-height:78px}.topo{padding:4px 12px}.teclado{gap:5px;padding-top:5px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* dificuldade */
+.nivel{display:flex;align-items:center;gap:8px;margin:14px 16px 0;width:calc(100% - 32px);min-height:50px;padding:8px 14px;border-radius:14px;background:var(--papel);box-shadow:0 4px 0 var(--papel2);text-align:left}.nivel b{margin-left:auto;font:800 18px/1 var(--tit);padding-top:3px}
+.niveis{display:grid;gap:11px;margin-top:4px}.op-nivel{display:flex;align-items:center;gap:13px;text-align:left;padding:12px 14px;min-height:72px;border-radius:16px;background:var(--papel2)}.op-nivel.on{background:var(--lume)}
+.op-nivel>span:nth-child(2){flex:1}.op-nivel b{display:block;font:800 19px/1.2 var(--tit)}.op-nivel small{display:block;font-size:14px;line-height:1.25}.op-nivel strong{display:flex;gap:5px;align-items:center;font:800 19px/1 var(--tit)}
+.pinos{display:flex;flex-direction:column-reverse;gap:3px;flex:none}.pinos u{width:16px;height:9px;border-radius:4px;border:2px solid var(--tinta)}.pinos u.on{background:var(--tinta)}
+.no em{position:absolute;bottom:5px;left:50%;transform:translateX(-50%);display:flex;gap:3px}.no em u{width:8px;height:5px;border-radius:3px;border:1.5px solid var(--tinta)}.no em u.on{background:var(--tinta)}.no.feita b{padding-top:0;margin-top:-7px}
+.item.linha{margin-bottom:8px;margin-top:-10px}
+.pista.mini p{font-size:13.500px;line-height:1.150}.pista.mini small{font-size:12px}
+@media(max-width:340px){.abas button{font-size:11.500px;padding-inline:6px}.pista.mini p{font-size:12.500px}}

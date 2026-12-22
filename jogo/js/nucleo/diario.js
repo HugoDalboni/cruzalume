@@ -23,7 +23,7 @@
         if (!cel) continue;
         return {
           id: 'd' + dataK, diario: dataK, titulo: tema.titulo, dif: 3, larg: disp.larg, alt: disp.alt,
-          palavras: disp.itens.map((p) => { const o = esc[p.i]; return { id: 'p' + (p.i + 1), r: o.r, p: o.p, x: o.x, c: tema.categoria, l: p.l, k: p.c, d: p.d }; }),
+          palavras: disp.itens.map((p) => { const o = esc[p.i]; return { id: 'p' + (p.i + 1), r: o.r, p: o.p, x: o.x, m: o.m, c: tema.categoria, l: p.l, k: p.c, d: p.d }; }),
           secreta: { r: s.r, p: s.p, celulas: cel }
         };
       }

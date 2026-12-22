@@ -3,15 +3,18 @@
    Cada operação altera tudo e grava uma vez só (funciona como uma transação). */
 (function (CL) {
   'use strict';
-  const VERSAO = 1;
+  const VERSAO = 2;
   const novo = () => ({
     v: VERSAO, criado: Date.now(), moedas: CL.config.moedasIniciais, pagos: {}, historico: [],
     fases: {}, partidas: {}, atual: null, dias: {}, seq: { n: 0, ultimo: null, melhor: 0 }, diarios: {},
-    cfg: { som: true, musica: true, vibra: true, idioma: 'pt-BR' }, visto: {},
+    cfg: { som: true, musica: true, vibra: true, idioma: 'pt-BR', nivel: 2 }, visto: {},
     est: { palavras: 0, secretasAntes: 0, dicas: 0, gastas: 0, ganhas: 0, semDicas: 0 }
   });
   /* Migrações futuras: acrescente aqui { 1: d => {...; d.v = 2} } sem apagar as antigas. */
-  const migracoes = {};
+  const migracoes = {
+    /* 1.1.0: campanha nova. Moedas, estatísticas, sequência e diários continuam; as fases recomeçam. */
+    1: (d) => { d.campanhaNova = Object.keys(d.fases || {}).length > 0; d.fases = {}; d.partidas = {}; d.atual = null; d.v = 2; }
+  };
   const dia = (d) => { const x = d || new Date(); return x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0'); };
   const diaMais = (k, n) => { const [a, m, d] = k.split('-').map(Number); return dia(new Date(a, m - 1, d + n)); };
 
@@ -32,6 +35,13 @@
       this.d.historico.length = Math.min(this.d.historico.length, CL.config.historicoMax);
       return n;
     }
+    /* Prêmio que cresce com o nível: paga a diferença para o que já foi recebido. */
+    _pagarAte(chave, n, motivo) {
+      const ja = this.d.pagos[chave] || 0; if (n <= ja) return 0;
+      delete this.d.pagos[chave]; this._pagar(chave, n - ja, motivo); this.d.pagos[chave] = n;
+      return n - ja;
+    }
+    custo(tipo, nivel) { return CL.config.custos[tipo] * CL.config.pesoDica[nivel - 1]; }
     podePagar(custo) { return this.d.moedas >= custo; }
 
     /* Compra de dica: só cobra se a ação der certo; saldo e tabuleiro são gravados juntos. */
@@ -76,16 +86,16 @@
     sequenciaAtual() { const s = this.d.seq, h = this.hoje(); return s.ultimo === h || s.ultimo === diaMais(h, -1) ? s.n : 0; }
 
     concluir(tab) {
-      const f = tab.fase, P = CL.config.premios, itens = [], id = f.id;
+      const f = tab.fase, P = CL.config.premios, itens = [], id = f.id, nv = tab.menor;
       const antes = this._abertos();
-      const add = (k, n, m) => { const g = this._pagar(k, n, m); if (g) itens.push({ m, n: g }); };
+      const add = (k, n, m, ate) => { const g = ate ? this._pagarAte(k, n, m) : this._pagar(k, n, m); if (g) itens.push({ m, n: g }); };
       if (f.diario) {
-        if (!this.d.diarios[f.diario]) this.d.diarios[f.diario] = { q: Date.now(), tema: f.titulo, s: f.secreta.r, dicas: tab.dicas };
-        add('diario:' + f.diario, P.diario, 'diario');
+        if (!this.d.diarios[f.diario]) this.d.diarios[f.diario] = { q: Date.now(), tema: f.titulo, s: f.secreta.r, dicas: tab.dicas, n: nv };
+        add('diario:' + f.diario, P.diario[nv - 1], 'diario');
       } else {
-        const primeira = !this.feita(id);
-        if (primeira) this.d.fases[id] = { q: Date.now(), dicas: tab.dicas };
-        add('fase:' + id, P.fase, 'fase');
+        const antes = this.d.fases[id];
+        if (!antes || antes.n < nv) this.d.fases[id] = { q: antes ? antes.q : Date.now(), dicas: tab.dicas, n: nv };
+        add('fase:' + id, P.fase[nv - 1], 'fase', true);
         const p = CL.conteudo.achar(id);
         if (p.capitulo.fases.every((x) => this.feita(x.id))) add('cap:' + p.capitulo.id, P.capitulo, 'capitulo');
         if (this.feitasNoMundo(p.mundo) === CL.conteudo.fasesDoMundo(p.mundo)) add('mundo:' + p.mundo.id, P.mundo, 'mundo');

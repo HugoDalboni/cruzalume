@@ -7,7 +7,7 @@
   const fases = (n) => (n === 1 ? t('fase1') : t('faseN', { n }));
   function abrirFase(id) {
     const f = CL.conteudo.achar(id).fase, J = CL.jogador;
-    if (J.feita(id) && !J.d.partidas[id]) U.confirmar({ titulo: t('rejogar'), texto: t('rejogarSobre', { t: f.titulo }), sim: t('rejogarSim'), acao: () => U.ir('jogo', { id }) });
+    if (J.feita(id) && !J.d.partidas[id]) U.confirmar({ titulo: t('rejogar'), texto: t('rejogarSobre', { t: f.titulo, n: t('nomesNivel')[(J.d.fases[id].n || 1) - 1].toLowerCase() }), sim: t('rejogarSim'), acao: () => U.ir('jogo', { id }) });
     else U.ir('jogo', { id });
   }
   U.telas.mapa = {
@@ -31,7 +31,7 @@
           <div class="placa"><h2>${U.esc(c.nome)}</h2><p>${ab ? t('progressoGeral', { a: feitas, b: c.fases.length }) : A.icone('cadeado') + (aberto ? (falta === 1 ? t('fechadoCap1') : t('fechadoCap', { n: falta })) : t('capitulo', { n: j + 1 }))}</p></div>
           ${c.fases.map((f, k) => {
             n++; const feita = J.feita(f.id), meio = !!J.d.partidas[f.id], [x, y] = pts[k];
-            return `<button class="no ${feita ? 'feita' : ''} ${f.id === prox ? 'agora' : ''} ${meio ? 'meio' : ''}" style="left:${x}%;top:${y}px" data-f="${f.id}" ${ab ? '' : 'disabled'} aria-label="${U.esc(t('fase', { n }) + ': ' + f.titulo)}">${f.id === prox ? A.lume() : ''}<b>${ab ? n : A.icone('cadeado')}</b>${feita ? `<i>${A.icone('certo')}</i>` : ''}<span>${U.esc(f.titulo)}</span></button>`;
+            return `<button class="no ${feita ? 'feita' : ''} ${f.id === prox ? 'agora' : ''} ${meio ? 'meio' : ''}" style="left:${x}%;top:${y}px" data-f="${f.id}" ${ab ? '' : 'disabled'} aria-label="${U.esc(t('fase', { n }) + ': ' + f.titulo)}">${f.id === prox ? A.lume() : ''}<b>${ab ? n : A.icone('cadeado')}</b>${feita ? `<i>${A.icone('certo')}</i><em aria-label="${t('nomesNivel')[(J.d.fases[f.id].n || 1) - 1]}">${[1, 2, 3].map((q) => `<u class="${q <= (J.d.fases[f.id].n || 1) ? 'on' : ''}"></u>`).join('')}</em>` : ''}<span>${U.esc(f.titulo)}</span></button>`;
           }).join('')}
           ${[0, 1, 2].map((q) => `<div class="enf" style="left:${(q + inv) % 2 ? 6 : 82}%;top:${TOPO + 40 + q * 144 + (inv ? 40 : 0)}px">${A.enfeite(m.cena, q + j)}</div>`).join('')}</section>`;
       }).join('');
@@ -39,7 +39,9 @@
       r.innerHTML = `${U.topo(t('mapa'), t('progressoGeral', { a: J.feitasTotal(), b: CL.conteudo.ordem.length }))}
         <nav class="abas" role="tablist">${abas}</nav>
         <main class="mundo"><div class="faixa">${A.cena(m.cena)}<div><h1>${U.esc(m.nome)}</h1><p>${U.esc(m.sobre)}</p></div></div>
+        <button class="nivel" id="nv"><span>${t('nivel')}</span><b>${t('nomesNivel')[J.d.cfg.nivel - 1]}</b>${A.icone('dir')}</button>
         ${aberto ? '' : `<div class="trava">${A.icone('cadeado')}<b>${U.esc(t('fechadoMundo', { n: fases(falta), m: ant.nome }))}</b></div>`}${caps}<div class="fim-mapa"></div></main>`;
+      U.$('#nv', r).onclick = () => CL.escolherNivel(J.d.cfg.nivel, () => U.ir('mapa', { mundo }));
       r.querySelectorAll('[data-m]').forEach((b) => { b.onclick = () => { CL.som.tocar('selecionar'); U.ir('mapa', { mundo: +b.dataset.m }); }; });
       r.querySelectorAll('[data-f]').forEach((b) => { b.onclick = () => { CL.som.tocar('selecionar'); abrirFase(b.dataset.f); }; });
       const alvo = U.$('.no.agora', r), cx = U.$('.mundo', r);

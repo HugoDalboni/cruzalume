@@ -1,6 +1,15 @@
 # Cruzalume
 
-Jogo Android de palavras cruzadas temáticas, original e 100% offline. São 75 fases (3 mundos, 5 capítulos por mundo, 5 fases por capítulo), 461 perguntas de campanha e um desafio diário com banco próprio de 121 perguntas.
+Jogo Android de palavras cruzadas temáticas, original e 100% offline. São 75 fases (3 mundos, 5 capítulos por mundo, 5 fases por capítulo), 467 palavras de campanha, cada uma com pista direta, pista extra e pista esperta e um desafio diário com banco próprio de 121 palavras. Cada capítulo mistura temas (mitologia, cinema, ciência, economia, esportes...).
+
+## Dificuldade
+| Nível | Pista | Dicas | Prêmio por fase |
+|---|---|---|---|
+| Fácil | direta | preço normal, com pista extra | 20 |
+| Médio (padrão) | esperta | preço normal; dá para comprar a pista direta | 30 |
+| Difícil | esperta | dobro do preço, sem pista extra | 50 |
+
+Rejogar num nível maior paga só a diferença. Trocar no meio da fase é permitido, e o prêmio segue o nível mais fácil usado.
 
 ## Rodar no computador
 Abra `jogo/index.html` no Chrome. Não precisa de servidor nem de instalação. Para simular um celular: F12 e depois Ctrl+Shift+M.
@@ -30,15 +39,15 @@ Copie o APK, toque nele e permita "instalar apps desconhecidos" para o gerenciad
 ## Criar fases
 1. Em `conteudo-fonte/mundoN.txt`, escreva:
    ```
-   capitulo Nome do capítulo | Categoria
-   fase Título | SECRETA | Pista da secreta
-   RESPOSTA | Pista | Pista extra
+   capitulo Nome do capítulo
+   fase Título | SECRETA | Pista da secreta | Categoria
+   RESPOSTA | Pista direta | Pista extra | Pista esperta
    ```
    Respostas com 3 a 10 letras maiúsculas, acentuadas, sem espaço nem hífen. As letras da secreta precisam existir nas respostas da fase.
 2. Rode `node ferramentas/gerar.js`. Ele recusa resposta repetida, pista que entrega a resposta (dela ou de outra da mesma fase) e secreta impossível, e aponta a linha do erro.
 3. Rode `node --test testes/nucleo.test.js`.
 
-**Mundo novo:** crie `mundo4.txt` (primeira linha: `mundo m4 | Nome | Descrição | floresta`), gere e inclua `<script src="conteudo/m4.js"></script>` no `index.html`. O cenário pode ser `floresta`, `ceu` ou `oficina`; um cenário novo entra em `arte.js` e ganha cores em `estilo.css`.
+**Mundo novo:** crie `mundo4.txt` (primeira linha: `mundo n4 | Nome | Descrição | floresta`), gere e inclua `<script src="conteudo/n4.js"></script>` no `index.html`. O cenário pode ser `floresta`, `ceu` ou `oficina`; um cenário novo entra em `arte.js` e ganha cores em `estilo.css`.
 
 **Cuidado depois de publicar:** o progresso salvo aponta para a posição das casas. Gerar de novo só muda uma fase se as perguntas dela mudarem, mas mudar uma fase embaralha a partida de quem estiver no meio dela.
 
@@ -52,8 +61,8 @@ Cada letra digitada grava o estado inteiro. São duas gavetas em rodízio (A e B
 Não há anúncios nem compras. O ponto de entrada seria um novo motivo em `Jogador._pagar(chave, n, motivo)` (por exemplo, anúncio opcional que dá moedas). Pacotes de fases são só mundos novos.
 
 ## Testes
-- `node --test testes/nucleo.test.js`: 18 testes de regras, inclusive terminar as 75 fases e 731 dias de desafio diário.
-- `python3 testes/telas.py`: 43 verificações com toques num Chromium offline, em 6 tamanhos de tela.
+- `node --test testes/nucleo.test.js`: 22 testes de regras, inclusive terminar as 75 fases e 731 dias de desafio diário.
+- `python3 testes/telas.py`: 48 verificações com toques num Chromium offline, em 6 tamanhos de tela.
 
 | Exigido | Onde é testado |
 |---|---|
@@ -67,6 +76,7 @@ Não há anúncios nem compras. O ponto de entrada seria um novo motivo em `Joga
 
 ## Limitações conhecidas
 - O APK não foi testado em aparelho físico. A ponte nativa foi conferida em classes simuladas, e o jogo, em Chromium de computador.
+- As pistas têm no máximo cerca de 80 letras; as mais longas usam letra menor em telas estreitas.
 - As perguntas foram escritas e revisadas com IA; vale uma leitura humana antes de publicar.
 - Em telas pequenas (360x640), as grades de 10 linhas ficam com casas de 25 px. Em 320x568, chegam a 18 px.
 - O desafio diário usa a data do aparelho: mudar o relógio libera outros dias.
