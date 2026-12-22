@@ -17,7 +17,7 @@ DAMA | Peça mais poderosa do xadrez | Também é uma mulher educada | Com o plu
 UMAMI | O quinto gosto básico | O nome é japonês | Glutamato, parmesão e cogumelos o provocam | Culinária
 EXPANSÃO | Crescimento; o universo está em constante | É o contrário de contração | Movimento do universo revelado pelo desvio para o vermelho | Astronomia
 fase NOTÍCIA | O que o repórter apura
-PIPOCA | Milho que estoura na panela | Vai bem com cinema | Em tupi, significa algo como "pele estourada" | Língua portuguesa
+PIPOCA | Milho que estoura na panela | Vai bem com cinema | Em tupi, significa algo como "pele estourada" | Português
 PRIMO | Número divisível só por 1 e por ele mesmo | Também é o filho do tio | O 2 é o único par desse tipo | Matemática
 ZINCO | Material de telhas e de barracões | Seu símbolo é Zn | O óxido dele protege a pele do sol; galvanizar é cobrir de quê? | Química
 GOOGLE | Buscador mais usado do mundo | É dono do YouTube | O nome é um trocadilho com 1 seguido de cem zeros | Tecnologia
@@ -44,7 +44,7 @@ capitulo Peças soltas
 fase PLACAR | Mostra quantos pontos cada lado fez
 PALMO | Medida feita com a mão aberta | Vai do polegar ao dedo mínimo | "Sete deles debaixo da terra" é a cova | Matemática
 FERMENTO | Faz a massa crescer | O biológico é um ser vivo | Libera o gás carbônico que forma as bolhas do pão | Culinária
-CAFUNÉ | Carinho feito na cabeça | Dá sono em muita gente | Palavra de origem africana, difícil de traduzir em outros idiomas | Língua portuguesa
+CAFUNÉ | Carinho feito na cabeça | Dá sono em muita gente | Palavra de origem africana, difícil de traduzir em outros idiomas | Português
 VOLT | Unidade de tensão elétrica | As casas usam 127 ou 220 | Corrente vezes resistência, na lei de Ohm, resulta nesta unidade | Física
 CHATBOT | Programa que conversa por texto | O ChatGPT é um | ELIZA, de 1966, foi o pioneiro | Tecnologia
 VÁCUO | Ausência total de ar | A embalagem de café costuma ter | A natureza o abomina, dizia Aristóteles | Astronomia
@@ -62,7 +62,7 @@ BITCOIN | A criptomoeda mais conhecida | Não tem notas nem banco central | Foi 
 LÂMPADA | Ilumina e simboliza uma ideia | A do gênio realiza três desejos | Há uma acesa desde 1901 em um quartel da Califórnia | Física
 CÉLULA | Menor unidade dos seres vivos | O tronco dela é usado em pesquisas | Robert Hooke a batizou ao observar cortiça no microscópio | Biologia
 ÓRION | Constelação do caçador, onde estão as Três Marias | Betelgeuse faz parte dela | Seu cinturão alinha Mintaka, Alnilam e Alnitak | Astronomia
-ROBÔ | Máquina que executa tarefas sozinha | Existe até um que aspira a casa | O nome veio de uma peça tcheca de 1920 e lembra trabalho forçado | Língua portuguesa
+ROBÔ | Máquina que executa tarefas sozinha | Existe até um que aspira a casa | O nome veio de uma peça tcheca de 1920 e lembra trabalho forçado | Português
 fase LUGAR | Local, ponto ou posição
 ALARME | Toca para acordar ou avisar perigo | A função soneca o adia | Quem grita "lobo!" sem haver lobo dá um falso | Invenções
 RÉGUA | Serve para medir e traçar linhas retas | Faz parte do material escolar | Com ela e o compasso, os gregos faziam geometria | Matemática
@@ -82,7 +82,7 @@ ERA | A do Gelo foi muito fria | É sinônimo de época | Mesozoica e Cenozoica 
 capitulo Alta tensão
 fase LHAMA | Animal peludo típico dos Andes
 BALSA | Leva carros de uma margem à outra | Também é uma madeira muito leve | A Kon-Tiki, de Heyerdahl, cruzou o Pacífico assim | Mar e navios
-ALGODÃO | Fibra branca usada em tecidos e curativos | O doce se come no parque | O nome vem do árabe al-qutun | Língua portuguesa
+ALGODÃO | Fibra branca usada em tecidos e curativos | O doce se come no parque | O nome vem do árabe al-qutun | Português
 PULSO | Parte do braço onde se usa o relógio | Nele se sentem os batimentos | O dos médicos conta batimentos; o do líder é firme | Invenções
 MINUTO | A hora tem sessenta | A partida de futebol tem noventa | Há 1.440 por dia, e o de silêncio é uma homenagem | Matemática
 CARTA | Mensagem em papel, dentro do envelope | O baralho tem 52 | A de Caminha é tida como certidão de nascimento do país | Comunicação
@@ -99,7 +99,7 @@ fase RAZÃO | Faculdade de pensar; quem está certo a tem
 MÉDIA | Soma dos valores dividida pela quantidade | Também é um café com leite | Um único milionário na sala a distorce | Matemática
 BARROCO | Estilo das igrejas de Ouro Preto | Aleijadinho é seu grande nome no Brasil | Movimento de contrastes; Gregório de Matos o representa nas letras | Arquitetura
 VIDRO | Material transparente da janela | É feito de areia derretida | Cinderela perdeu um sapato feito dele | Química
-AZULEJO | Ladrilho que reveste paredes | É tradição em Portugal | Apesar do som, o nome vem do árabe "pedrinha polida", não de uma cor | Língua portuguesa
+AZULEJO | Ladrilho que reveste paredes | É tradição em Portugal | Apesar do som, o nome vem do árabe "pedrinha polida", não de uma cor | Português
 HUBBLE | Dá nome ao telescópio espacial lançado em 1990 | O astrônomo mostrou que o universo se expande | Provou que Andrômeda era outra galáxia, fora da nossa | Astronomia
 ADA | Lovelace, considerada a primeira programadora | O nome é igual de trás para a frente | Era filha do poeta Lord Byron | Tecnologia
 MAMUTE | Parente peludo e já extinto do elefante | Tinha enormes presas curvas | Os últimos viveram na ilha Wrangel, já no tempo das pirâmides | Biologia

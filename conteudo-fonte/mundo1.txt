@@ -28,7 +28,7 @@ CUBISMO | Movimento que decompõe as figuras em formas geométricas | O nome lem
 PERU | País de Machu Picchu | Também é a ave da ceia de Natal | Abriga as linhas de Nazca e já foi o centro do Império Inca | Geografia
 MARTE | O planeta vermelho | Tem o nome do deus romano da guerra | Fobos e Deimos, "medo" e "pânico", são suas luas | Astronomia
 PARTENON | Templo grego no alto da Acrópole | Era dedicado à deusa da sabedoria | Parte de seus mármores está no Museu Britânico | Arquitetura
-ADJETIVO | Palavra que dá qualidade ao substantivo | Bonito e feio são exemplos | Em "céu azul", é a segunda palavra | Língua portuguesa
+ADJETIVO | Palavra que dá qualidade ao substantivo | Bonito e feio são exemplos | Em "céu azul", é a segunda palavra | Português
 fase ALGORITMO | Sequência de passos para resolver um problema
 VIVALDI | Italiano de As Quatro Estações | Antonio era seu primeiro nome | Violinista e padre ruivo de Veneza | Música
 MICO | Pagar um é passar vergonha | Macaquinho pequeno | O leão-dourado estampa a nota de 20 reais | Dito popular
@@ -69,7 +69,7 @@ PÊNALTI | Cobrança a onze metros do gol | Baggio perdeu um em 1994 | A cavadin
 fase TRAVESSIA | Ato de cruzar um mar ou um deserto
 VOLTA | Italiano que inventou a pilha elétrica | A unidade de tensão homenageia seu nome | Provou a Galvani que a rã não era a fonte da eletricidade | Invenções
 CAIRO | Capital do Egito, perto das pirâmides de Gizé | Fica às margens do Nilo | A Rosa Púrpura do cinema de Woody Allen traz seu nome | Geografia
-SINÔNIMO | Palavra de sentido parecido com o de outra | Belo é o de bonito | "Alegre" é um para "feliz" | Língua portuguesa
+SINÔNIMO | Palavra de sentido parecido com o de outra | Belo é o de bonito | "Alegre" é um para "feliz" | Português
 CANUDOS | Arraial de Antônio Conselheiro | Euclides da Cunha narrou essa guerra | Resistiu a quatro expedições militares na Bahia, até 1897 | História
 FRIDA | Mexicana dos autorretratos com flores no cabelo | Kahlo é seu sobrenome | Foi casada com o muralista Diego Rivera | Arte
 ASTEROIDE | Corpo rochoso comum no cinturão entre Marte e Júpiter | Um deles teria acabado com os dinossauros | O B-612 é o lar do Pequeno Príncipe | Astronomia
@@ -95,7 +95,7 @@ DARWIN | Naturalista de A Origem das Espécies | Visitou as ilhas Galápagos | V
 VÊNUS | Planeta mais quente, chamado de estrela-d'alva | Tem o nome da deusa romana do amor | Gira ao contrário, e seu dia dura mais que seu ano | Astronomia
 EMPATIA | Capacidade de se colocar no lugar do outro | Vai além da simpatia | Alguns a relacionam aos neurônios-espelho | Psicologia
 BRASÍLIA | Capital inaugurada em 1960 | Seu Plano Piloto lembra um avião | Marco do slogan "50 anos em 5" | História
-METÁFORA | Comparação sem usar "como" | "Você é um anjo" é uma | "Amor é fogo que arde sem se ver", de Camões, traz uma | Língua portuguesa
+METÁFORA | Comparação sem usar "como" | "Você é um anjo" é uma | "Amor é fogo que arde sem se ver", de Camões, traz uma | Português
 fase TESOURO | O que o pirata enterra e marca com um X
 BELL | Patenteou o telefone em 1876 | Alexander Graham vinham antes | O decibel homenageia seu sobrenome | Invenções
 SHERLOCK | Detetive criado por Conan Doyle | Seu parceiro é o doutor Watson | Mora no 221B da Baker Street | Literatura
@@ -108,7 +108,7 @@ SOL | A estrela que ilumina a Terra | Todos os planetas do sistema giram em torn
 YUAN | Moeda da China | Começa com Y | Também é chamada de renminbi | Economia
 MARACANÃ | Estádio carioca da final de 2014 | Fica no Rio de Janeiro | Em 1950, calou-se diante do Uruguai | Esportes
 PETRA | Cidade esculpida na rocha, na Jordânia | Também é nome de mulher | Aparece no fim de Indiana Jones e a Última Cruzada | História
-VÍRGULA | Sinal que marca uma pausa curta | É menor que o ponto | Muda tudo em "não espere" e "não, espere" | Língua portuguesa
+VÍRGULA | Sinal que marca uma pausa curta | É menor que o ponto | Muda tudo em "não espere" e "não, espere" | Português
 AMAZONAS | O maior estado do Brasil em território | Sua capital é Manaus | Leva o nome das guerreiras da mitologia grega | Geografia
 
 capitulo Fio da história
@@ -132,7 +132,7 @@ EIFFEL | Engenheiro do cartão-postal de ferro de Paris | Gustave era seu primei
 COLIBRI | Outro nome do beija-flor | Bate as asas muito rápido | Única ave que voa para trás com facilidade | Animais
 ÓPERA | Teatro cantado com orquestra | Carmen e Aida são exemplos | O Guarani, de Carlos Gomes, é uma | Música
 ÁTOMO | Tem núcleo e eletrosfera | Seu nome significa indivisível em grego | Demócrito o imaginou; Rutherford viu que é quase todo vazio | Química
-CRASE | Fusão marcada pelo acento em "à" | Não se usa antes de masculino | "Fui à feira" tem; "fui a pé" não tem | Língua portuguesa
+CRASE | Fusão marcada pelo acento em "à" | Não se usa antes de masculino | "Fui à feira" tem; "fui a pé" não tem | Português
 fase TERAPIA | Tratamento feito no divã ou no consultório
 SERGIPE | O menor estado do Brasil | Sua capital é Aracaju | Terra de Tobias Barreto, banhada pela foz do São Francisco | Geografia
 KAFKA | Autor de A Metamorfose | Seu personagem acorda virado em inseto | Situação absurda e burocrática leva um adjetivo com seu nome | Literatura
@@ -168,7 +168,7 @@ POLVO | Molusco de oito braços | Solta tinta para fugir | Tem três corações 
 QUIXOTE | Cavaleiro criado por Cervantes | Seu escudeiro é Sancho Pança | Seu cavalo se chama Rocinante | Literatura
 VULCÃO | Abertura na crosta da Terra que solta lava | O Etna e o Vesúvio são exemplos | Krakatoa era um e foi ouvido a milhares de quilômetros | Natureza
 ARMSTRONG | Sobrenome do primeiro homem a pisar na Lua | Seu primeiro nome era Neil | Tem o mesmo sobrenome do trompetista de What a Wonderful World | Astronomia
-VERBO | Classe de palavra que indica ação | Correr, ser e estar são exemplos | É conjugado; "no princípio era" ele, diz a Bíblia | Língua portuguesa
+VERBO | Classe de palavra que indica ação | Correr, ser e estar são exemplos | É conjugado; "no princípio era" ele, diz a Bíblia | Português
 PARANÁ | Estado de Curitiba | As Cataratas do Iguaçu ficam nele | Separou-se de São Paulo em 1853 e tem a usina de Itaipu | Geografia
 fase DÉCADA | Período de dez anos
 RUBLO | Moeda da Rússia | Já foi a da União Soviética | Divide-se em cem copeques | Economia

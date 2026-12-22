@@ -171,7 +171,7 @@ JUROS | Custo de pegar dinheiro emprestado | A Selic é a taxa básica | Podem s
 GÓTICO | Estilo das catedrais com vitrais, como Notre-Dame | Também é quem se veste de preto | Usa ogivas e arcobotantes para subir às alturas | Arquitetura
 ILHA | Terra cercada de água por todos os lados | Fernando de Noronha é formada por várias | "Nenhum homem é uma", escreveu o poeta John Donne | Natureza
 AMPULHETA | Marca o tempo com areia | É vista em jogos de tabuleiro | Virá-la recomeça a contagem; é símbolo de Cronos | Invenções
-MOLEQUE | Menino travesso | Pé dele é doce de amendoim | Em quimbundo, queria dizer apenas "menino" | Língua portuguesa
+MOLEQUE | Menino travesso | Pé dele é doce de amendoim | Em quimbundo, queria dizer apenas "menino" | Português
 SÓCRATES | Filósofo do "só sei que nada sei" | Foi condenado a beber cicuta | Não deixou nada escrito; conhecemos suas ideias pelos discípulos | Filosofia
 fase MIRANTE | Ponto alto de onde se admira a vista
 ALASCA | Maior estado dos Estados Unidos | É gelado e fica longe dos outros | Foi comprado da Rússia em 1867 | Geografia
