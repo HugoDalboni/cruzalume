@@ -3,11 +3,11 @@
   'use strict';
   const U = CL.ui, A = CL.arte, t = CL.t;
   let mundo = null;
-  const X = [22, 50, 78, 62, 32], PASSO = 86, TOPO = 104;
+  const X = [22, 50, 78, 62, 32], PASSO = 78, TOPO = 104;
   const fases = (n) => (n === 1 ? t('fase1') : t('faseN', { n }));
-  function abrirFase(id) {
-    const f = CL.conteudo.achar(id).fase, J = CL.jogador;
-    if (J.feita(id) && !J.d.partidas[id]) U.confirmar({ titulo: t('rejogar'), texto: t('rejogarSobre', { t: f.titulo, n: t('nomesNivel')[(J.d.fases[id].n || 1) - 1].toLowerCase() }), sim: t('rejogarSim'), acao: () => U.ir('jogo', { id }) });
+  function abrirFase(id, n) {
+    const J = CL.jogador;
+    if (J.feita(id) && !J.d.partidas[id]) U.confirmar({ titulo: t('rejogar'), texto: t('rejogarSobre', { t: t('fase', { n }), n: t('nomesNivel')[(J.d.fases[id].n || 1) - 1].toLowerCase() }), sim: t('rejogarSim'), acao: () => U.ir('jogo', { id }) });
     else U.ir('jogo', { id });
   }
   U.telas.mapa = {
@@ -31,9 +31,9 @@
           <div class="placa"><h2>${U.esc(c.nome)}</h2><p>${ab ? t('progressoGeral', { a: feitas, b: c.fases.length }) : A.icone('cadeado') + (aberto ? (falta === 1 ? t('fechadoCap1') : t('fechadoCap', { n: falta })) : t('capitulo', { n: j + 1 }))}</p></div>
           ${c.fases.map((f, k) => {
             n++; const feita = J.feita(f.id), meio = !!J.d.partidas[f.id], [x, y] = pts[k];
-            return `<button class="no ${feita ? 'feita' : ''} ${f.id === prox ? 'agora' : ''} ${meio ? 'meio' : ''}" style="left:${x}%;top:${y}px" data-f="${f.id}" ${ab ? '' : 'disabled'} aria-label="${U.esc(t('fase', { n }) + ': ' + f.titulo)}">${f.id === prox ? A.lume() : ''}<b>${ab ? n : A.icone('cadeado')}</b>${feita ? `<i>${A.icone('certo')}</i><em aria-label="${t('nomesNivel')[(J.d.fases[f.id].n || 1) - 1]}">${[1, 2, 3].map((q) => `<u class="${q <= (J.d.fases[f.id].n || 1) ? 'on' : ''}"></u>`).join('')}</em>` : ''}<span>${U.esc(f.titulo)}</span></button>`;
+            return `<button class="no ${feita ? 'feita' : ''} ${f.id === prox ? 'agora' : ''} ${meio ? 'meio' : ''}" style="left:${x}%;top:${y}px" data-f="${f.id}" data-q="${n}" ${ab ? '' : 'disabled'} aria-label="${t('fase', { n })}">${f.id === prox ? A.lume() : ''}<b>${ab ? n : A.icone('cadeado')}</b>${feita ? `<i>${A.icone('certo')}</i><em aria-label="${t('nomesNivel')[(J.d.fases[f.id].n || 1) - 1]}">${[1, 2, 3].map((q) => `<u class="${q <= (J.d.fases[f.id].n || 1) ? 'on' : ''}"></u>`).join('')}</em>` : ''}</button>`;
           }).join('')}
-          ${[0, 1, 2].map((q) => `<div class="enf" style="left:${(q + inv) % 2 ? 6 : 82}%;top:${TOPO + 40 + q * 144 + (inv ? 40 : 0)}px">${A.enfeite(m.cena, q + j)}</div>`).join('')}</section>`;
+          ${[0, 1, 2].map((q) => `<div class="enf" style="left:${(q + inv) % 2 ? 6 : 82}%;top:${TOPO + 40 + q * 130 + (inv ? 40 : 0)}px">${A.enfeite(m.cena, q + j)}</div>`).join('')}</section>`;
       }).join('');
       const ant = M[mundo - 1], falta = ant ? CL.config.fasesParaMundo - J.feitasNoMundo(ant) : 0;
       r.innerHTML = `${U.topo(t('mapa'), t('progressoGeral', { a: J.feitasTotal(), b: CL.conteudo.ordem.length }))}
@@ -43,7 +43,7 @@
         ${aberto ? '' : `<div class="trava">${A.icone('cadeado')}<b>${U.esc(t('fechadoMundo', { n: fases(falta), m: ant.nome }))}</b></div>`}${caps}<div class="fim-mapa"></div></main>`;
       U.$('#nv', r).onclick = () => CL.escolherNivel(J.d.cfg.nivel, () => U.ir('mapa', { mundo }));
       r.querySelectorAll('[data-m]').forEach((b) => { b.onclick = () => { CL.som.tocar('selecionar'); U.ir('mapa', { mundo: +b.dataset.m }); }; });
-      r.querySelectorAll('[data-f]').forEach((b) => { b.onclick = () => { CL.som.tocar('selecionar'); abrirFase(b.dataset.f); }; });
+      r.querySelectorAll('[data-f]').forEach((b) => { b.onclick = () => { CL.som.tocar('selecionar'); abrirFase(b.dataset.f, b.dataset.q); }; });
       const alvo = U.$('.no.agora', r), cx = U.$('.mundo', r);
       if (alvo && (alvo.closest('.cap').previousElementSibling.classList.contains('cap') || alvo.offsetTop > 260)) cx.scrollTop = alvo.closest('.cap').offsetTop + alvo.offsetTop - cx.clientHeight * .45;
     }

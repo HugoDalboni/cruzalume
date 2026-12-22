@@ -6,9 +6,9 @@
   const J = () => CL.jogador;
 
   function abrir(d) {
-    if (d.diario) { const fase = CL.diario.gerar(d.diario); return { fase, nome: t('diario'), rotulo: fase.titulo, cena: 'oficina' }; }
+    if (d.diario) { const fase = CL.jogador.faseDiaria(d.diario); return { fase, nome: t('diario'), rotulo: fase.titulo, cena: 'oficina' }; }
     const p = CL.conteudo.achar(d.id), n = CL.conteudo.ordem.filter((x) => x.startsWith(p.mundo.id + 'c')).indexOf(d.id) + 1;
-    return { fase: p.fase, nome: p.mundo.nome, rotulo: t('fase', { n }) + ': ' + p.fase.titulo, cena: p.mundo.cena };
+    return { fase: p.fase, nome: p.mundo.nome, rotulo: t('fase', { n }) + ', ' + p.capitulo.nome, cena: p.mundo.cena };
   }
   const LINHAS = ['QWERTYUIOP', 'ASDFGHJKL', '´ZXCVBNM<'];
   const tecla = (k) => k === '<' ? `<button class="tc fn" data-k="<" aria-label="${t('apagar')}">${A.icone('apagar')}</button>` : k === '´' ? `<button class="tc fn" data-k="´" aria-label="${t('acento')}">Á</button>` : `<button class="tc" data-k="${k}">${k}</button>`;
@@ -67,8 +67,8 @@
     const g = tab.progresso(), lp = U.$('.lampadas', r); lp.setAttribute('aria-label', `${g.prontas} / ${g.total}`);
     lp.querySelectorAll('i').forEach((e) => { e.className = tab.palavra(e.dataset.p).pronta ? 'on' : ''; });
     U.$('.pista', r).classList.toggle('mais', !!tab.extras[a.id]);
-    const cab = a.secreta ? t('secreta') + ', ' + t('letras', { n: a.cel.length }) : `${a.num} ${t(a.d === 'H' ? 'horizontal' : 'vertical')}, ${t('letras', { n: a.cel.length })}`;
-    U.$('#pista').innerHTML = `<small>${a.secreta ? '' : `<u class="${a.d}"></u>`}${U.esc(cab)}${a.pronta ? A.icone('certo') : ''}</small><p>${U.esc(tab.pista(a))}</p>${tab.extras[a.id] ? `<p class="extra">${U.esc(tab.pistaExtra(a))}</p>` : ''}`;
+    const cab = a.secreta ? t('secreta') + ', ' + t('letras', { n: a.cel.length }) : `Nº ${a.num}, ${t('letras', { n: a.cel.length })}`;
+    U.$('#pista').innerHTML = `<small>${a.secreta ? '' : `<u class="${a.d}" role="img" aria-label="${t(a.d === 'H' ? 'horizontal' : 'vertical')}"></u>`}<span>${U.esc(cab)}</span>${!a.secreta && tab.nivel < 3 && !info.fase.diario ? `<b class="assunto">${U.esc(a.cat)}</b>` : ''}${a.pronta ? A.icone('certo') : ''}</small><p>${U.esc(tab.pista(a))}</p>${tab.extras[a.id] ? `<p class="extra">${U.esc(tab.pistaExtra(a))}</p>` : ''}`;
     CL.ajustarPista();
   }
 

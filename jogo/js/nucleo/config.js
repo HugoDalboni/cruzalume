@@ -2,7 +2,7 @@
 (function (CL) {
   'use strict';
   CL.config = {
-    versao: '1.1.0',
+    versao: '1.2.0',
     moedasIniciais: 100,
     custos: { extra: 5, letra: 10, escolher: 15, resolver: 40 },
     /* Preço das dicas por nível (Fácil, Médio, Difícil) */

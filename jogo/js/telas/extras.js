@@ -7,7 +7,7 @@
   U.telas.diario = {
     cena: () => 'oficina',
     montar(r) {
-      const J = CL.jogador, h = J.hoje(), feito = J.d.diarios[h], f = CL.diario.gerar(h), meio = J.d.partidas['d' + h];
+      const J = CL.jogador, h = J.hoje(), feito = J.d.diarios[h], f = J.faseDiaria(h), meio = J.d.partidas['d' + h];
       const dias = Array.from({ length: 14 }, (_, i) => CL.datas.diaMais(h, i - 13));
       const passados = dias.filter((k) => J.d.diarios[k]).reverse();
       r.innerHTML = `${U.topo(t('diario'))}<main class="rolar"><section class="bloco destaque"><span>${t('diarioTema')}, ${dataCurta(h)}</span><h1>${U.esc(f.titulo)}</h1><p>${feito ? t('diarioConcluido') : t('diarioSobre')}</p>

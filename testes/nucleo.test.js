@@ -91,13 +91,17 @@ test('desafio diário: dois anos de tabuleiros válidos, iguais no mesmo dia', (
   for (let i = 0; i < 731; i++, k = CL.datas.diaMais(k, 1)) { const q = Date.now(), f = CL.diario.gerar(k); pior = Math.max(pior, Date.now() - q); a.ok(f, k); max = Math.max(max, f.alt, f.larg); const t = new CL.Tabuleiro(f); resolver(t); a.ok(t.completa && t.secreta.pronta, k); vistos.add(f.palavras.map((p) => p.r).sort().join()); if (i < 5) a.deepEqual(CL.diario.gerar(k), f); }
   a.ok(max <= 10); console.log('   conjuntos diferentes de palavras em 731 dias:', vistos.size, '| pior tempo de geração:', pior, 'ms');
 });
+test('desafio diário: tabuleiro começado fica guardado', () => {
+  const d = disco(), J = jog(d), f = J.faseDiaria('2026-12-21'), t = new CL.Tabuleiro(f, null, 2); t.digitar('Q'); J.guardarPartida(t);
+  const g = CL.diario.gerar; CL.diario.gerar = () => { throw new Error('não devia gerar de novo'); };
+  try { const K = jog(d), h = K.faseDiaria('2026-12-21'); a.deepEqual(h, f); a.deepEqual(new CL.Tabuleiro(h, K.d.partidas[h.id]).salvar(), t.salvar()); } finally { CL.diario.gerar = g; }
+});
 test('desafio diário paga uma vez e partida velha é descartada', () => {
   const J = jog(), f = CL.diario.gerar('2026-12-21'); const go = () => { const t = new CL.Tabuleiro(f); resolver(t); return J.concluir(t); };
   a.ok(go().itens.some((x) => x.m === 'diario')); a.equal(go().total, 0); a.ok(J.diarioFeito()); a.equal(J.d.atual, null); J.d.partidas['d2026-12-20'] = {}; J.limparDiariosVelhos(); a.ok(!J.d.partidas['d2026-12-20']);
 });
-test('temas variados: nenhum capítulo tem menos de 3 categorias nem repete a categoria em fases seguidas demais', () => {
-  CL.conteudo.mundos.forEach((m) => m.capitulos.forEach((c) => { const cat = c.fases.map((f) => f.palavras[0].c); a.ok(new Set(cat).size >= 3, c.nome + ': ' + cat); }));
-  a.ok(todas.filter((f) => f.palavras[0].c === 'Animais').length <= 1);
+test('assuntos: nenhuma fase repete assunto e há pelo menos 25 no jogo', () => {
+  todas.forEach((f) => a.equal(new Set(f.palavras.map((p) => p.c)).size, f.palavras.length, f.id)); a.ok(new Set(todas.flatMap((f) => f.palavras.map((p) => p.c))).size >= 25);
 });
 test('níveis: pista muda, difícil não vende pista extra, dica custa o dobro', () => {
   const J = jog(), t = new CL.Tabuleiro(todas[0], null, 1), p = t.palavras[0], o = todas[0].palavras[0];
@@ -112,6 +116,8 @@ test('níveis: rejogar mais difícil paga só a diferença, mais fácil não pag
 test('atualização da 1.0: mantém moedas, sequência e estatísticas; recomeça a campanha', () => {
   const d = disco(), c = new CL.Cofre(d);
   c.gravar({ v: 1, moedas: 345, pagos: { 'fase:m1c1f1': 1, 'diario:2026-12-21': 1 }, historico: [], fases: { m1c1f1: { q: 1 } }, partidas: { m1c1f2: {} }, atual: 'm1c1f2', dias: { '2026-12-20': 1 }, seq: { n: 4, ultimo: '2026-12-20', melhor: 4 }, diarios: {}, cfg: { som: false }, visto: { ajuda: 1 }, est: { palavras: 50 } });
-  const J = jog(d); a.equal(J.d.moedas, 345); a.equal(J.sequenciaAtual(), 4); a.equal(J.d.est.palavras, 50); a.equal(J.d.cfg.som, false); a.equal(J.d.cfg.nivel, 2); a.equal(J.feitasTotal(), 0); a.ok(J.d.campanhaNova); a.equal(J.faseContinuar(), 'n1c1f1'); J.salvar(); a.equal(jog(d).d.v, 2);
+  const J = jog(d); a.equal(J.d.moedas, 345); a.equal(J.sequenciaAtual(), 4); a.equal(J.d.est.palavras, 50); a.equal(J.d.cfg.som, false); a.equal(J.d.cfg.nivel, 2); a.equal(J.feitasTotal(), 0); a.ok(J.d.campanhaNova); a.equal(J.faseContinuar(), 'n1c1f1'); J.salvar(); a.equal(jog(d).d.v, 3);
+  const e = disco(); new CL.Cofre(e).gravar({ v: 2, moedas: 80, pagos: { 'fase:n1c1f1': 30, 'sec:n1c1f1': 1, 'sec:d2026-12-21': 1, 'diario:2026-12-21': 1 }, fases: { n1c1f1: { q: 1, n: 2 } }, partidas: {}, atual: null, dias: {}, seq: {}, diarios: {}, cfg: { nivel: 3 }, visto: {}, est: {}, historico: [] });
+  const K = jog(e); a.deepEqual(Object.keys(K.d.pagos), ['sec:d2026-12-21', 'diario:2026-12-21']); a.equal(K.d.cfg.nivel, 3); a.equal(K.d.moedas, 80); a.ok(K.d.campanhaNova);
 });
 test('config de som sobrevive ao apagar progresso', () => { const J = jog(); J.d.cfg.som = false; J.d.moedas = 5; J.apagarTudo(); a.equal(J.d.moedas, 100); a.equal(J.d.cfg.som, false); });

@@ -3,7 +3,7 @@
    Cada operação altera tudo e grava uma vez só (funciona como uma transação). */
 (function (CL) {
   'use strict';
-  const VERSAO = 2;
+  const VERSAO = 3;
   const novo = () => ({
     v: VERSAO, criado: Date.now(), moedas: CL.config.moedasIniciais, pagos: {}, historico: [],
     fases: {}, partidas: {}, atual: null, dias: {}, seq: { n: 0, ultimo: null, melhor: 0 }, diarios: {},
@@ -11,9 +11,15 @@
     est: { palavras: 0, secretasAntes: 0, dicas: 0, gastas: 0, ganhas: 0, semDicas: 0 }
   });
   /* Migrações futuras: acrescente aqui { 1: d => {...; d.v = 2} } sem apagar as antigas. */
+  /* Campanha refeita: moedas, estatísticas, sequência e diários continuam; fases e prêmios de fase recomeçam. */
+  function reiniciarCampanha(d) {
+    d.campanhaNova = d.campanhaNova || Object.keys(d.fases || {}).length > 0;
+    d.fases = {}; d.partidas = {}; d.atual = null; delete d.diarioFase;
+    Object.keys(d.pagos || {}).forEach((k) => { if (/^(fase|cap|mundo):|^(sec|limpa):[mn]\d/.test(k)) delete d.pagos[k]; });
+  }
   const migracoes = {
-    /* 1.1.0: campanha nova. Moedas, estatísticas, sequência e diários continuam; as fases recomeçam. */
-    1: (d) => { d.campanhaNova = Object.keys(d.fases || {}).length > 0; d.fases = {}; d.partidas = {}; d.atual = null; d.v = 2; }
+    1: (d) => { reiniciarCampanha(d); d.v = 2; },          // 1.1: temas variados e níveis
+    2: (d) => { reiniciarCampanha(d); d.v = 3; }           // 1.2: assuntos misturados dentro da fase
   };
   const dia = (d) => { const x = d || new Date(); return x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0'); };
   const diaMais = (k, n) => { const [a, m, d] = k.split('-').map(Number); return dia(new Date(a, m - 1, d + n)); };
@@ -114,6 +120,11 @@
       const v = [];
       CL.conteudo.mundos.forEach((m, i) => { if (this.mundoAberto(i)) v.push(m.id); m.capitulos.forEach((c, j) => { if (this.capituloAberto(i, j)) v.push(c.id); }); });
       return v;
+    }
+    /* Tabuleiro do dia: gerado uma vez e guardado, para a partida não mudar nem se o jogo for atualizado. */
+    faseDiaria(k) {
+      const g = this.d.diarioFase; if (g && g.diario === k) return g;
+      this.d.diarioFase = CL.diario.gerar(k); this.salvar(); return this.d.diarioFase;
     }
     diarioFeito(k) { return !!this.d.diarios[k || this.hoje()]; }
     limparDiariosVelhos() {                   // partidas diárias de outros dias não voltam

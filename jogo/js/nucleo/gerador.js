@@ -50,7 +50,10 @@
 
   function tentar(palavras, rnd, larg, alt) {
     const grade = new Map(), postas = [], lim = { l0: 99, l1: 0, c0: 99, c1: 0, larg, alt };
-    let fila = embaralhar(palavras.map((_, i) => i), rnd).sort((a, b) => palavras[b].length - palavras[a].length + (rnd() - 0.5) * 3);
+    /* O sorteio acontece ANTES de ordenar. Sortear dentro do sort() daria tabuleiros diferentes
+       para a mesma semente, porque cada motor chama a comparação em uma ordem. */
+    const peso = palavras.map((p) => p.length + rnd() * 3);
+    let fila = embaralhar(palavras.map((_, i) => i), rnd).sort((a, b) => peso[b] - peso[a]);
     const p0 = fila.shift(), dir0 = palavras[p0].length > larg ? 'V' : palavras[p0].length > alt ? 'H' : rnd() < 0.6 ? 'H' : 'V';
     if (palavras[p0].length > (dir0 === 'H' ? larg : alt)) return null;
     colocar(grade, palavras[p0], 45, 45, dir0, lim); postas.push({ i: p0, l: 45, c: 45, d: dir0 });

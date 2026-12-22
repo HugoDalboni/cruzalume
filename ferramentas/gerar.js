@@ -30,14 +30,15 @@ for (const arq of arquivos) {
     if (l.startsWith('mundo ')) { const [id, nome, sobre, cena] = campos(l.slice(6)); m = { id, nome, sobre, cena, capitulos: [] }; }
     else if (l.startsWith('capitulo ')) { const [nome] = campos(l.slice(9)); c = { id: `${m.id}c${m.capitulos.length + 1}`, nome, fases: [] }; m.capitulos.push(c); }
     else if (l.startsWith('fase ')) {
-      const [titulo, r, p, cat] = campos(l.slice(5)); if (!cat) erros.push(`${onde}: fase sem categoria`); f = { cat, id: `${c.id}f${c.fases.length + 1}`, titulo, bruto: [], sec: { r, p }, onde }; c.fases.push(f);
+      const [r, p] = campos(l.slice(5)); f = { id: `${c.id}f${c.fases.length + 1}`, bruto: [], sec: { r, p }, onde }; c.fases.push(f);
       if (!p) erros.push(`${onde}: secreta sem pista`);
       const b = T.semAcento(r); if (secretas.has(b)) erros.push(`${onde}: secreta ${r} repetida`); secretas.set(b, onde);
-      if (palavrasDe(titulo + ' ' + p).includes(b)) erros.push(`${onde}: título ou pista entrega a secreta ${r}`);
+      if (palavrasDe(p || '').includes(b)) erros.push(`${onde}: a pista entrega a secreta ${r}`);
     } else {
-      const [r, p, x, m2] = campos(l); conferirPergunta(onde, r, p, x, m2, vistas);
+      const [r, p, x, m2, cat] = campos(l); if (!cat) erros.push(`${onde}: ${r} sem assunto`);
+      if (f.bruto.some((q) => q.c === cat)) erros.push(`${onde}: assunto "${cat}" repetido na fase (as palavras de uma fase devem ser de assuntos diferentes)`); conferirPergunta(onde, r, p, x, m2, vistas);
       [p, m2].forEach((q) => { if (pistas.has(q)) erros.push(`${onde}: pista repetida`); pistas.add(q); });
-      f.bruto.push({ r, p, x, m: m2, c: f.cat, onde }); total++;
+      f.bruto.push({ r, p, x, m: m2, c: cat, onde }); total++;
     }
   }
   m.capitulos.forEach((cap, j) => {
@@ -46,8 +47,8 @@ for (const arq of arquivos) {
       const resp = fa.bruto.map((x) => x.r);
       /* Uma pista não pode citar outra resposta da mesma fase, nem a secreta. */
       const alvo = resp.concat(fa.sec.r);
-      fa.bruto.forEach((x) => alvo.forEach((o) => { if (o !== x.r && palavrasDe([x.p, x.x, x.m, fa.titulo].join(' ')).includes(T.semAcento(o))) erros.push(`${x.onde}: pista de ${x.r} cita ${o}, da mesma fase`); }));
-      resp.forEach((o) => { if (palavrasDe(fa.sec.p + ' ' + fa.titulo).includes(T.semAcento(o))) erros.push(`${fa.onde}: secreta/título cita ${o}`); });
+      fa.bruto.forEach((x) => alvo.forEach((o) => { if (o !== x.r && palavrasDe([x.p, x.x, x.m].join(' ')).includes(T.semAcento(o))) erros.push(`${x.onde}: pista de ${x.r} cita ${o}, da mesma fase`); }));
+      resp.forEach((o) => { if (palavrasDe(fa.sec.p).includes(T.semAcento(o))) erros.push(`${fa.onde}: pista da secreta cita ${o}`); });
       if (secretas.has(T.semAcento(resp.join('')))) erros.push(fa.id);
       const maior = Math.max(...resp.map((r) => [...r].length));
       let [larg, alt] = LIMITES[Math.min(j, 4)]; let disp = null, sec = null;
@@ -57,10 +58,10 @@ for (const arq of arquivos) {
           if (disp) sec = CL.gerador.marcarSecreta(resp, disp, fa.sec.r, 7 + t);
         }
       }
-      if (!disp) { erros.push(`${fa.id} (${fa.titulo}): não consegui cruzar ${resp.join(', ')}`); return null; }
+      if (!disp) { erros.push(`${fa.id} (${fa.onde}): não consegui cruzar ${resp.join(', ')}`); return null; }
       if (!sec) { erros.push(`${fa.id}: faltam letras para a secreta ${fa.sec.r}`); return null; }
       resumo.push({ id: fa.id, n: resp.length, larg: disp.larg, alt: disp.alt, x: disp.cruzamentos });
-      return { id: fa.id, titulo: fa.titulo, dif: Math.min(5, j + 1), larg: disp.larg, alt: disp.alt,
+      return { id: fa.id, dif: Math.min(5, j + 1), larg: disp.larg, alt: disp.alt,
         palavras: disp.itens.map((p) => { const o = fa.bruto[p.i]; return { id: 'p' + (p.i + 1), r: o.r, p: o.p, x: o.x, m: o.m, c: o.c, l: p.l, k: p.c, d: p.d }; }),
         secreta: { r: fa.sec.r, p: fa.sec.p, celulas: sec } };
     });

@@ -81,13 +81,14 @@ with sync_playwright() as pw:
     g.evaluate("CL.ui.ir('mapa',{mundo:0})"); foto(g, '11-mapa'); g.tap('[data-m="1"]'); ok('Conclua mais' in g.inner_text('.trava'), 'mundo 2 mostra a condição'); foto(g, '12-mundo2'); g.tap('[data-m="2"]'); foto(g, '13-mundo3')
     # níveis
     g.evaluate("CL.ui.ir('mapa',{mundo:0})"); g.tap('#nv'); g.tap('.op-nivel[data-n="3"]'); ok('Difícil' in g.inner_text('#nv'), 'mapa troca a dificuldade')
-    g.tap('[data-f=n1c1f4]'); f = g.evaluate("CL.conteudo.achar('n1c1f4').fase"); ok(g.inner_text('#pista p >> nth=0') == f['palavras'][0]['m'], 'difícil usa a pista esperta'); foto(g, '13a-dificil')
+    g.tap('[data-f=n1c1f4]'); f = g.evaluate("CL.conteudo.achar('n1c1f4').fase"); ok(g.inner_text('#pista p >> nth=0') == f['palavras'][0]['m'], 'difícil usa a pista esperta'); ok(g.locator('.assunto').count() == 0, 'difícil esconde o assunto'); foto(g, '13a-dificil')
     g.tap('#dica'); g.wait_for_timeout(300); ok(g.locator('[data-d=letra] strong').inner_text() == '20' and 'Difícil' in g.inner_text('[data-d=extra]'), 'difícil: dica em dobro, sem pista extra'); foto(g, '13b-dicas-dificil')
-    g.tap('#mudaN'); g.tap('.op-nivel[data-n="1"]'); ok(g.inner_text('#pista p >> nth=0') == f['palavras'][0]['p'], 'trocar no meio da fase muda a pista')
+    g.tap('#mudaN'); g.tap('.op-nivel[data-n="1"]'); ok(g.inner_text('#pista p >> nth=0') == f['palavras'][0]['p'], 'trocar no meio da fase muda a pista'); ok(g.inner_text('.assunto') == f['palavras'][0]['c'], 'fácil mostra o assunto')
     # diário
-    g.evaluate("CL.ui.ir('diario')"); foto(g, '14-diario'); g.tap('#jogarD'); f = g.evaluate("CL.diario.gerar(CL.jogador.hoje())"); foto(g, '15-diario-jogo'); resolver_fase(g, f)
+    g.evaluate("CL.ui.ir('diario')"); foto(g, '14-diario'); g.tap('#jogarD'); f = g.evaluate("CL.jogador.faseDiaria(CL.jogador.hoje())"); foto(g, '15-diario-jogo'); resolver_fase(g, f)
     ok('Desafio do dia' in g.inner_text('.ganhos'), 'diário paga'); m = moedas(g); g.tap('#sair'); ok(tela(g) == 'inicio' and 'Feito' in g.inner_text('[data-ir=diario]'), 'início mostra diário feito'); g.tap('[data-ir=diario]'); ok(g.locator('#jogarD').count() == 0, 'diário não paga de novo'); foto(g, '16-diario-feito')
     g.evaluate("CL.ui.ir('premios')"); foto(g, '17-premios')
+    v = g.evaluate("()=>{const s=new Set();for(let i=0;i<150;i++)s.add(JSON.stringify(CL.diario.gerar('2026-12-22')));for(let i=0;i<150;i++)s.add(JSON.stringify(CL.gerador.montar(['MINOTAURO','HAWKING','CHILE','MOUSE','VAR'],{semente:9,tentativas:40}))+'#');return s.size}"); ok(v == 2, 'mesma data gera sempre o mesmo tabuleiro')
     # ajustes persistem
     g.evaluate("CL.ui.ir('ajustes')"); [g.tap(f'[data-c={k}]') for k in ('som', 'musica', 'vibra')]; foto(g, '18-ajustes')
     for b in ('aj', 'cr', 'pv'): g.tap('#' + b); ok(g.locator('.painel').is_visible(), 'abre ' + b); g.tap('.painel [data-fechar] >> nth=-1')
@@ -106,7 +107,7 @@ with sync_playwright() as pw:
             if v: ruim.append((w, h, nome, v[:3]))
         r = g.evaluate("""async()=>{const o=[];let m=99,tk=99;const nx=()=>new Promise(q=>setTimeout(q,0));for(const id of CL.conteudo.ordem){CL.ui.ir('jogo',{id});await nx();const p=document.querySelector('.palco').getBoundingClientRect(),q=document.querySelector('.grade').getBoundingClientRect(),k=document.querySelector('.teclado').getBoundingClientRect();
           const cs=[...document.querySelectorAll('.casa')].map(e=>e.getBoundingClientRect());m=Math.min(m,...cs.map(c=>Math.min(c.width,c.height)));tk=Math.min(tk,document.querySelector('.tc').getBoundingClientRect().height);
-          if(q.top<p.top-1||q.bottom>p.bottom+1||q.left<p.left||q.right>p.right||k.bottom>innerHeight+1||cs.some(c=>Math.abs(c.width-c.height)>1.5))o.push(id);const s=document.querySelector('.secreta div');if(s.getBoundingClientRect().right>document.querySelector('.secreta').getBoundingClientRect().right)o.push(id+' secreta'); const pi=document.querySelector('#pista');for(const p of CL.conteudo.achar(id).fase.palavras.flatMap(p=>[p,{r:p.r+' esperta',p:p.m}])){const d=document.createElement('p');d.textContent=p.p;pi.lastElementChild.replaceWith(d);CL.ajustarPista();if(pi.scrollHeight>pi.parentNode.clientHeight)o.push(p.r+' pista')}} return [o,m,tk]}""")
+          if(q.top<p.top-1||q.bottom>p.bottom+1||q.left<p.left||q.right>p.right||k.bottom>innerHeight+1||cs.some(c=>Math.abs(c.width-c.height)>1.5))o.push(id);const s=document.querySelector('.secreta div');if(s.getBoundingClientRect().right>document.querySelector('.secreta').getBoundingClientRect().right)o.push(id+' secreta'); const pi=document.querySelector('#pista');for(const p of CL.conteudo.achar(id).fase.palavras.flatMap(p=>[p,{r:p.r+' esperta',p:p.m,c:p.c}])){const d=document.createElement('p');d.textContent=p.p;const as=pi.querySelector('.assunto');if(as&&p.c)as.textContent=p.c;pi.lastElementChild.replaceWith(d);CL.ajustarPista();if(pi.scrollHeight>pi.parentNode.clientHeight)o.push(p.r+' pista')}} return [o,m,tk]}""")
         print(f'      {w}x{h}: menor casa {r[1]:.0f}px, tecla {r[2]:.0f}px'); r[0] and ruim.append((w, h, r[0][:5]))
     ok(not ruim, 'telas e 75 fases cabem em 6 tamanhos ' + str(ruim or ''))
     if FOTOS:

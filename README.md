@@ -1,13 +1,13 @@
 # Cruzalume
 
-Jogo Android de palavras cruzadas temáticas, original e 100% offline. São 75 fases (3 mundos, 5 capítulos por mundo, 5 fases por capítulo), 467 palavras de campanha, cada uma com pista direta, pista extra e pista esperta e um desafio diário com banco próprio de 121 palavras. Cada capítulo mistura temas (mitologia, cinema, ciência, economia, esportes...).
+Jogo Android de palavras cruzadas, original e 100% offline. São 75 fases (3 mundos, 5 capítulos por mundo, 5 fases por capítulo), 467 palavras de campanha, cada uma com pista direta, pista extra e pista esperta e um desafio diário com banco próprio de 121 palavras. Cada palavra de uma fase é de um assunto diferente (são 34 assuntos). O desafio diário é a exceção: tem um tema por dia.
 
 ## Dificuldade
 | Nível | Pista | Dicas | Prêmio por fase |
 |---|---|---|---|
 | Fácil | direta | preço normal, com pista extra | 20 |
 | Médio (padrão) | esperta | preço normal; dá para comprar a pista direta | 30 |
-| Difícil | esperta | dobro do preço, sem pista extra | 50 |
+| Difícil | esperta, sem mostrar o assunto | dobro do preço, sem pista extra | 50 |
 
 Rejogar num nível maior paga só a diferença. Trocar no meio da fase é permitido, e o prêmio segue o nível mais fácil usado.
 
@@ -40,11 +40,11 @@ Copie o APK, toque nele e permita "instalar apps desconhecidos" para o gerenciad
 1. Em `conteudo-fonte/mundoN.txt`, escreva:
    ```
    capitulo Nome do capítulo
-   fase Título | SECRETA | Pista da secreta | Categoria
-   RESPOSTA | Pista direta | Pista extra | Pista esperta
+   fase SECRETA | Pista da secreta
+   RESPOSTA | Pista direta | Pista extra | Pista esperta | Assunto
    ```
    Respostas com 3 a 10 letras maiúsculas, acentuadas, sem espaço nem hífen. As letras da secreta precisam existir nas respostas da fase.
-2. Rode `node ferramentas/gerar.js`. Ele recusa resposta repetida, pista que entrega a resposta (dela ou de outra da mesma fase) e secreta impossível, e aponta a linha do erro.
+2. Rode `node ferramentas/gerar.js`. Ele recusa resposta repetida, assunto repetido na mesma fase, pista que entrega a resposta (dela ou de outra da mesma fase) e secreta impossível, e aponta a linha do erro.
 3. Rode `node --test testes/nucleo.test.js`.
 
 **Mundo novo:** crie `mundo4.txt` (primeira linha: `mundo n4 | Nome | Descrição | floresta`), gere e inclua `<script src="conteudo/n4.js"></script>` no `index.html`. O cenário pode ser `floresta`, `ceu` ou `oficina`; um cenário novo entra em `arte.js` e ganha cores em `estilo.css`.
@@ -61,8 +61,8 @@ Cada letra digitada grava o estado inteiro. São duas gavetas em rodízio (A e B
 Não há anúncios nem compras. O ponto de entrada seria um novo motivo em `Jogador._pagar(chave, n, motivo)` (por exemplo, anúncio opcional que dá moedas). Pacotes de fases são só mundos novos.
 
 ## Testes
-- `node --test testes/nucleo.test.js`: 22 testes de regras, inclusive terminar as 75 fases e 731 dias de desafio diário.
-- `python3 testes/telas.py`: 48 verificações com toques num Chromium offline, em 6 tamanhos de tela.
+- `node --test testes/nucleo.test.js`: 23 testes de regras, inclusive terminar as 75 fases e 731 dias de desafio diário.
+- `python3 testes/telas.py`: 51 verificações com toques num Chromium offline, em 6 tamanhos de tela.
 
 | Exigido | Onde é testado |
 |---|---|
