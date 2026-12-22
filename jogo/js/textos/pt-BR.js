@@ -1,0 +1,48 @@
+/* Todos os textos da interface. Para traduzir, copie este arquivo, troque o código
+   do idioma e carregue-o no index.html. As fases ficam em conteudo/. */
+(function (CL) {
+  'use strict';
+  CL.idiomas = CL.idiomas || {};
+  CL.idiomas['pt-BR'] = {
+    nomeIdioma: 'Português (Brasil)',
+    continuar: 'Continuar', jogar: 'Jogar', mapa: 'Mapa', escolherFase: 'Escolher fase no mapa', primeiraFase: 'Começar a primeira fase',
+    diario: 'Desafio do dia', diarioFeito: 'Feito! Volte amanhã', diarioChamada: 'Vale {n} moedas', premios: 'Prêmios', ajustes: 'Ajustes', voltar: 'Voltar',
+    progressoGeral: '{a} de {b} fases', tudoFeito: 'Você concluiu todas as fases',
+    fase: 'Fase {n}', moedas: 'moedas', saldo: 'Saldo: {n} moedas',
+    letras: '{n} letras', horizontal: 'horizontal', vertical: 'vertical', secreta: 'Palavra secreta', secretaDica: 'Toque para arriscar e ganhar bônus',
+    dica: 'Dica', pistaAnterior: 'Pista anterior', proximaPista: 'Próxima pista', apagar: 'Apagar', acento: 'Trocar acento da última letra',
+    errou: 'Ainda não é essa. Confira as letras.', acertou: 'Palavra certa!', secretaAntes: 'Você achou a palavra secreta!', jaPronta: 'Esta palavra já está pronta.',
+    dicasTitulo: 'Escolha uma dica', dicasPara: 'Para a palavra selecionada',
+    dExtra: 'Pista extra', dExtraSobre: 'Mais uma informação sobre a resposta', dLetra: 'Uma letra', dLetraSobre: 'Acende uma letra sorteada',
+    dEscolher: 'Letra à sua escolha', dEscolherSobre: 'Você toca na casa que quer acender', dResolver: 'Palavra inteira', dResolverSobre: 'Mostra a resposta completa',
+    gastar: 'Gastar {n} moedas', gastarPergunta: 'Usar "{d}"?', gastarConta: 'Seu saldo vai de {a} para {b} moedas.', cancelar: 'Cancelar',
+    semSaldo: 'Faltam {n} moedas. Conclua fases ou o desafio do dia para ganhar mais.', semExtraSecreta: 'A palavra secreta não tem pista extra.', extraAberta: 'A pista extra já está aberta.',
+    toqueCasa: 'Toque na casa que quer acender.', escolhaCancelada: 'Nada foi gasto.', casaInvalida: 'Escolha uma casa vazia da palavra selecionada.',
+    vitoria: 'Tudo aceso!', palavrasAchadas: 'Palavras', recebidas: 'Moedas ganhas', proximaFase: 'Próxima fase', verMapa: 'Voltar ao mapa', inicio: 'Voltar ao início',
+    motivo: { fase: 'Fase concluída', secreta: 'Palavra secreta', secretaAntes: 'Secreta adivinhada antes', semDicas: 'Sem usar dicas', capitulo: 'Capítulo completo', mundo: 'Mundo completo', diario: 'Desafio do dia', sequencia: 'Dia de jogo em sequência' },
+    semPremio: 'Fase rejogada: o prêmio já foi pago na primeira vez.', abriuCapitulo: 'Novo capítulo aberto: {n}', abriuMundo: 'Novo mundo aberto: {n}',
+    capitulo: 'Capítulo {n}', fechadoCap: 'Conclua mais {n} do capítulo anterior', fechadoCap1: 'Conclua mais 1 fase do capítulo anterior', fechadoMundo: 'Conclua mais {n} em {m} para abrir', faseN: '{n} fases', fase1: '1 fase',
+    rejogar: 'Jogar de novo?', rejogarSobre: 'Você já concluiu "{t}". Dá para rejogar, mas sem ganhar o prêmio outra vez.', rejogarSim: 'Jogar de novo',
+    diarioTema: 'Tema de hoje', diarioJogar: 'Jogar o desafio', diarioContinuar: 'Continuar o desafio', diarioSobre: 'Um tabuleiro novo por dia, montado no seu aparelho. Funciona sem internet.', diarioConcluido: 'Desafio de hoje concluído. O próximo abre à meia-noite.', diarioHistorico: 'Últimos 14 dias', diarioSecreta: 'Secreta: {s}',
+    sequencia: 'Sequência de dias', sequenciaN: '{n} dias seguidos', sequencia1: '1 dia seguido', sequencia0: 'Conclua uma fase hoje para começar', sequenciaMelhor: 'Recorde: {n}', diaN: 'Dia {n}', ganhou: 'pago',
+    comoGanhar: 'Como ganhar moedas', precos: 'Preço das dicas', historico: 'Últimos prêmios', historicoVazio: 'Seus prêmios aparecem aqui assim que você concluir a primeira fase.', numeros: 'Seus números',
+    est: { fases: 'fases concluídas', palavras: 'palavras descobertas', secretasAntes: 'secretas adivinhadas antes', semDicas: 'fases sem dicas', dicas: 'dicas usadas', melhor: 'recorde de dias seguidos' },
+    som: 'Efeitos sonoros', musica: 'Música', vibracao: 'Vibração', idioma: 'Idioma', ligado: 'ligado', desligado: 'desligado',
+    comoJogar: 'Como jogar', creditos: 'Créditos', privacidade: 'Política de privacidade', apagarTudo: 'Apagar meu progresso', apagarPergunta: 'Apagar todo o progresso?', apagarSobre: 'Fases, moedas e estatísticas voltam ao zero. Não dá para desfazer.', apagarSim: 'Apagar tudo', apagado: 'Progresso apagado.',
+    versao: 'Versão {v}', falhaSalvar: 'Não consegui salvar. Verifique o espaço livre do aparelho.', entendi: 'Entendi', fechar: 'Fechar', maisIdiomas: 'Outros idiomas poderão ser adicionados em atualizações.',
+    ajuda: [
+      ['Escolha uma palavra', 'Toque na grade. A pista aparece logo acima do teclado. Tocar de novo num cruzamento troca a direção.'],
+      ['Digite a resposta', 'Não precisa de acento: MACA vale como MAÇÃ. Se quiser acentuar, use a tecla Á depois da letra.'],
+      ['Aproveite os cruzamentos', 'Cada letra certa também aparece nas palavras que passam por ela.'],
+      ['Descubra a secreta', 'As casas com número vermelho no canto formam a palavra secreta, nessa ordem. Adivinhe antes do fim e ganhe bônus.']
+    ],
+    textoCreditos: ['Cruzalume é um jogo original: nome, mascote, ilustrações, sons, código e perguntas foram criados para ele.', 'Conteúdo, código e arte produzidos com apoio de inteligência artificial (Claude, da Anthropic).', 'Fontes: Grandstander e Atkinson Hyperlegible, sob a licença SIL Open Font License 1.1.'],
+    textoPrivacidade: ['O Cruzalume não coleta, não envia e não compartilha dados pessoais.', 'Progresso, moedas e ajustes ficam somente neste aparelho. O aplicativo Android nem pede permissão de internet.', 'Não há anúncios, compras, cadastro nem rastreamento nesta versão.', 'A única permissão usada é a de vibração, que você pode desligar em Ajustes.', 'Para apagar seus dados, use "Apagar meu progresso" em Ajustes ou desinstale o aplicativo.']
+  };
+  let atual = 'pt-BR';
+  CL.definirIdioma = (i) => { if (CL.idiomas[i]) atual = i; };
+  CL.t = function (k, v) {
+    const s = k.split('.').reduce((o, x) => (o ? o[x] : undefined), CL.idiomas[atual]) ?? k;
+    return typeof s === 'string' && v ? s.replace(/\{(\w+)\}/g, (_, x) => v[x]) : s;
+  };
+})(globalThis.CL = globalThis.CL || {});

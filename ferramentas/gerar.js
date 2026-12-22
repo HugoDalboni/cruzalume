@@ -1,0 +1,88 @@
+/* Lê conteudo-fonte/*.txt, valida as perguntas, monta os tabuleiros
+   e grava jogo/conteudo/*.js. Uso: node ferramentas/gerar.js */
+const fs = require('fs'), path = require('path');
+const CL = require('./base');
+const raiz = path.join(__dirname, '..'), fonte = path.join(raiz, 'conteudo-fonte'), saida = path.join(raiz, 'jogo', 'conteudo');
+const erros = [], avisos = [], T = CL.texto;
+const campos = (s) => s.split('|').map((x) => x.trim());
+const palavrasDe = (s) => T.semAcento(s).split(/[^A-Z0-9]+/).filter(Boolean);
+const linhas = (f) => fs.readFileSync(path.join(fonte, f), 'utf8').normalize('NFC').split(/\r?\n/).map((l, n) => ({ l: l.trim(), n: n + 1 })).filter((x) => x.l && x.l[0] !== '#');
+
+function conferirPergunta(onde, r, p, x, vistas) {
+  if (!/^\p{Lu}{3,10}$/u.test(r)) erros.push(`${onde}: resposta inválida "${r}" (3 a 10 letras maiúsculas, sem espaço ou hífen)`);
+  if (!p) erros.push(`${onde}: ${r} sem pista`);
+  if (x !== null && !x) erros.push(`${onde}: ${r} sem dica extra`);
+  const b = T.semAcento(r);
+  if (palavrasDe(p + ' ' + (x || '')).some((w) => w === b || (b.length > 4 && w.startsWith(b)))) erros.push(`${onde}: a pista entrega a resposta ${r}`);
+  if ((p || '').length > 78) avisos.push(`${onde}: pista longa (${p.length}) em ${r}`);
+  if (vistas.has(b)) erros.push(`${onde}: ${r} já usada em ${vistas.get(b)}`); else vistas.set(b, onde);
+}
+
+/* ---------- campanha ---------- */
+const vistas = new Map(), secretas = new Map(), pistas = new Set(); let total = 0; const resumo = [];
+const LIMITES = [[9, 7], [9, 7], [9, 8], [9, 8], [9, 9]];       // [colunas, linhas] por capítulo
+const arquivos = fs.readdirSync(fonte).filter((f) => /^mundo\d+\.txt$/.test(f)).sort((a, b) => parseInt(a.slice(5)) - parseInt(b.slice(5)));
+for (const arq of arquivos) {
+  let m, c, f;
+  for (const { l, n } of linhas(arq)) {
+    const onde = `${arq}:${n}`;
+    if (l.startsWith('mundo ')) { const [id, nome, sobre, cena] = campos(l.slice(6)); m = { id, nome, sobre, cena, capitulos: [] }; }
+    else if (l.startsWith('capitulo ')) { const [nome, cat] = campos(l.slice(9)); c = { id: `${m.id}c${m.capitulos.length + 1}`, nome, cat, fases: [] }; m.capitulos.push(c); }
+    else if (l.startsWith('fase ')) {
+      const [titulo, r, p] = campos(l.slice(5)); f = { id: `${c.id}f${c.fases.length + 1}`, titulo, bruto: [], sec: { r, p }, onde }; c.fases.push(f);
+      if (!p) erros.push(`${onde}: secreta sem pista`);
+      const b = T.semAcento(r); if (secretas.has(b)) erros.push(`${onde}: secreta ${r} repetida`); secretas.set(b, onde);
+      if (palavrasDe(titulo + ' ' + p).includes(b)) erros.push(`${onde}: título ou pista entrega a secreta ${r}`);
+    } else {
+      const [r, p, x, cat] = campos(l); conferirPergunta(onde, r, p, x, vistas);
+      if (pistas.has(p)) erros.push(`${onde}: pista repetida`); pistas.add(p);
+      f.bruto.push({ r, p, x, c: cat || c.cat, onde }); total++;
+    }
+  }
+  m.capitulos.forEach((cap, j) => {
+    if (cap.fases.length !== 5) erros.push(`${cap.id}: esperava 5 fases, tem ${cap.fases.length}`);
+    cap.fases = cap.fases.map((fa) => {
+      const resp = fa.bruto.map((x) => x.r);
+      /* Uma pista não pode citar outra resposta da mesma fase, nem a secreta. */
+      const alvo = resp.concat(fa.sec.r);
+      fa.bruto.forEach((x) => alvo.forEach((o) => { if (o !== x.r && palavrasDe(x.p + ' ' + x.x + ' ' + fa.titulo).includes(T.semAcento(o))) erros.push(`${x.onde}: pista de ${x.r} cita ${o}, da mesma fase`); }));
+      resp.forEach((o) => { if (palavrasDe(fa.sec.p + ' ' + fa.titulo).includes(T.semAcento(o))) erros.push(`${fa.onde}: secreta/título cita ${o}`); });
+      if (secretas.has(T.semAcento(resp.join('')))) erros.push(fa.id);
+      const maior = Math.max(...resp.map((r) => [...r].length));
+      let [larg, alt] = LIMITES[Math.min(j, 4)]; let disp = null, sec = null;
+      for (let extra = 0; extra < 4 && !sec; extra++) {
+        for (let t = 0; t < 6 && !sec; t++) {
+          disp = CL.gerador.montar(resp, { larg: Math.min(9, Math.max(larg, maior) + extra), alt: Math.min(10, alt + extra), semente: CL.gerador.hash(fa.id) + t, tentativas: 1500 });
+          if (disp) sec = CL.gerador.marcarSecreta(resp, disp, fa.sec.r, 7 + t);
+        }
+      }
+      if (!disp) { erros.push(`${fa.id} (${fa.titulo}): não consegui cruzar ${resp.join(', ')}`); return null; }
+      if (!sec) { erros.push(`${fa.id}: faltam letras para a secreta ${fa.sec.r}`); return null; }
+      resumo.push({ id: fa.id, n: resp.length, larg: disp.larg, alt: disp.alt, x: disp.cruzamentos });
+      return { id: fa.id, titulo: fa.titulo, dif: Math.min(5, j + 1), larg: disp.larg, alt: disp.alt,
+        palavras: disp.itens.map((p) => { const o = fa.bruto[p.i]; return { id: 'p' + (p.i + 1), r: o.r, p: o.p, x: o.x, c: o.c, l: p.l, k: p.c, d: p.d }; }),
+        secreta: { r: fa.sec.r, p: fa.sec.p, celulas: sec } };
+    });
+    delete cap.cat;
+  });
+  const corpo = m.capitulos.map((cap) => ` {"id":"${cap.id}","nome":${JSON.stringify(cap.nome)},"fases":[\n` + cap.fases.map((x) => '  ' + JSON.stringify(x)).join(',\n') + '\n ]}').join(',\n');
+  m.arq = `${m.id}.js`; m.texto = `/* Gerado por ferramentas/gerar.js a partir de conteudo-fonte/${arq}. Não edite aqui. */\nCL.conteudo.registrar({"id":"${m.id}","nome":${JSON.stringify(m.nome)},"sobre":${JSON.stringify(m.sobre)},"cena":"${m.cena}","capitulos":[\n${corpo}\n]});\n`;
+  if (!erros.length) fs.writeFileSync(path.join(saida, m.arq), m.texto);
+}
+
+/* ---------- desafio diário ---------- */
+const temas = []; let tema;
+for (const { l, n } of linhas('diario.txt')) {
+  const onde = `diario.txt:${n}`;
+  if (l.startsWith('tema ')) { const [id, titulo, categoria] = campos(l.slice(5)); tema = { id, titulo, categoria, secretas: [], palavras: [] }; temas.push(tema); }
+  else if (/^s\s/.test(l)) { const [r, p] = campos(l.slice(2)); tema.secretas.push({ r, p }); }
+  else { const [r, p, x] = campos(l); conferirPergunta(onde, r, p, x, vistas); tema.palavras.push({ r, p, x }); }
+}
+temas.forEach((t) => { if (t.palavras.length < 12) erros.push(`tema ${t.id}: mínimo de 12 palavras`); });
+if (!erros.length) fs.writeFileSync(path.join(saida, 'diario.js'), '/* Gerado por ferramentas/gerar.js a partir de conteudo-fonte/diario.txt. Não edite aqui. */\nCL.conteudo.registrarDiario([\n' + temas.map((t) => JSON.stringify(t)).join(',\n') + '\n]);\n');
+
+avisos.forEach((a) => console.log('aviso  ' + a));
+if (erros.length) { erros.forEach((e) => console.log('ERRO   ' + e)); console.log(`\n${erros.length} erro(s). Nada incompleto foi publicado.`); process.exit(1); }
+const med = (k) => (resumo.reduce((s, r) => s + r[k], 0) / resumo.length).toFixed(1), mx = (k) => Math.max(...resumo.map((r) => r[k]));
+console.log(`${resumo.length} fases, ${total} perguntas; ${temas.length} temas diários com ${temas.reduce((s, t) => s + t.palavras.length, 0)} perguntas`);
+console.log(`grade máxima ${mx('larg')}x${mx('alt')}, média ${med('larg')}x${med('alt')}, cruzamentos por fase ${med('x')}`);

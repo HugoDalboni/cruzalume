@@ -1,0 +1,177 @@
+mundo m1 | Trilhas da Terra | Bichos, plantas, águas e paisagens do planeta | floresta
+
+capitulo Bichos por perto | Animais
+fase No quintal | TOCA | Buraco no chão que serve de abrigo a um bicho
+GATO | Ronrona, mia e costuma cair em pé | É o rival clássico do rato
+GALINHA | Ave que cacareja e bota os ovos do café da manhã | Seus filhotes são os pintinhos
+COELHO | Orelhudo que anda aos saltos | É símbolo da Páscoa
+PATO | Ave de bico achatado que faz quá-quá | Os pés com membranas ajudam a nadar
+CABRA | Fêmea do bode | Seu leite vira um queijo famoso
+fase Na fazenda | CURRAL | Cercado onde se recolhe o gado
+VACA | Fêmea do boi, grande produtora de leite | Diz-se que ela muge
+CAVALO | Animal que relincha e galopa | Usa ferradura, sela e rédea
+OVELHA | Animal que fornece lã | É a fêmea do carneiro
+PORCO | Dele vêm o bacon e o presunto | Tem focinho redondo e rabo enrolado
+BURRO | Animal híbrido, filho de jumento com égua | Tem fama de teimoso e carrega peso
+fase Vida selvagem | FERA | Animal selvagem e feroz
+LEÃO | Felino com juba, chamado de rei da selva | Também dá nome a um signo do zodíaco
+ZEBRA | Animal africano de listras pretas e brancas | É também a gíria para um resultado inesperado
+GIRAFA | O animal terrestre mais alto do mundo | O pescoço comprido alcança folhas no alto
+TIGRE | Maior dos felinos, tem pelagem listrada | Vive na Ásia e tem pelo alaranjado
+MACACO | Primata que pula de galho em galho | Na oficina, também é o que levanta o carro
+fase No fundo do mar | PRAIA | Faixa de areia à beira do mar
+BALEIA | Mamífero gigante que solta jato pelo dorso | A azul é o maior animal do planeta
+POLVO | Molusco de oito braços com ventosas | Solta tinta para fugir
+TUBARÃO | Peixe temido, de barbatana que corta a água | Troca de dentes a vida inteira
+GOLFINHO | Mamífero marinho brincalhão que usa sons para se localizar | É parente do boto
+SIRI | Crustáceo que nada com patas em forma de remo | É parecido com o caranguejo
+fase Quem tem asas | GALHO | Parte da árvore onde o pássaro pousa
+CORUJA | Ave noturna que é símbolo da sabedoria | Gira a cabeça quase toda para trás
+ABELHA | Inseto que fabrica mel | Vive em colmeia com uma rainha
+MORCEGO | Único mamífero capaz de voar de verdade | Dorme de cabeça para baixo
+PAPAGAIO | Ave verde que imita a fala humana | No Nordeste e em outros lugares, também é nome de pipa
+BORBOLETA | Inseto colorido que já foi lagarta | Sai do casulo pronta para voar
+
+capitulo Matas e jardins | Natureza
+fase No jardim | VASO | Recipiente onde se planta uma flor
+ROSA | Flor com espinhos, símbolo do amor | Também é nome de cor
+GIRASSOL | Flor amarela que acompanha a luz do dia | Suas sementes viram óleo
+MARGARIDA | Flor do bem me quer, mal me quer | Tem pétalas brancas e miolo amarelo
+CRAVO | Flor que brigou debaixo de uma sacada na cantiga | Também é o nome de um tempero
+GRAMA | Planta baixinha que cobre o campo de futebol | Também é unidade de massa
+fase Partes da planta | FRUTO | Parte da planta que protege as sementes
+RAIZ | Fixa a planta no solo e absorve água | Cenoura e mandioca são exemplos
+FOLHA | Parte verde que faz a fotossíntese | No caderno, é onde se escreve
+CAULE | Sustenta a planta e leva a seiva até as folhas | Nas árvores, chama-se tronco
+SEMENTE | Colocada na terra, germina e vira nova planta | O feijão que se planta no algodão é uma
+PÉTALA | Parte colorida da flor | É arrancada na brincadeira do bem me quer
+fase Cesta de frutas | POMAR | Terreno cheio de árvores frutíferas
+MANGA | Fruta amarela e suculenta que deixa fiapo no dente | Também é parte da camisa
+PERA | Fruta de base larga e topo estreito, prima da maçã | Seu formato lembra o de uma lâmpada
+CAJU | Fruta do Nordeste com a castanha do lado de fora | Dá suco e até doce
+LIMÃO | Fruta azeda da caipirinha | Costuma ser verde e temperar peixe
+LARANJA | Fruta cítrica que tem nome de cor | É campeã de vitamina C no café da manhã
+fase Dentro da floresta | SELVA | Mata fechada, cheia de vida
+ÁRVORE | Planta grande, com tronco e copa | Seu dia é comemorado em 21 de setembro no Brasil
+CIPÓ | Planta comprida que pende das árvores | O Tarzan usa para se balançar
+MUSGO | Plantinha verde que forma tapete em lugares úmidos | Aparece em pedras e troncos à sombra
+COGUMELO | Tem chapéu e pé, mas é um fungo, não uma planta | O champignon é um tipo comestível
+TRILHA | Caminho estreito aberto no meio do mato | A do filme é feita de música
+fase Árvores do Brasil | COPA | Parte alta da árvore, formada por galhos e folhas
+IPÊ | Árvore brasileira de flores amarelas, roxas ou brancas | Tem só três letras e floresce no inverno
+JATOBÁ | Árvore de madeira dura e fruto de polpa farinhenta | O nome tupi começa com J
+ARAUCÁRIA | Pinheiro que dá pinhão, símbolo do Paraná | Tem o formato de uma taça
+MOGNO | Madeira nobre avermelhada da Amazônia | Foi muito explorada para fazer móveis de luxo
+EMBAÚBA | Árvore de tronco oco que abriga formigas | É a preferida do bicho-preguiça
+PALMEIRA | Na Canção do Exílio, é onde canta o sabiá | Coqueiro e açaizeiro são desse grupo
+
+capitulo Águas do planeta | Natureza
+fase Rios e lagos | CANOA | Embarcação estreita movida a remo
+RIO | Curso de água doce que corre para o mar | O Amazonas e o Tietê são exemplos
+LAGOA | A Rodrigo de Freitas, na capital carioca, é uma | É parecida com um lago
+FOZ | Lugar onde a correnteza doce deságua no mar | Está no nome da cidade das Cataratas do Iguaçu
+CACHOEIRA | Queda de água entre pedras | Também se chama cascata
+MARGEM | Beira, à direita ou à esquerda da água | No caderno, é o espaço ao lado do texto
+NASCENTE | Ponto onde a água brota | Também se chama olho-d'água
+fase No oceano | ÂNCORA | Peça pesada que segura o navio no lugar
+ONDA | O surfista espera por ela no mar | Quebra na praia
+MARÉ | Sobe e desce por influência da Lua | Pode ser alta ou baixa
+ILHA | Terra cercada de água por todos os lados | Fernando de Noronha é formada por várias
+CORAL | Animal marinho que forma recifes coloridos | Também é um grupo de cantores
+PÉROLA | Joia formada dentro da ostra | Geralmente é branca, redonda e brilhante
+CONCHA | Casca dura de moluscos, achada na areia | Na cozinha, serve o feijão
+fase O ciclo da água | POÇO | Buraco cavado para tirar água do subsolo
+CHUVA | Água que cai do céu | Quando é forte, vira temporal
+NUVEM | Conjunto de gotinhas suspensas no céu | Em informática, guarda arquivos na internet
+VAPOR | Água em estado gasoso | Sai da chaleira quando a água ferve
+GELO | Água em estado sólido | Resfria o refrigerante
+GOTA | Porção minúscula de líquido que pinga | A última faz transbordar o copo
+ORVALHO | Umidade que cobre as plantas ao amanhecer | Também é chamado de sereno
+fase Vento a favor | PIRATA | Ladrão dos mares, de tapa-olho nas histórias
+AREIA | Material do castelo feito na praia | Também está dentro da ampulheta
+BOIA | Objeto que flutua e ajuda quem não sabe nadar | Na gíria, é comida
+VELA | Pano que usa o vento para mover o barco | No bolo, a gente apaga
+LEME | Peça que dá direção ao barco | Quem o controla é o timoneiro
+PORTO | Lugar onde os navios atracam | O maior do Brasil fica em Santos
+FAROL | Torre com luz que guia os navios | Também é a luz da frente do carro
+fase Moradores da água | MANGUE | Ambiente de lama e raízes aéreas, berçário de caranguejos
+PEIXE | Respira por brânquias e tem escamas | Morre pela boca, diz o ditado
+ANFÍBIO | Classe do sapo, que vive na água e na terra | A rã e a salamandra também são
+PINGUIM | Ave que não voa, mas nada muito bem | Parece vestir um fraque
+FOCA | Mamífero marinho de bigodes que descansa no gelo | No circo antigo, equilibrava bola no nariz
+CAMARÃO | Crustáceo do bobó e da empada | Fica rosado quando é cozido
+LAGOSTA | Crustáceo de antenas longas, prato caro de restaurante | Não tem as pinças enormes do seu primo lavagante
+
+capitulo Pelo mapa | Geografia
+fase América do Sul | LHAMA | Animal peludo típico dos Andes
+BRASIL | Maior país da América do Sul | Sua capital é a cidade planejada por Lúcio Costa
+CHILE | País comprido e estreito, com capital em Santiago | Tem o deserto do Atacama
+PERU | País de Machu Picchu | Também é a ave da ceia de Natal
+BOLÍVIA | País de La Paz e do salar de Uyuni | Seu nome homenageia Simón Bolívar
+COLÔMBIA | País de Bogotá e da cantora Shakira | É famoso pelo café e pelas esmeraldas
+EQUADOR | País de Quito, que leva o nome de uma linha imaginária | As ilhas Galápagos são dele
+fase Capitais do mundo | TURISMO | Atividade de quem viaja a passeio
+PARIS | Capital da França e da Torre Eiffel | É chamada de Cidade Luz
+LISBOA | Capital de Portugal | Tem bondinhos e a Torre de Belém
+ROMA | Capital da Itália, onde está o Coliseu | Quem tem boca vai a ela
+MADRI | Capital da Espanha | É a casa do Real, time de futebol
+TÓQUIO | Capital do Japão | Recebeu a Olimpíada realizada em 2021
+CAIRO | Capital do Egito, perto das pirâmides de Gizé | Fica às margens do Nilo
+fase Estados brasileiros | REGIÃO | O Brasil tem cinco: Norte, Sul, Nordeste...
+BAHIA | Estado do acarajé e do Pelourinho | Sua capital é Salvador
+CEARÁ | Estado de Fortaleza e de Jericoacoara | Quem nasce lá é cearense
+ACRE | Estado do extremo oeste, com capital em Rio Branco | Foi terra de Chico Mendes
+PARANÁ | Estado de Curitiba | As Cataratas do Iguaçu ficam nele
+SERGIPE | O menor estado do Brasil | Sua capital é Aracaju
+AMAZONAS | O maior estado do Brasil em território | Sua capital é Manaus
+fase Continentes | PÁTRIA | País onde a pessoa nasceu
+ÁFRICA | Continente do Quênia, da Nigéria e do Saara | A savana dos leões fica nele
+EUROPA | Continente da França, da Itália e da Alemanha | O euro é usado em boa parte dele
+ÁSIA | O maior e mais populoso continente | China e Índia ficam nele
+OCEANIA | Continente da Austrália | A Nova Zelândia também faz parte
+AMÉRICA | Continente onde fica o Brasil | Divide-se em do Sul, Central e do Norte
+ANTÁRTIDA | Continente gelado em volta do polo Sul | O Brasil tem uma estação de pesquisa lá
+fase Lendo mapas | LUGAR | Local, ponto ou posição
+NORTE | Direção oposta ao sul | A agulha imantada aponta para lá
+LESTE | Lado onde o Sol nasce | É o oposto do oeste
+LEGENDA | Explica os símbolos usados no mapa | No filme estrangeiro, traduz as falas
+ESCALA | Relação entre o tamanho no mapa e o real | Na música, vai de dó a si
+BÚSSOLA | Instrumento de agulha imantada que mostra a direção | Ajudou os navegadores das caravelas
+GLOBO | Representação da Terra em forma de esfera | Gira sobre um suporte na sala de aula
+
+capitulo Clima e paisagem | Natureza
+fase Como está o tempo | INVERNO | A estação mais fria do ano
+VENTO | Ar em movimento | Faz a pipa subir
+TROVÃO | Barulhão que vem depois do relâmpago | Assusta muitos cachorros
+RAIO | Descarga elétrica entre a nuvem e o chão | Dizem que não cai duas vezes no mesmo lugar
+NEVE | Flocos brancos com que se faz boneco | Em São Joaquim, às vezes aparece
+GRANIZO | Chuva de pedras de gelo | Pode amassar a lataria dos carros
+NEBLINA | Névoa que atrapalha quem dirige na serra | Também é chamada de cerração
+fase Formas do relevo | MIRANTE | Ponto alto de onde se admira a vista
+MONTANHA | Grande elevação, como o Everest | A russa fica no parque de diversões
+VALE | Área baixa entre dois morros | Também é o papel que se troca por algo
+DESERTO | Lugar muito seco, como o Saara | Tem dunas, cactos e raros oásis
+PLANÍCIE | Terreno baixo e plano | É o oposto de região montanhosa
+VULCÃO | Abertura na crosta da Terra que solta lava | O Etna e o Vesúvio são exemplos
+GRUTA | Cavidade natural na rocha | A do Lago Azul fica em Bonito
+fase Biomas | NATURAL | Que vem da natureza, não artificial
+CERRADO | Bioma de árvores tortas do Brasil Central | Tem ipês, buritis e lobo-guará
+CAATINGA | Bioma do sertão, terra do mandacaru | É exclusivamente brasileiro
+PANTANAL | Planície alagada do Mato Grosso do Sul e do Mato Grosso | Terra do tuiuiú e da onça
+PAMPA | Campos do Rio Grande do Sul | É a paisagem do gaúcho
+SAVANA | Campo africano de leões e elefantes | Tem capim alto e árvores espalhadas
+TUNDRA | Vegetação rasteira das regiões geladas do Ártico | As renas pastam nela
+fase Cuidar do planeta | PAPEL | Material reciclável que vai na lixeira azul
+ECOLOGIA | Ciência que estuda a relação dos seres com o ambiente | Vem do grego oikos, casa
+RECICLAR | Transformar material usado em produto novo | É um dos três erres do consumo consciente
+LIXO | O que se joga fora | Deve ser separado para a coleta seletiva
+PLANTIO | Ato de colocar mudas na terra | O de árvores ajuda a recuperar a mata
+PLÁSTICO | Material das garrafas PET, que vai na lixeira vermelha | É feito de derivados do petróleo
+PARQUE | Área verde pública, como a do Ibirapuera | Também pode ser de diversões
+fase Debaixo do chão | TESOURO | O que o pirata enterra e marca com um X
+ARGILA | Barro usado para fazer potes | É a matéria-prima do oleiro
+ROCHA | Pedra grande; o granito é um tipo | Forma as montanhas
+LAVA | Material incandescente que escorre do vulcão | Antes de sair, chama-se magma
+MINÉRIO | É retirado da mina para produzir metal | O de ferro é exportado pelo Brasil
+CRISTAL | Mineral transparente, como o quartzo | É também um vidro fino de taças
+OURO | Metal amarelo da medalha de primeiro lugar | Nem tudo que reluz é

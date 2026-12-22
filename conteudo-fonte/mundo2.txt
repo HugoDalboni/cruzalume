@@ -1,0 +1,196 @@
+mundo m2 | Céu Aberto | Planetas, corpo humano, estrelas e laboratório | ceu
+
+capitulo Sistema Solar | Astronomia
+fase Planetas | NOTURNO | Que acontece ou funciona à noite
+MARTE | O planeta vermelho | Tem o nome do deus romano da guerra
+VÊNUS | Planeta mais quente, chamado de estrela-d'alva | Tem o nome da deusa romana do amor
+JÚPITER | O maior planeta do Sistema Solar | Tem uma grande mancha vermelha
+SATURNO | Planeta famoso pelos anéis | É o sexto a partir do Sol
+NETUNO | O planeta mais distante do Sol | Tem o nome do deus romano do mar
+URANO | Planeta que gira praticamente deitado | Tem o nome do deus grego do céu
+fase Nossa vizinhança | ECLIPSE | Acontece quando um astro cobre ou escurece outro
+SOL | A estrela que ilumina a Terra | Todos os planetas do sistema giram em torno dela
+LUA | Satélite natural da Terra | Tem quatro fases principais
+MERCÚRIO | O menor planeta | Também é o metal líquido dos termômetros antigos
+PLUTÃO | Deixou de ser chamado de planeta em 2006 | Hoje é classificado como planeta anão
+COMETA | Astro de gelo e poeira que forma uma cauda | O Halley é o mais famoso
+ASTEROIDE | Corpo rochoso comum no cinturão entre Marte e Júpiter | Um deles teria acabado com os dinossauros
+fase Viagem à Lua | MISSÃO | Tarefa importante; a Apollo 11 foi uma
+CRATERA | Buraco aberto pelo impacto de meteoritos | A superfície da Lua tem milhares
+MINGUANTE | Fase em que a parte iluminada da Lua vai diminuindo | Vem antes da nova
+CHEIA | Fase da Lua em que o lobisomem aparece | O disco fica todo iluminado
+SATÉLITE | Astro que gira em torno de um planeta | Os artificiais transmitem TV e GPS
+POUSO | O do módulo Eagle ocorreu em 20 de julho de 1969 | É o contrário de decolagem
+ARMSTRONG | Sobrenome do primeiro homem a pisar na Lua | Seu primeiro nome era Neil
+fase Rumo ao espaço | ESTAÇÃO | A Espacial Internacional orbita a Terra com tripulantes
+FOGUETE | Veículo que leva astronautas ao espaço | Decola depois da contagem regressiva
+ROBÔ | Máquina que executa tarefas sozinha | O Perseverance, em Marte, é um
+SONDA | Nave sem tripulação que explora outros mundos | A Voyager 1 é uma delas
+CÁPSULA | Parte da nave onde viaja a tripulação | Também é um formato de remédio
+TRAJE | Roupa especial do astronauta | A de gala é usada em festas
+BASE | Local de lançamento, como o de Alcântara | Também é o apoio de um objeto
+fase Tudo se move | RELÓGIO | Mostra as horas
+ROTAÇÃO | Giro da Terra em torno do próprio eixo | Dura cerca de 24 horas
+POLO | Cada extremidade do eixo da Terra | Há o Norte e o Sul
+ÓRBITA | Caminho de um astro ao redor de outro | O da Terra leva um ano para ser percorrido
+GRAVIDADE | Força que nos mantém no chão | Na Lua, é cerca de seis vezes menor
+VERÃO | Estação mais quente do ano | No Brasil, começa em dezembro
+OUTONO | Estação em que as folhas caem | Fica entre a mais quente e a mais fria
+
+capitulo Corpo humano | Ciências
+fase Órgãos vitais | FÔLEGO | O que falta a quem corre demais
+CORAÇÃO | Órgão que bombeia o sangue | É o símbolo do amor
+PULMÃO | Órgão da respiração; temos dois | O cigarro o prejudica
+FÍGADO | Órgão que produz a bile | A hepatite o ataca
+CÉREBRO | Órgão que comanda o pensamento | Fica protegido dentro do crânio
+RIM | Órgão que filtra o sangue e produz a urina | Pode ter pedras
+ESTÔMAGO | Órgão da digestão, onde surge a gastrite | Ronca quando dá fome
+fase Ossos e músculos | SALTO | Pulo; também a parte alta do sapato
+COSTELA | Osso curvo que protege o peito | É também um corte de churrasco
+CRÂNIO | Conjunto de ossos da cabeça | Está na bandeira dos piratas
+FÊMUR | O maior osso do corpo humano | Fica na coxa
+JOELHO | Articulação que dobra no meio da perna | Quem reza às vezes se apoia nele
+MÚSCULO | O bíceps é um deles | Cresce com exercício de força
+COLUNA | Eixo formado pelas vértebras | Em um templo grego, sustenta o teto
+fase Os sentidos | OUVIDO | Tem martelo, bigorna e estribo
+OLFATO | Sentido que percebe os cheiros | Nos cães é muito desenvolvido
+PALADAR | Sentido que percebe os sabores | Depende das papilas
+AUDIÇÃO | Sentido que percebe os sons | O som alto demais pode prejudicá-la
+VISÃO | Sentido da miopia e do daltonismo | Os óculos ajudam a corrigi-la
+TATO | Sentido que percebe textura e temperatura | O sistema Braille depende dele
+LÍNGUA | Músculo da boca que sente os sabores | O português é uma
+fase Cara a cara | CARETA | Expressão engraçada feita com o rosto
+OLHO | Tem íris, pupila e retina | É por ele que enxergamos
+NARIZ | O do Pinóquio cresce com a mentira | Fica no meio do rosto
+BOCA | Por ela comemos e falamos | Em fogão, é onde se apoia a panela
+TESTA | Fica entre as sobrancelhas e o cabelo | A febre costuma ser sentida nela
+QUEIXO | Parte de baixo do rosto | Cai quando a pessoa se espanta
+ORELHA | Parte onde se usa brinco | Van Gogh cortou a dele
+fase Cuidando da saúde | MÉDICO | Profissional que usa estetoscópio
+VACINA | Previne doenças e é símbolo do Zé Gotinha | Estimula o corpo a criar anticorpos
+SONO | Descanso de cerca de oito horas por noite | O bocejo costuma anunciá-lo
+FEBRE | Aumento da temperatura do corpo | É medida com termômetro
+REMÉDIO | Medicamento vendido na farmácia | Deve ser tomado com orientação
+CURATIVO | Protege o machucado | O adesivo pequeno costuma ser chamado de band-aid
+HIGIENE | Hábito de limpeza, como lavar as mãos | A bucal inclui o fio dental
+
+capitulo Estrelas e além | Astronomia
+fase Céu noturno | LUNETA | Tubo com lentes para ver ao longe
+ESTRELA | Astro com luz própria | A de Belém guiou os Reis Magos
+GALÁXIA | Conjunto de bilhões de estrelas | A nossa é a Via Láctea
+NEBULOSA | Nuvem de gás e poeira onde nascem estrelas | O nome lembra névoa
+METEORO | Rastro luminoso que risca o céu à noite | É título de um hit do cantor Luan Santana
+CRUZEIRO | O do Sul é a constelação da bandeira do Brasil | Também é um time mineiro
+BRILHO | Intensidade da luz de um astro | No celular, pode ser ajustado na tela
+fase Gigantes da astronomia | CÁLCULO | Conta matemática
+GALILEU | Italiano que observou as luas de Júpiter em 1610 | Foi julgado por defender que a Terra se move
+KEPLER | Alemão das três leis do movimento dos planetas | Descobriu que as órbitas são elipses
+COPÉRNICO | Polonês que pôs o Sol no centro do sistema | Sua teoria é o heliocentrismo
+HUBBLE | Dá nome ao telescópio espacial lançado em 1990 | O astrônomo mostrou que o universo se expande
+SAGAN | Carl, apresentador da série Cosmos | Escreveu Contato e Pálido Ponto Azul
+HALLEY | Inglês que previu a volta de um cometa famoso | O cometa passa a cada 76 anos, mais ou menos
+fase Observatório | PLANETA | A Terra é um deles
+LENTE | Vidro curvo que aumenta ou diminui a imagem | Também existe a de contato
+ESPELHO | Reflete a imagem | Os grandes telescópios usam um em vez de lentes
+CÚPULA | Teto redondo que abre no observatório | O Congresso Nacional tem duas
+MAPA | O do céu mostra as constelações | O do tesouro tem um X
+RADAR | Usa ondas de rádio para localizar objetos | Na estrada, multa quem corre
+ANTENA | Capta ou emite sinais | Os insetos também têm um par
+fase O grande palco | ESPAÇO | O que fica além da atmosfera
+COSMOS | Outro nome para o universo | Também é uma flor de jardim
+VÁCUO | Ausência total de ar | A embalagem de café costuma ter
+BURACO | O negro suga tudo o que chega perto demais | Na rua, estraga o pneu
+MATÉRIA | Tudo o que tem massa e ocupa lugar | Na escola, história é uma
+LUZ | Viaja a cerca de 300 mil quilômetros por segundo | Nada é mais rápido que ela
+EXPANSÃO | Crescimento; o universo está em constante | É o contrário de contração
+fase Desenhos no céu | SIGNO | O zodíaco tem doze
+ÓRION | Constelação do caçador, onde estão as Três Marias | Betelgeuse faz parte dela
+ESCORPIÃO | Constelação do aracnídeo de ferrão | A estrela Antares é o seu coração
+TOURO | Constelação do animal de chifres | Fica entre Áries e a dos irmãos
+GÊMEOS | Constelação dos irmãos Castor e Pólux | São dois bebês de uma mesma gestação
+LIBRA | Constelação representada pela balança | Também é a moeda inglesa
+AQUÁRIO | Constelação do homem que derrama água | Em casa, é onde vivem os peixinhos
+
+capitulo No laboratório | Ciências
+fase Química básica | TABELA | A periódica organiza os elementos
+ÁTOMO | Tem núcleo e eletrosfera | Seu nome significa indivisível em grego
+MOLÉCULA | Grupo de átomos ligados, como o H2O | A da água tem três átomos
+ELÉTRON | Partícula de carga negativa | Fica em volta do núcleo
+OXIGÊNIO | Gás que respiramos, de símbolo O | O fogo precisa dele para queimar
+CARBONO | Elemento do diamante e do grafite | Seu símbolo é C
+FERRO | Metal de símbolo Fe | Quando enferruja, fica alaranjado
+SAL | Cloreto de sódio, tempero da cozinha | Também é retirado do mar
+fase Física do dia a dia | CARGA | Aquilo que o caminhão transporta
+FORÇA | É medida em newtons | Empurrar e puxar exigem
+ENERGIA | Capacidade de realizar trabalho | Pode ser cinética, térmica ou elétrica
+ATRITO | Resistência entre superfícies que se esfregam | No chão molhado diminui, e a gente escorrega
+MASSA | Quantidade de matéria, medida em quilogramas | A de pizza vai ao forno
+SOM | Onda que não se propaga no vácuo | O volume mede o quanto é alto
+CALOR | Passa do corpo quente para o corpo frio | Dá vontade de ligar o ventilador
+PESO | Na Lua, o seu seria cerca de seis vezes menor | Também é a moeda da Argentina
+fase Biologia | EVOLUÇÃO | Teoria sobre a mudança das espécies ao longo do tempo
+CÉLULA | Menor unidade dos seres vivos | O tronco dela é usado em pesquisas
+BACTÉRIA | Micróbio combatido com antibióticos | Algumas fazem o iogurte
+VÍRUS | Causa gripe e dengue | No computador, também causa estragos
+FUNGO | Grupo dos mofos e das leveduras | Causa micose na pele
+GENE | Trecho do DNA que passa características aos filhos | Dá nome à genética
+PROTEÍNA | Nutriente abundante em carnes, ovos e feijão | Quem malha costuma procurar
+TECIDO | Conjunto de células com a mesma função | Também é o pano da roupa
+fase Bancada | PROVETA | Tubo graduado para medir líquidos no laboratório
+BALANÇA | Instrumento que mede massa | Está na farmácia e na feira
+PIPETA | Tubinho que transfere pequenas quantidades de líquido | O nome lembra pipa
+LUPA | Lente de aumento do detetive | Também está no ícone de busca
+BÉQUER | Copo de vidro graduado do laboratório | O nome vem do inglês beaker
+FILTRO | Separa o pó do café da bebida | O de barro deixa a água fresquinha
+PINÇA | Pega objetos muito pequenos | Também tira sobrancelha
+LUVA | Protege a mão | O goleiro usa um par
+fase Estados da matéria | PLASMA | Quarto estado da matéria, presente nas estrelas
+SÓLIDO | Estado do gelo e da pedra | Tem forma própria
+LÍQUIDO | Estado da água na torneira | Toma a forma do recipiente
+GÁS | O de cozinha vem no botijão | O hélio é um deles
+FUSÃO | Derretimento, em linguagem científica | O gelo faz isso a 0 °C
+EBULIÇÃO | A da água ocorre a 100 °C ao nível do mar | Forma bolhas
+VOLUME | Espaço ocupado por um corpo | No controle remoto, regula o som
+PRESSÃO | Na panela, faz o feijão cozinhar mais rápido | O pneu é calibrado de acordo com ela
+
+capitulo Grandes ideias | Ciências
+fase Cientistas | PRÊMIO | O Nobel é um dos mais importantes
+EINSTEIN | Físico alemão da teoria da relatividade | Aparece em uma foto mostrando a língua
+DARWIN | Naturalista de A Origem das Espécies | Visitou as ilhas Galápagos
+NEWTON | Inglês ligado à história da maçã que caiu | Formulou a gravitação universal
+CURIE | Marie, a cientista de dois Prêmios Nobel | Descobriu o polônio e o rádio
+PASTEUR | Francês que criou a vacina contra a raiva | O leite de caixinha passa por um processo criado por ele
+MENDEL | Monge das ervilhas, pai da genética | Gregor era seu primeiro nome
+HAWKING | Stephen, físico de Uma Breve História do Tempo | Estudou buracos negros e usava cadeira de rodas
+fase Matemática | TRIÂNGULO | Figura de três lados
+NÚMERO | O sete é um; o pi também | É mais que algarismo: representa quantidade
+SOMA | Resultado da adição | O sinal dela é o +
+FRAÇÃO | Três quartos é um exemplo | Tem numerador e denominador
+ÂNGULO | O reto mede 90 graus | É medido com transferidor
+CÍRCULO | Figura redonda sem cantos | Tem raio e diâmetro
+ZERO | Algarismo que sozinho não vale nada | Vem antes do um
+METADE | Cinquenta por cento | Resultado de dividir por dois
+fase Medidas | SEGUNDO | Vem logo depois do primeiro; também mede o tempo
+QUILO | Equivale a mil gramas | Também é um tipo de restaurante
+LITRO | Unidade que mede leite e gasolina | Equivale a mil mililitros
+MINUTO | A hora tem sessenta | A partida de futebol tem noventa
+SÉCULO | Período de cem anos | Estamos no XXI
+RÉGUA | Serve para medir e traçar linhas retas | Faz parte do material escolar
+TONELADA | Equivale a mil quilos | Um carro costuma pesar cerca de uma
+PALMO | Medida feita com a mão aberta | Vai do polegar ao dedo mínimo
+fase Mundo perdido | PEGADA | Marca que o pé deixa no chão
+FÓSSIL | Resto ou vestígio de ser antigo preservado na rocha | É o que o paleontólogo procura
+MAMUTE | Parente peludo e já extinto do elefante | Tinha enormes presas curvas
+ERA | A do Gelo foi muito fria | É sinônimo de época
+PANGEIA | Supercontinente que reunia todas as terras | Começou a se separar há cerca de 200 milhões de anos
+OSSADA | Conjunto de ossos de um esqueleto | É o que resta do animal morto
+CAVERNA | Abrigo dos homens pré-históricos | Suas paredes guardam pinturas antigas
+RÉPTIL | Classe do jacaré, da cobra e da tartaruga | O lagarto também é um
+fase Método científico | RESPOSTA | O que se dá a uma pergunta
+HIPÓTESE | Explicação provisória que ainda será testada | Em inglês, começa com hypo
+TESTE | Verifica se a ideia funciona | O de carro se chama test drive
+DADOS | Informações coletadas em um estudo | No jogo de tabuleiro, têm seis faces
+PESQUISA | Investigação sobre um assunto | A eleitoral mostra a intenção de voto
+ERRO | Engano; também faz parte do aprendizado | É o contrário de acerto
+PROVA | Evidência que confirma algo | Na escola, vale nota
+LEI | A da Gravidade nunca é revogada | O Congresso também faz e vota

@@ -1,0 +1,210 @@
+tema comida | Comida brasileira | Culinária
+s COPO | Recipiente para beber água
+s CAFÉ | Bebida preta que abre o dia do brasileiro
+s FOME | O que se sente antes do almoço
+s MOÇA | Mulher jovem; está na lata de leite condensado
+s FACA | Talher que corta
+s PICADO | Cortado em pedacinhos
+s JOIA | Peça valiosa; na gíria, muito bom
+FEIJOADA | Prato de feijão-preto com carnes de porco | Costuma ser servida às quartas e aos sábados
+TAPIOCA | Goma branca feita na frigideira e recheada | Vem da mandioca
+MOQUECA | Peixe cozido em panela de barro | Tem versões baiana e capixaba
+PAMONHA | Massa de milho cozida na palha | É anunciada pelo carro de som de Piracicaba
+CUSCUZ | Prato nordestino de flocos de milho no vapor | A versão paulista leva sardinha
+FAROFA | Acompanha o churrasco e leva farinha de mandioca | Também se faz com ovo ou banana
+COXINHA | Salgado de frango em forma de gota | Reina nas festas de aniversário
+PAÇOCA | Doce de amendoim moído | Esfarela fácil e é típico de festa junina
+AÇAÍ | Fruto roxo amazônico servido na tigela | No Pará, acompanha peixe
+ACARAJÉ | Bolinho de feijão-fradinho frito no dendê | É vendido pelas baianas de tabuleiro
+RAPADURA | Doce em bloco feito do caldo de cana | É doce, mas não é mole
+VATAPÁ | Creme baiano de camarão, pão e dendê | Dorival Caymmi cantou a receita
+
+tema esporte | Mundo dos esportes | Esportes
+s ATLETA | Quem pratica esporte
+s TIME | Grupo que joga junto
+s GOL | O momento mais festejado do futebol
+s BOLA | Objeto redondo disputado em muitos jogos
+s FINAL | Partida que decide o campeão
+s TORNEIO | Competição com várias partidas
+s LUTA | Combate no ringue ou no tatame
+FUTEBOL | Esporte de onze jogadores de cada lado | Pelé foi o rei
+VÔLEI | Esporte de saque, manchete e cortada | Tem versão de praia
+BASQUETE | Esporte de cestas de dois e três pontos | Oscar Schmidt é ídolo brasileiro
+NATAÇÃO | Tem os estilos crawl, costas, peito e borboleta | César Cielo foi campeão olímpico
+JUDÔ | Luta japonesa de quimono e tatame | Seu golpe perfeito é o ippon
+TÊNIS | Esporte de raquete de Guga | Também é um calçado
+SURFE | Esporte de prancha sobre as ondas | Gabriel Medina é campeão mundial
+SKATE | Prancha com quatro rodinhas | Rayssa Leal, a Fadinha, é medalhista
+GINÁSTICA | Esporte de Rebeca Andrade e Daiane dos Santos | Tem solo, trave e barras
+BOXE | Luta de luvas e nocaute | Muhammad Ali é uma lenda
+HANDEBOL | Esporte de sete jogadores em que se arremessa com a mão | O gol fica em uma área que só o goleiro pisa
+CAPOEIRA | Luta e dança criada por escravizados no Brasil | É jogada em roda
+
+tema musica | Som na caixa | Música
+s RITMO | Marcação regular do som na música
+s NOTA | Dó é uma; mi também
+s BANDA | Grupo de músicos
+s FAMA | O que o artista ganha quando faz sucesso
+s ORIENTAR | Mostrar o caminho
+s SOLO | Trecho tocado por um só músico
+s PALMA | Som das mãos do público
+VIOLÃO | Instrumento de seis cordas da roda de amigos | João Gilberto o tocava na bossa nova
+SAMBA | Ritmo de Cartola e das escolas do Rio | Seu dia nacional é 2 de dezembro
+PIANO | Instrumento de teclas brancas e pretas | O de cauda é enorme
+FLAUTA | Instrumento de sopro; pode ser doce ou transversal | O das histórias encantava ratos
+TAMBOR | Instrumento de percussão em que se bate | O Olodum é famoso por ele
+MAESTRO | Rege a orquestra com a batuta | Tom Jobim era chamado assim
+SANFONA | Instrumento de Luiz Gonzaga | Abre e fecha o fole
+FORRÓ | Dança nordestina de par coladinho | Leva zabumba e triângulo
+REFRÃO | Parte da canção que se repete | É o que gruda na cabeça
+VIOLINO | Instrumento de quatro cordas tocado com arco | Fica apoiado no ombro
+PANDEIRO | Instrumento redondo com platinelas | É tocado na roda de pagode
+ROCK | Ritmo de Elvis e dos Beatles | Dá nome a um festival no Rio
+
+tema livros | Entre livros | Literatura
+s LEITURA | Atividade de quem abre um livro
+s CONTO | Narrativa curta
+s TEMA | Assunto do texto
+s RIMA | Som parecido no fim dos versos
+s CAPA | Frente do livro
+s LIDO | Que já passou pelos olhos do leitor
+s MITO | História de deuses e heróis
+MACHADO | Autor de Dom Casmurro, de sobrenome Assis | Também é ferramenta de lenhador
+POESIA | Gênero escrito em versos | Cecília Meireles é um nome do gênero
+ROMANCE | Narrativa longa em prosa | Também é história de amor
+FÁBULA | História com bichos que falam e moral no fim | Esopo contou muitas
+CAPITU | Personagem de olhos de ressaca | Bentinho desconfiava dela
+EMÍLIA | Boneca de pano do Sítio | Foi feita por Tia Nastácia
+SACI | Menino de uma perna só e gorro vermelho | Viaja em redemoinhos
+DRUMMOND | Poeta mineiro da pedra no meio do caminho | Sua estátua fica em Copacabana
+HAMLET | Príncipe da peça de Shakespeare: ser ou não ser | Vive na Dinamarca
+AUTOR | Quem escreve o livro | Também assina a obra
+CRÔNICA | Texto curto sobre o cotidiano, comum em jornais | Rubem Braga foi mestre
+CAPÍTULO | Cada divisão de um livro | A novela exibe um por noite
+
+tema trabalho | Profissões | Profissões
+s PATRÃO | Quem emprega e paga o salário
+s TAREFA | Trabalho a ser feito
+s ROTINA | O que se repete todos os dias
+s EQUIPE | Grupo que trabalha junto
+s FOTO | Imagem que vai no crachá
+s DINÂMICO | Cheio de energia e movimento
+s RENDA | O que se ganha por mês
+PROFESSOR | Dá aulas | Seu dia é 15 de outubro
+BOMBEIRO | Apaga incêndios e faz resgates | O telefone é 193
+PADEIRO | Acorda cedo para assar a fornada | Trabalha com farinha e fermento
+DENTISTA | Cuida dos dentes | Trabalha com o motorzinho que dá medo
+ADVOGADO | Defende o cliente no tribunal | Precisa passar no exame da OAB
+PEDREIRO | Levanta paredes na obra | Usa colher, nível e prumo
+CANTOR | Vive da própria voz | Roberto Carlos é um
+GARÇOM | Anota o pedido e serve a mesa | Costuma receber dez por cento
+CARTEIRO | Entrega correspondência de casa em casa | Costuma fugir de cachorro
+PINTOR | Trabalha com tinta, em paredes ou quadros | Portinari foi um
+MÚSICO | Toca um instrumento | Faz parte da orquestra
+JUIZ | Decide a sentença e bate o martelo | No futebol, apita
+
+tema telas | Luzes da tela | Cinema
+s ROTINA | O que se repete todos os dias
+s HERÓI | Personagem que salva o dia
+s ARTE | Criação de pintores, atores e músicos
+s TRAMA | Enredo da história
+s DRAMA | Gênero que faz chorar
+s ELENCO | Conjunto de artistas do filme
+s TEATRO | Lugar de palco e cortina
+TITANIC | Filme de Jack e Rose em um navio | Ganhou onze estatuetas em 1998
+SHREK | Ogro verde do pântano | É casado com Fiona
+BATMAN | Herói de Gotham City | Seu parceiro é Robin
+OSCAR | Estatueta dourada de Hollywood | O filme Ainda Estou Aqui ganhou um
+DIRETOR | Comanda a filmagem e grita ação | Na escola, também há um
+COMÉDIA | Gênero que faz rir | É o oposto da tragédia
+TERROR | Gênero dos sustos | O Zé do Caixão é ícone brasileiro
+ROTEIRO | Texto com falas e cenas do filme | O de viagem lista os passeios
+DUBLADOR | Empresta a voz ao personagem estrangeiro | Trabalha em estúdio, com microfone
+NOVELA | História contada em capítulos na TV | Avenida Brasil foi uma de sucesso
+CHAPLIN | Criador de Carlitos, do cinema mudo | Fez Tempos Modernos
+ATOR | Interpreta personagens | Wagner Moura é um
+
+tema brasil | Jeitos do Brasil | Cultura brasileira
+s FESTA | Comemoração com música e comida
+s RAIZ | Origem; a música sertaneja antiga leva esse nome
+s ALMA | Parte espiritual da pessoa
+s MATUTO | Homem simples do interior
+s LENDA | História fantástica passada de geração em geração
+s CULTURA | Conjunto de costumes de um povo
+s CIRANDA | Dança de roda
+CARNAVAL | Festa de blocos e desfiles antes da Quaresma | Acaba na Quarta-Feira de Cinzas
+FREVO | Dança pernambucana de sombrinha colorida | É marca de Recife e Olinda
+CORDEL | Literatura em folhetos pendurados no barbante | Tem versos e xilogravuras
+CURUPIRA | Protetor da mata com os pés virados para trás | Confunde os caçadores
+IARA | Sereia dos rios brasileiros | É chamada de Mãe-d'Água
+QUADRILHA | Dança de festa junina com casamento caipira | Tem túnel e caminho da roça
+BERIMBAU | Instrumento de uma corda só, com cabaça | Comanda a roda de capoeira
+TARSILA | Pintora do Abaporu | Amaral é seu sobrenome
+PIPA | Brinquedo de papel que voa preso na linha | Também se chama papagaio
+FOLCLORE | Conjunto de lendas e tradições populares | Seu dia é 22 de agosto
+MARACATU | Cortejo pernambucano com rei e rainha | Pode ser de baque solto ou virado
+CHIMARRÃO | Bebida quente do gaúcho, na cuia | É feita com erva-mate
+
+tema passado | Viagem ao passado | História
+s REI | Usa coroa e governa um reino
+s ARMA | Espada, por exemplo
+s GLÓRIA | Honra obtida com grandes feitos
+s RELÍQUIA | Objeto antigo e precioso
+s POVO | Conjunto dos habitantes de um país
+s MAPA | Guia dos navegadores
+s COROA | Símbolo da realeza
+FARAÓ | Rei do Egito Antigo | Tutancâmon foi um
+CLEÓPATRA | Rainha do Egito ligada a Júlio César e Marco Antônio | Elizabeth Taylor a interpretou no cinema
+NAPOLEÃO | Imperador francês derrotado em Waterloo | Bonaparte é seu sobrenome
+CABRAL | Comandante português que chegou ao Brasil em 1500 | Pedro Álvares vinha antes
+ZUMBI | Líder do Quilombo dos Palmares | É lembrado em 20 de novembro
+VIKING | Guerreiro navegador da Escandinávia | O capacete com chifres é invenção posterior
+CASTELO | Fortaleza de reis medievais | Tem torres e, às vezes, fosso
+SAMURAI | Guerreiro do Japão feudal | Usava a espada katana
+PIRÂMIDE | Túmulo monumental de Gizé | Quéops mandou fazer a maior
+CARAVELA | Embarcação das Grandes Navegações | Pinta e Niña eram desse tipo
+IMPÉRIO | Regime do Brasil de 1822 a 1889 | O Romano também foi um
+GLADIADOR | Lutador das arenas de Roma | É título de filme com Russell Crowe
+
+tema mesa | Volta ao mundo no prato | Culinária
+s MASSA | Base do macarrão
+s CHEF | Quem comanda a cozinha do restaurante
+s SAL | Deixa a comida mais saborosa, mas sem exagero
+s PALITO | Espeta petiscos
+s COZINHA | Cômodo onde se prepara a comida
+s TAÇA | Copo com haste
+s APETITE | Vontade de comer
+PIZZA | Redonda, italiana e cortada em fatias | A de São Paulo é famosa
+SUSHI | Bolinho japonês de arroz com peixe | Come-se com hashi
+TACO | Tortilha mexicana dobrada e recheada | Também se usa na sinuca
+PAELLA | Arroz espanhol com frutos do mar | Nasceu em Valência
+QUEIJO | Derivado do leite; o de Minas é famoso | O suíço tem furos
+CROISSANT | Pão folhado em forma de meia-lua | O nome é francês
+CHOCOLATE | Doce feito de cacau | Vira ovo na Páscoa
+LASANHA | Massa em camadas com molho | Garfield adora
+AZEITE | Óleo extraído da azeitona | Rega a salada
+PIMENTA | Tempero que arde | A malagueta é um tipo
+CANELA | Casca aromática que vai no arroz-doce | Também é parte da perna
+VINHO | Bebida feita de uva | Pode ser tinto ou branco
+
+tema geral | Um pouco de tudo | Conhecimentos gerais
+s AMIGO | Companheiro de todas as horas
+s CIDADE | Lugar de prefeito, ruas e bairros
+s VIDA | Vai do nascimento à morte
+s SONHO | Acontece enquanto dormimos
+s CASA | Lugar onde se mora
+s MEDO | O que o filme de susto provoca
+s RISADA | Resultado de uma boa piada
+BANDEIRA | Símbolo do país; a do Brasil tem 27 estrelas | É hasteada no mastro
+XADREZ | Jogo do xeque-mate | Também é uma estampa de camisa
+DOMINÓ | Jogo de peças retangulares com pontinhos | Derrubar uma derruba todas
+DINHEIRO | Não traz felicidade, diz o ditado | O real é o nosso
+SEMANA | Período de sete dias | A Santa vem antes da Páscoa
+FAMÍLIA | Pais, filhos, avós e tios | O álbum de fotos é cheio dela
+CHAVEIRO | Faz cópias e abre portas trancadas | Também é o enfeite do molho
+MOCHILA | Vai nas costas do estudante | Tem duas alças e zíper
+ELEVADOR | Sobe e desce sem usar degraus | O Lacerda é cartão-postal de Salvador
+MERCADO | Lugar de fazer compras com carrinho | O financeiro sobe e desce
+FEVEREIRO | O mês mais curto do ano | Ganha um dia no ano bissexto
+HINO | Canção oficial de um país | O nosso fala das margens do Ipiranga
+ÓCULOS | Correção para a vista, com lentes e armação | O escuro protege do sol

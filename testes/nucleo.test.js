@@ -1,0 +1,97 @@
+/* node --test testes/nucleo.test.js   (não precisa instalar nada) */
+const { test } = require('node:test'), a = require('node:assert/strict'), path = require('path');
+const CL = require('../ferramentas/base');
+['m1', 'm2', 'm3', 'diario'].forEach((f) => require(path.join('..', 'jogo', 'conteudo', f + '.js')));
+const T = CL.texto, todas = CL.conteudo.ordem.map((id) => CL.conteudo.achar(id).fase);
+const disco = () => { const m = {}; return { m, ler: (k) => m[k] || null, gravar: (k, v) => { m[k] = v; return true; } }; };
+const jog = (d, hoje) => new CL.Jogador(new CL.Cofre(d || disco()), hoje || (() => '2026-12-21'));
+const digitar = (tab, id, txt) => { tab.selecionar(id); let ev = []; const p = tab.palavra(id); [...txt].forEach((ch, j) => { if (!tab.celulas[p.cel[j]].firme) { tab.cursor = p.cel[j]; ev = ev.concat(tab.digitar(ch)); } }); return ev; };
+const resolver = (tab) => tab.palavras.reduce((ev, p) => ev.concat(p.pronta ? [] : digitar(tab, p.id, T.semAcento(p.r))), []);
+
+test('acentuação: aceita sem acento, recusa acento errado', () => {
+  for (const [d, c, ok] of [['MACA', 'MAÇÃ', 1], ['maçã', 'MAÇÃ', 1], ['AVIAO', 'AVIÃO', 1], ['CORACAO', 'CORAÇÃO', 1], ['CORAÇAO', 'CORAÇÃO', 1], ['AVO', 'AVÔ', 1], ['AVÓ', 'AVÔ', 0], ['COCÔ', 'COCO', 0], ['ÇASA', 'CASA', 0], ['MACAS', 'MAÇÃ', 0], ['MAPA', 'MAÇÃ', 0]]) a.equal(T.palavraConfere(d, c), !!ok, d + ' x ' + c);
+  let c = 'A', v = ''; for (let i = 0; i < 5; i++) { c = T.proximoAcento(c); v += c; } a.equal(v, 'ÁÀÂÃA');
+});
+test('conteúdo: 3 mundos, 5 capítulos, 5 fases, sem resposta nem pista repetida', () => {
+  a.equal(CL.conteudo.mundos.length, 3); CL.conteudo.mundos.forEach((m) => { a.equal(m.capitulos.length, 5); m.capitulos.forEach((c) => a.equal(c.fases.length, 5)); });
+  const r = todas.flatMap((f) => f.palavras.map((p) => p.r)), p = todas.flatMap((f) => f.palavras.map((x) => x.p));
+  a.equal(new Set(r).size, r.length); a.equal(new Set(p).size, p.length);
+});
+test('as 75 grades: letras coerentes, tudo conectado, sem palavras acidentais, secreta correta', () => {
+  todas.forEach((f) => {
+    const tab = new CL.Tabuleiro(f); a.ok(f.palavras.length >= 5);
+    const ocup = (l, c) => tab.mapa[l + ',' + c] !== undefined;
+    f.palavras.forEach((p) => {
+      const n = [...p.r].length, V = p.d === 'V'; a.ok(p.l + (V ? n : 1) <= f.alt && p.k + (V ? 1 : n) <= f.larg, f.id + ' fora da grade');
+      a.ok(!ocup(p.l - (V ? 1 : 0), p.k - (V ? 0 : 1)) && !ocup(p.l + (V ? n : 0), p.k + (V ? 0 : n)), f.id + ' emenda em ' + p.r);
+      a.ok(tab.palavra(p.id).cel.some((i) => tab.celulas[i].donos.length > 1), f.id + ' ' + p.r + ' sem cruzamento');
+    });
+    tab.celulas.forEach((c) => [[0, 1], [1, 0]].forEach(([dl, dc]) => { const j = tab.mapa[(c.l + dl) + ',' + (c.c + dc)]; if (j !== undefined) a.ok(c.donos.some((d) => tab.celulas[j].donos.includes(d)), f.id + ' vizinhos soltos'); }));
+    const vis = new Set([f.palavras[0].id]); for (let k = 0; k < 20; k++) tab.celulas.forEach((c) => { if (c.donos.some((d) => vis.has(d))) c.donos.forEach((d) => vis.add(d)); });
+    a.equal(vis.size, f.palavras.length, f.id + ' desconectada');
+    a.equal(tab.secreta.cel.map((i) => T.semAcento(tab.celulas[i].ch)).join(''), T.semAcento(f.secreta.r)); a.equal(new Set(tab.secreta.cel).size, tab.secreta.cel.length);
+  });
+});
+test('todas as 75 fases terminam digitando sem acento', () => todas.forEach((f) => { const t = new CL.Tabuleiro(f), ev = resolver(t); a.ok(t.completa && t.secreta.pronta, f.id); a.equal(ev.filter((e) => e.t === 'fim').length, 1); }));
+test('letra compartilhada aparece nas duas palavras e palavra pronta não muda', () => {
+  const t = new CL.Tabuleiro(todas[0]), p = t.palavras[0]; digitar(t, p.id, T.semAcento(p.r)); a.ok(p.pronta);
+  const x = p.cel.find((i) => t.celulas[i].donos.length > 1), outra = t.palavra(t.celulas[x].donos.find((d) => d !== p.id));
+  a.ok(t.celulas[x].firme && outra.cel.includes(x)); a.equal(t.vagas(outra).includes(x), false);
+  const antes = JSON.stringify(t.celulas); t.selecionar(p.id); t.digitar('Z'); t.apagar(); a.equal(JSON.stringify(t.celulas), antes);
+  t.selecionar(outra.id); for (let i = 0; i < 15; i++) t.apagar(); a.ok(t.celulas[x].firme);
+});
+test('resposta errada não trava e pode ser corrigida', () => {
+  const t = new CL.Tabuleiro(todas[0]), p = t.palavras[0], ev = digitar(t, p.id, 'X'.repeat(p.cel.length));
+  a.equal(ev.at(-1).t, 'erro'); a.ok(!p.pronta); [...T.semAcento(p.r)].forEach((c) => t.digitar(c)); a.ok(p.pronta, 'digitar por cima recomeça');
+});
+test('toque: cruzamento alterna direção', () => { const t = new CL.Tabuleiro(todas[0]), i = t.celulas.findIndex((c) => c.donos.length > 1); t.tocar(i); const s = t.sel; t.tocar(i); a.notEqual(t.sel, s); t.tocar(i); a.equal(t.sel, s); });
+test('secreta adivinhada antes acende letras na grade e dá bônus', () => {
+  const J = jog(), t = new CL.Tabuleiro(todas[0]), ev = digitar(t, 'secreta', T.semAcento(todas[0].secreta.r));
+  a.ok(ev.some((e) => e.t === 'secreta' && e.antecipada)); t.secreta.cel.forEach((i) => a.ok(t.celulas[i].firme)); resolver(t);
+  a.ok(J.concluir(t).itens.some((x) => x.m === 'secretaAntes'));
+});
+test('dicas: preço certo, funcionam em palavra parcial, sem saldo negativo', () => {
+  const J = jog(), t = new CL.Tabuleiro(todas[5]), p = t.palavras[0], C = CL.config.custos; t.selecionar(p.id); t.digitar(p.r[0]);
+  a.ok(J.comprar(C.letra, () => t.revelar(), t).ok); a.equal(J.d.moedas, 90); a.equal(t.vagas(p).length, p.cel.length - 1);
+  const alvo = t.vagas(p).at(-1); a.ok(J.comprar(C.escolher, () => t.revelar(alvo), t).ok); a.ok(t.celulas[alvo].firme); a.equal(J.d.moedas, 75);
+  a.equal(J.comprar(C.escolher, () => t.revelar(alvo), t).ok, false); a.equal(J.d.moedas, 75, 'dica inválida não cobra');
+  a.ok(J.comprar(C.extra, () => t.abrirExtra(), t).ok); a.equal(J.comprar(C.extra, () => t.abrirExtra(), t).ok, false); a.equal(J.d.moedas, 70);
+  a.ok(J.comprar(C.resolver, () => t.resolver(), t).ok); a.ok(p.pronta); a.equal(J.d.moedas, 30);
+  t.selecionar(t.palavras.find((x) => !x.pronta).id); const r = J.comprar(C.resolver, () => t.resolver(), t); a.equal(r.falta, 10); a.equal(J.d.moedas, 30);
+});
+test('dicas em todas as fases: dá para terminar só revelando letras', () => todas.forEach((f) => { const t = new CL.Tabuleiro(f); let n = 0; while (!t.completa && n++ < 100) { if (t.atual().pronta) t.vizinha(1); else t.revelar(); } a.ok(t.completa, f.id); }));
+test('prêmio não é pago duas vezes', () => {
+  const J = jog(), jogar = () => { const t = new CL.Tabuleiro(todas[0]); resolver(t); return J.concluir(t); };
+  const r = jogar(), m = J.d.moedas; a.equal(m, 100 + r.total); a.deepEqual(r.itens.map((x) => x.m), ['fase', 'secreta', 'semDicas', 'sequencia']); a.equal(jogar().total, 0); a.equal(J.d.moedas, m);
+});
+test('desbloqueio de capítulos e mundos', () => {
+  const J = jog(), jogar = (id) => { const t = new CL.Tabuleiro(CL.conteudo.achar(id).fase); resolver(t); return J.concluir(t); };
+  a.ok(J.capituloAberto(0, 0)); a.ok(!J.capituloAberto(0, 1)); a.ok(!J.mundoAberto(1)); jogar('m1c1f1'); jogar('m1c1f2'); a.ok(!J.capituloAberto(0, 1));
+  a.deepEqual(jogar('m1c1f3').abertos, ['m1c2']); let r;
+  for (const id of CL.conteudo.ordem.slice(3, 15)) r = jogar(id); a.ok(J.mundoAberto(1)); a.deepEqual(r.abertos, ['m2', 'm2c1']); a.ok(!J.capituloAberto(1, 1)); a.ok(!J.mundoAberto(2));
+  a.ok(J.d.historico.some((h) => h.m === 'capitulo'));
+  for (const id of CL.conteudo.ordem.slice(15)) jogar(id); a.equal(J.feitasTotal(), 75); a.equal(J.proxima(null), null); a.equal(J.faseContinuar(), null); a.equal(J.d.historico.length, CL.config.historicoMax);
+});
+test('salva e retoma exatamente: letras firmes, rascunho, pista extra, seleção', () => {
+  const d = disco(), J = jog(d), t = new CL.Tabuleiro(todas[7]); digitar(t, 'p1', T.semAcento(t.palavras[0].r)); t.selecionar('p2'); const c = t.cursor; t.digitar('Q'); t.abrirExtra(); J.guardarPartida(t);
+  const K = jog(d), u = new CL.Tabuleiro(todas[7], K.d.partidas[todas[7].id]); a.deepEqual(u.salvar(), t.salvar()); a.equal(u.celulas[c].rasc, 'Q'); a.ok(u.palavras[0].pronta && u.extras.p2); a.equal(K.d.atual, todas[7].id);
+});
+test('gravação interrompida: volta para a cópia íntegra anterior', () => {
+  const d = disco(), J = jog(d); J.d.moedas = 111; J.salvar(); J.d.moedas = 222; J.salvar(); const ult = J.cofre.serie % 2 ? 'A' : 'B';
+  a.equal(jog(d).d.moedas, 222); d.m[ult] = d.m[ult].slice(0, 40); a.equal(jog(d).d.moedas, 111); d.m[ult] = '{"n":99,"h":1,"d":"{}"}'; a.equal(jog(d).d.moedas, 111);
+  d.gravar = () => false; const K = jog(d); a.equal(K.salvar(), false); a.ok(K.cofre.falhou);
+});
+test('sequência de dias soma, quebra e paga uma vez por dia', () => {
+  let h = '2026-12-30'; const J = jog(disco(), () => h); let i = 0; const jogar = () => { const t = new CL.Tabuleiro(todas[i++]); resolver(t); return J.concluir(t).itens.filter((x) => x.m === 'sequencia'); };
+  a.equal(jogar()[0].n, 5); a.equal(jogar().length, 0); h = '2026-12-31'; a.equal(jogar()[0].n, 10); h = '2027-01-01'; a.equal(jogar()[0].n, 15); a.equal(J.sequenciaAtual(), 3); h = '2027-01-02'; a.equal(J.sequenciaAtual(), 3); h = '2027-01-04'; a.equal(J.sequenciaAtual(), 0); a.equal(jogar()[0].n, 5); a.equal(J.d.seq.melhor, 3);
+});
+test('desafio diário: dois anos de tabuleiros válidos, iguais no mesmo dia', () => {
+  let k = '2026-12-21', max = 0, pior = 0; const vistos = new Set();
+  for (let i = 0; i < 731; i++, k = CL.datas.diaMais(k, 1)) { const q = Date.now(), f = CL.diario.gerar(k); pior = Math.max(pior, Date.now() - q); a.ok(f, k); max = Math.max(max, f.alt, f.larg); const t = new CL.Tabuleiro(f); resolver(t); a.ok(t.completa && t.secreta.pronta, k); vistos.add(f.palavras.map((p) => p.r).sort().join()); if (i < 5) a.deepEqual(CL.diario.gerar(k), f); }
+  a.ok(max <= 10); console.log('   conjuntos diferentes de palavras em 731 dias:', vistos.size, '| pior tempo de geração:', pior, 'ms');
+});
+test('desafio diário paga uma vez e partida velha é descartada', () => {
+  const J = jog(), f = CL.diario.gerar('2026-12-21'); const go = () => { const t = new CL.Tabuleiro(f); resolver(t); return J.concluir(t); };
+  a.ok(go().itens.some((x) => x.m === 'diario')); a.equal(go().total, 0); a.ok(J.diarioFeito()); a.equal(J.d.atual, null); J.d.partidas['d2026-12-20'] = {}; J.limparDiariosVelhos(); a.ok(!J.d.partidas['d2026-12-20']);
+});
+test('config de som sobrevive ao apagar progresso', () => { const J = jog(); J.d.cfg.som = false; J.d.moedas = 5; J.apagarTudo(); a.equal(J.d.moedas, 100); a.equal(J.d.cfg.som, false); });

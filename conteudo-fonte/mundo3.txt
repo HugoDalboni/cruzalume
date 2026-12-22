@@ -1,0 +1,196 @@
+mundo m3 | Oficina das Invenções | Máquinas, computadores, obras e inventores | oficina
+
+capitulo Coisas de casa | Invenções
+fase Cozinha | TORRADA | Fatia de pão que ficou crocante
+FOGÃO | Tem bocas, mas não fala | Funciona a gás ou a lenha
+GELADEIRA | Conserva os alimentos no frio | Costuma ter ímãs na porta
+FORNO | Assa o bolo e a pizza | O de micro-ondas esquenta rápido
+BATEDEIRA | Mistura a massa do bolo com pás giratórias | Também faz clara em neve
+CAFETEIRA | Prepara a bebida que acorda muita gente | A italiana vai direto ao fogo
+PANELA | Tem cabo e tampa e vai ao fogo | A de barro é tradição no Espírito Santo
+fase Sala de estar | CANAL | Emissora de TV ou página de vídeos
+SOFÁ | Móvel estofado para duas pessoas ou mais | Alguns viram cama
+TELEVISÃO | Aparelho das novelas e dos telejornais | A primeira emissora do Brasil foi a Tupi
+RÁDIO | Aparelho das estações AM e FM | Transmite só o som
+ABAJUR | Luminária com cúpula que fica na mesinha | O nome vem do francês
+CONTROLE | O remoto liga a TV à distância | Vive sumindo entre as almofadas
+TAPETE | Cobre o chão; o do Aladim voa | Os persas são muito valiosos
+fase Caixa de ferramentas | REPARO | Conserto
+MARTELO | Ferramenta que bate e crava | O do Thor se chama Mjölnir
+ALICATE | Aperta, segura e corta fios | O de unha está no salão de beleza
+SERROTE | Lâmina dentada que corta madeira à mão | É usado pelo marceneiro
+PREGO | Pequena haste de metal que se bate na parede | Tem ponta e cabeça
+PARAFUSO | Tem rosca e entra girando com a chave de fenda | Quando falta um, a pessoa está maluca
+TRENA | Fita métrica que se enrola sozinha | O pedreiro leva no cinto
+fase Dia de faxina | ROUPA | Vai na máquina de lavar e depois no varal
+VASSOURA | Varre o chão e transporta bruxas | Tem cerdas e um cabo longo
+BALDE | Recipiente com alça para carregar água | Chutar esse objeto é desistir
+ESPONJA | Lava a louça e tem um lado verde áspero | Bob, do desenho animado, é uma
+SABÃO | Pode ser em barra, em pó ou líquido | Também é uma bronca
+RODO | Puxa a água do chão com uma borracha | Tem um cabo longo
+ASPIRADOR | Suga o pó | Existe a versão robô, que anda sozinha
+fase Material de escritório | ESCOLA | Lugar de professores e alunos
+CANETA | Escreve com tinta | A esferográfica é a mais comum
+LÁPIS | Escreve com grafite e precisa ser apontado | Também existe o de cor
+BORRACHA | Apaga o que foi escrito a grafite | O material vem da seringueira
+TESOURA | Corta papel com duas lâminas | Perde para a pedra no jogo de mãos
+GRAMPO | Prende folhas de papel ou o cabelo | É a munição do grampeador
+CADERNO | Conjunto de folhas para anotar a aula | Pode ser espiral ou brochura
+
+capitulo Pé na estrada | Tecnologia
+fase Nas ruas | TRÂNSITO | Movimento de veículos; na hora do pico, trava
+CARRO | Veículo de quatro rodas e volante | Fusca e Gol são modelos
+ÔNIBUS | Transporte coletivo que para no ponto | Tem cobrador ou catraca
+BICICLETA | Tem dois pedais e nenhum motor | Pede capacete e ciclovia
+SEMÁFORO | Vermelho manda parar, verde libera | Também é chamado de sinal ou sinaleira
+MOTO | Veículo motorizado de duas rodas | É muito usada em entregas
+PNEU | Cobre a roda e é cheio de ar | Quando fura, usa-se o estepe
+fase Trilhos e ares | TRILHO | Barra de aço da ferrovia
+TREM | Locomotiva seguida de vagões | Em Minas, serve para nomear qualquer coisa
+METRÔ | Transporte subterrâneo das grandes cidades | Foge do engarrafamento
+AVIÃO | Decola e pousa no aeroporto | O 14-Bis foi um dos primeiros
+BALÃO | Sobe com ar quente e leva passageiros em um cesto | O de festa junina é proibido
+HÉLICE | Peça que gira e move navios e helicópteros | Tem a forma de pás
+ASA | A ave tem duas | Sustenta o voo
+fase Peças do carro | PILOTO | Ayrton Senna foi um
+MOTOR | Faz o carro andar | Fica embaixo do capô, na maioria dos modelos
+FREIO | Faz o carro parar | O de mão segura na ladeira
+VOLANTE | O motorista gira para fazer a curva | Também é uma posição do futebol
+PEDAL | Acelerador e embreagem são acionados por um | A bicicleta tem dois
+BUZINA | Faz bibi no trânsito | O Chacrinha usava uma na TV
+EIXO | Barra que liga as rodas | Também é a linha em torno da qual a Terra gira
+fase Navegar é preciso | MARUJO | Trabalhador do mar
+NAVIO | Grande embarcação de cruzeiros e de carga | O Titanic era um
+SUBMARINO | Embarcação que viaja debaixo da água | Usa periscópio; o dos Beatles é amarelo
+BALSA | Leva carros de uma margem à outra | Também é uma madeira muito leve
+JANGADA | Barco de pesca típico do Ceará | É feita de troncos e tem uma vela
+CASCO | Parte do barco que fica na água | A tartaruga também tem um
+PROA | Parte da frente do barco | É o oposto da popa
+fase Obras do caminho | DESTINO | Lugar aonde se quer chegar
+PONTE | Liga as duas margens de um rio | A Rio-Niterói é uma
+TÚNEL | Passagem aberta por dentro da montanha | No fim dele há uma luz
+ESTRADA | Caminho por onde passam os caminhões | A Real ligava Minas ao litoral
+RODOVIA | A Presidente Dutra é uma | A sigla BR indica as federais
+PLACA | Sinaliza o caminho ou identifica o carro | A do Mercosul tem letras e números
+VIADUTO | Obra que faz uma rua passar por cima de outra | O do Chá fica em São Paulo
+
+capitulo Mundo digital | Tecnologia
+fase Computador | DISCO | Guarda arquivos no computador; o de vinil guarda músicas
+TECLADO | Conjunto de teclas para digitar | Também é um instrumento musical
+MOUSE | Aparelho que move o cursor na tela | Em inglês, significa rato
+MONITOR | Tela do computador de mesa | Também é quem ajuda o professor
+MEMÓRIA | A RAM guarda dados temporariamente | Quem esquece tudo tem pouca
+CABO | Fio que liga o aparelho a outro | Também é onde se segura a faca
+SCANNER | Digitaliza documentos em papel | A palavra veio do inglês
+fase Conectados | DIGITAL | O contrário de analógico; também a marca do dedo
+SITE | Conjunto de páginas na internet | Seu endereço costuma começar com www
+SENHA | Combinação secreta para entrar na conta | Nunca use 123456
+LINK | Leva de uma página a outra com um clique | Também é o herói do jogo Zelda
+NAVEGADOR | Programa como o Chrome e o Firefox | Cabral também era um
+REDE | Conjunto de computadores conectados | Na varanda, serve para descansar
+SERVIDOR | Computador que fornece dados aos outros | O público trabalha para o governo
+fase Programação | ALGORITMO | Sequência de passos para resolver um problema
+CÓDIGO | Texto que o programador escreve | O Morse usa pontos e traços
+VARIÁVEL | Guarda um valor que pode mudar durante a execução | O x da equação também é
+PYTHON | Linguagem de programação com nome de cobra | O nome veio do grupo Monty
+FUNÇÃO | Bloco com nome que pode ser chamado várias vezes | Costuma receber parâmetros e devolver um resultado
+LAÇO | Repete um trecho; for e while são exemplos | No presente, enfeita a embalagem
+PROGRAMA | Conjunto de instruções executado pelo computador | O de TV tem apresentador
+fase No celular | SINAL | Quando falta, a ligação cai
+BATERIA | Fornece energia ao celular e precisa ser recarregada | Também é instrumento de percussão
+TELA | Parte do celular que mostra as imagens e pode trincar | A do pintor recebe tinta
+CÂMERA | Tira as fotos | O celular costuma ter mais de uma
+CHIP | Cartãozinho da operadora | Também é um circuito integrado
+MENSAGEM | Texto enviado pelo WhatsApp | Na garrafa, viaja pelo mar
+TOQUE | Som que avisa a chamada | Também é o contato do dedo
+fase Jogos e robôs | PLACAR | Mostra quantos pontos cada lado fez
+JOYSTICK | Alavanca de comando dos videogames | O nome em inglês começa com alegria
+PIXEL | Cada pontinho que forma a imagem na tela | Mais deles, mais nitidez
+AVATAR | Figura que representa o jogador | Também é filme de James Cameron
+CONSOLE | Aparelho como PlayStation e Xbox | É ligado à TV para jogar
+DRONE | Aeronave pequena pilotada à distância | Faz imagens aéreas de casamentos
+SENSOR | Detecta movimento, luz ou calor | O da porta do shopping faz ela abrir
+
+capitulo Engenharia | Tecnologia
+fase Canteiro de obras | PRÉDIO | Construção de vários andares
+TIJOLO | Bloco de barro que forma a parede | Foi o material da casa do porquinho esperto
+CIMENTO | Pó cinza que, com água e areia, vira argamassa | É vendido em sacos de 50 quilos
+VIGA | Barra horizontal que sustenta a construção | Apoia-se nos pilares
+TELHADO | Cobertura da casa | Quem tem um de vidro não deve atirar pedras
+ESCADA | Tem degraus | A rolante fica no shopping
+GUINDASTE | Máquina que ergue cargas muito pesadas | É aquela torre alta no topo das obras
+PILAR | Coluna que sustenta a estrutura | É vertical e costuma ser de concreto
+fase Máquinas simples | PRUMO | Peso no fio que mostra se a parede está reta
+ALAVANCA | Barra com que Arquimedes moveria o mundo | A gangorra funciona como uma
+ROLDANA | Peça com sulco usada para puxar o balde do poço | Também se chama polia
+RODA | Invenção circular que revolucionou o transporte | A gigante fica no parque
+RAMPA | Plano inclinado usado por cadeirantes e skatistas | Substitui a escada
+CUNHA | Peça que racha a lenha; o machado é um exemplo | Tem formato de V
+MOLA | Espiral de metal que estica e volta | Está dentro do colchão
+CORDA | Usada no cabo de guerra | O violão tem seis
+fase Fontes de energia | ELÉTRICA | Energia que chega pela tomada
+TURBINA | Gira com a água ou o vento para gerar energia | O avião a jato também tem
+USINA | Itaipu é uma, movida a água | Também produz açúcar e álcool
+PILHA | Alimenta o controle remoto | A palito é a AAA
+SOLAR | Energia captada por painéis no telhado | Vem do astro rei
+EÓLICA | Energia dos ventos | O nome vem do deus grego Éolo
+CARVÃO | Combustível preto do churrasco | O mineral moveu as máquinas a vapor
+PETRÓLEO | Dele vem a gasolina | É retirado do pré-sal
+fase Eletricidade | CHAVE | Abre a porta; também liga e desliga a luz
+LÂMPADA | Ilumina e simboliza uma ideia | A do gênio realiza três desejos
+FIO | Conduz a eletricidade | O dental limpa entre os dentes
+TOMADA | Onde se liga o aparelho na parede | No Brasil, o padrão tem três pinos
+CIRCUITO | Caminho fechado percorrido pela corrente | O de Interlagos recebe a Fórmula 1
+CHOQUE | Descarga que o corpo leva ao tocar em parte energizada | Também é um susto forte
+VOLT | Unidade de tensão elétrica | As casas usam 127 ou 220
+FUSÍVEL | Queima para proteger a instalação | Está na caixa elétrica do carro
+fase Materiais | METAL | Prata, níquel e titânio são exemplos
+AÇO | Liga de ferro e carbono | O Super-Homem é o homem de...
+VIDRO | Material transparente da janela | É feito de areia derretida
+CONCRETO | Mistura de cimento, areia, pedra e água | O armado leva ferro por dentro
+ALUMÍNIO | Material leve das latinhas | O Brasil recicla quase todo ele
+COBRE | Material avermelhado dos fios elétricos | Seu símbolo é Cu
+MADEIRA | Material do marceneiro, vem das árvores | Também é uma ilha portuguesa
+ZINCO | Material de telhas e de barracões | Seu símbolo é Zn
+
+capitulo Mentes inventivas | História
+fase Inventores | TALENTO | Aptidão natural para fazer algo bem
+DUMONT | Brasileiro que voou no 14-Bis em 1906 | Santos vem antes desse sobrenome
+EDISON | Americano ligado à lâmpada elétrica e ao fonógrafo | Thomas era seu primeiro nome
+TESLA | Defensor da corrente alternada | Hoje dá nome a uma marca de carros elétricos
+GUTENBERG | Alemão da prensa de tipos móveis | A primeira grande obra dele foi uma Bíblia
+BELL | Patenteou o telefone em 1876 | Alexander Graham vinham antes
+MORSE | Criador do código de pontos e traços | O SOS foi transmitido com ele
+VOLTA | Italiano que inventou a pilha elétrica | A unidade de tensão homenageia seu nome
+fase Mandando notícias | NOTÍCIA | O que o repórter apura
+IMPRENSA | Conjunto dos veículos de jornalismo | Também é a letra que não é cursiva
+TELÉGRAFO | Enviava mensagens por fio, em sinais elétricos | Usava o código de pontos e traços
+CARTA | Mensagem em papel, dentro do envelope | O baralho tem 52
+JORNAL | Publicação diária vendida na banca | No dia seguinte, embrulha peixe
+SELO | Vai colado no envelope | O brasileiro Olho de Boi é raríssimo
+TELEFONE | Aparelho do alô | O de lata usa barbante
+CORREIO | Serviço que entrega cartas e encomendas | O elegante aparece na festa junina
+fase Invenções antigas | MÁQUINA | A de costura e a de lavar são exemplos
+PAPIRO | Os egípcios escreviam nele | Vem de uma planta do Nilo
+PÓLVORA | Invenção chinesa usada em fogos de artifício | Explode
+ARADO | Revolve a terra antes do plantio | Era puxado por bois
+MOEDA | Dinheiro de metal | Tem cara e coroa
+ÁBACO | Calculadora antiga de contas que deslizam | Foi muito usado na China
+MOINHO | Dom Quixote confundiu com gigantes | Usa vento ou água para triturar grãos
+AQUEDUTO | Obra romana que levava água às cidades | Os Arcos da Lapa foram um
+fase Luz, câmera, ação | CINEMA | A sétima arte
+FILME | Obra exibida em sala escura, com pipoca | Nas câmeras antigas, precisava ser revelado
+FLASH | Luz forte da fotografia | Também é um super-herói veloz
+TRIPÉ | Suporte de três pernas para a câmera | Evita foto tremida
+PROJETOR | Lança a imagem na telona | Na empresa, exibe os slides
+RETRATO | Foto de uma pessoa | O 3x4 vai no documento
+CENA | Trecho gravado em um mesmo lugar | Na novela, a do beijo é esperada
+ZOOM | Aproxima a imagem | Também é um app de reuniões
+fase Medindo o tempo | ATRASO | É o oposto de pontualidade
+AMPULHETA | Marca o tempo com areia | É vista em jogos de tabuleiro
+PONTEIRO | Gira no mostrador; há o das horas e o dos minutos | Os modelos digitais não têm
+PÊNDULO | Peso que balança de um lado para o outro | Foucault usou um para mostrar o giro da Terra
+ALARME | Toca para acordar ou avisar perigo | A função soneca o adia
+PULSO | Parte do braço onde se usa o relógio | Nele se sentem os batimentos
+HORA | O dia tem vinte e quatro | No horário de verão, adianta-se uma
+CUCO | Pássaro que sai da casinha do relógio de parede | Faz o som do próprio nome
