@@ -2,182 +2,172 @@ mundo n1 | Vale das Curiosidades | Um pouco de tudo para aquecer a cabeça | flo
 
 # Cada fase é uma torre: todas as respostas com o mesmo número de letras (4 a 10), de 4 a 8 perguntas.
 
+# Cada fase é uma torre: todas as respostas com o mesmo número de letras (4 a 10), de 4 a 8 perguntas.
+
 capitulo Primeiras luzes
-fase ARMADURA | Proteção de metal do guerreiro
-PEDRO | Nome dos dois imperadores do Brasil | O primeiro deu o Grito do Ipiranga | Um era pai e disse "Fico"; o outro assumiu o trono aos 14 anos | História
-MOUSE | Aparelho que move o cursor na tela | Em inglês, significa rato | Douglas Engelbart apresentou o primeiro, de madeira, em 1968 | Tecnologia
-PARIS | Capital da França e da Torre Eiffel | É chamada de Cidade Luz | "Vale bem uma missa", teria dito Henrique IV sobre ela | Geografia
-FLASH | Luz forte da fotografia | Também é um super-herói veloz | Barry Allen corre com este nome | Cinema
+fase DIPLOMATA | Representa seu país no exterior
 MARTE | O planeta vermelho | Tem o nome do deus romano da guerra | Fobos e Deimos, "medo" e "pânico", são suas luas | Astronomia
-fase GOLEADA | O 7 a 1 foi uma bem dolorida
-HAWKING | Stephen, físico de Uma Breve História do Tempo | Estudou buracos negros e usava cadeira de rodas | Deu uma festa para viajantes do tempo, e ninguém apareceu | Cientistas
-VIVALDI | Italiano de As Quatro Estações | Antonio era seu primeiro nome | Violinista e padre ruivo de Veneza | Música
+CHILE | País comprido e estreito, com capital em Santiago | Tem o deserto do Atacama | País de Pablo Neruda e Gabriela Mistral, ambos vencedores do Nobel | Geografia
+PEDRO | Nome dos dois imperadores do Brasil | O primeiro deu o Grito do Ipiranga | Um era pai e disse "Fico"; o outro assumiu o trono aos 14 anos | História
+FRIDA | Mexicana dos autorretratos com flores no cabelo | Kahlo é seu sobrenome | Foi casada com o muralista Diego Rivera | Arte
+FLASH | Luz forte da fotografia | Também é um super-herói veloz | Barry Allen corre com este nome | Cinema
+VOLTA | Italiano que inventou a pilha elétrica | A unidade de tensão homenageia seu nome | Provou a Galvani que a rã não era a fonte da eletricidade | Invenções
+MOUSE | Aparelho que move o cursor na tela | Em inglês, significa rato | Douglas Engelbart apresentou o primeiro, de madeira, em 1968 | Tecnologia
+fase CAÇADOR | Quem persegue a presa
 ABACAXI | Descascar um é resolver um problema difícil | Fruta com coroa | Não é uma fruta só: é a união de muitas pequenas | Dito popular
-CÉREBRO | Órgão que comanda o pensamento | Fica protegido dentro do crânio | Consome cerca de 20% da energia do corpo pesando só 2% dele | Corpo humano
 CUBISMO | Movimento que decompõe as figuras em formas geométricas | O nome lembra um sólido de seis faces | Braque foi um de seus criadores, por volta de 1907 | Arte
 GETÚLIO | Presidente que criou a CLT | Vargas era seu sobrenome | "Saio da vida para entrar na História", escreveu ele em 1954 | História
 EQUADOR | País de Quito, que leva o nome de uma linha imaginária | As ilhas Galápagos são dele | Trocou sua moeda pelo dólar em 2000 e inspirou Darwin | Geografia
-fase DIPLOMATA | Representa seu país no exterior
-PARTENON | Templo grego no alto da Acrópole | Era dedicado à deusa da sabedoria | Parte de seus mármores está no Museu Britânico | Arquitetura
-CHUTEIRA | Quem se aposenta pendura a sua | Calçado do futebol | Nelson Rodrigues chamou a Seleção de pátria em uma | Dito popular
-TRAGÉDIA | Peça que termina em desgraça | É o oposto da comédia | Édipo Rei, de Sófocles, é o modelo grego | Teatro
-PROJETOR | Lança a imagem na telona | Na empresa, exibe os slides | Lanterna mágica era o nome de seu ancestral | Cinema
-ADJETIVO | Palavra que dá qualidade ao substantivo | Bonito e feio são exemplos | Em "céu azul", é a segunda palavra | Português
-PALMARES | Maior quilombo do Brasil colonial | Zumbi foi seu líder | Ficava na Serra da Barriga, em Alagoas | História
-fase CAÇADOR | Quem persegue a presa
-CURIE | Marie, a cientista de dois Prêmios Nobel | Descobriu o polônio e o rádio | Seus cadernos ainda são radioativos | Cientistas
-FRIDA | Mexicana dos autorretratos com flores no cabelo | Kahlo é seu sobrenome | Foi casada com o muralista Diego Rivera | Arte
-URANO | Planeta que gira praticamente deitado | Tem o nome do deus grego do céu | Muitas de suas luas têm nomes de personagens de Shakespeare | Astronomia
-VOLTA | Italiano que inventou a pilha elétrica | A unidade de tensão homenageia seu nome | Provou a Galvani que a rã não era a fonte da eletricidade | Invenções
-CHILE | País comprido e estreito, com capital em Santiago | Tem o deserto do Atacama | País de Pablo Neruda e Gabriela Mistral, ambos vencedores do Nobel | Geografia
-fase SIGNO | O zodíaco tem doze
+CÉREBRO | Órgão que comanda o pensamento | Fica protegido dentro do crânio | Consome cerca de 20% da energia do corpo pesando só 2% dele | Corpo humano
+HAWKING | Stephen, físico de Uma Breve História do Tempo | Estudou buracos negros e usava cadeira de rodas | Deu uma festa para viajantes do tempo, e ninguém apareceu | Cientistas
+VIVALDI | Italiano de As Quatro Estações | Antonio era seu primeiro nome | Violinista e padre ruivo de Veneza | Música
+fase PEGADA | Marca que o pé deixa no chão
 LISBOA | Capital de Portugal | Tem bondinhos e a Torre de Belém | Foi arrasada por um terremoto em 1755 e refeita por Pombal | Geografia
-MENDEL | Monge das ervilhas, pai da genética | Gregor era seu primeiro nome | Só foi reconhecido décadas após a morte, por suas leis da herança | Cientistas
 ISABEL | Princesa que assinou a Lei Áurea | Era filha do imperador | Em 13 de maio de 1888, governava como regente | História
-FÍGADO | Órgão que produz a bile | A hepatite o ataca | Uma águia comia o de Prometeu, e ele se regenerava | Corpo humano
 NETUNO | O planeta mais distante do Sol | Tem o nome do deus romano do mar | Foi descoberto por cálculos antes de ser visto | Astronomia
+PHELPS | Nadador com 23 ouros olímpicos | Michael é seu primeiro nome | Só em Pequim, em 2008, ganhou oito ouros | Esportes
 SENADO | Casa legislativa com três representantes por estado | Faz parte do Congresso | Seus membros têm mandato de oito anos | Cidadania
+FÍGADO | Órgão que produz a bile | A hepatite o ataca | Uma águia comia o de Prometeu, e ele se regenerava | Corpo humano
+fase SIGNO | O zodíaco tem doze
+TRAGÉDIA | Peça que termina em desgraça | É o oposto da comédia | Édipo Rei, de Sófocles, é o modelo grego | Teatro
+MARADONA | Craque argentino da "mão de Deus" | Diego era seu primeiro nome | Driblou meio time da Inglaterra em 1986 | Esportes
+PARTENON | Templo grego no alto da Acrópole | Era dedicado à deusa da sabedoria | Parte de seus mármores está no Museu Britânico | Arquitetura
+PROJETOR | Lança a imagem na telona | Na empresa, exibe os slides | Lanterna mágica era o nome de seu ancestral | Cinema
+PALMARES | Maior quilombo do Brasil colonial | Zumbi foi seu líder | Ficava na Serra da Barriga, em Alagoas | História
+ADJETIVO | Palavra que dá qualidade ao substantivo | Bonito e feio são exemplos | Em "céu azul", é a segunda palavra | Português
+CHUTEIRA | Quem se aposenta pendura a sua | Calçado do futebol | Nelson Rodrigues chamou a Seleção de pátria em uma | Dito popular
+AMAZONAS | O maior estado do Brasil em território | Sua capital é Manaus | Leva o nome das guerreiras da mitologia grega | Geografia
+fase MARUJO | Trabalhador do mar
+MICO | Pagar um é passar vergonha | Macaquinho pequeno | O leão-dourado estampa a nota de 20 reais | Dito popular
+ZOOM | Aproxima a imagem | Também é um app de reuniões | Lente que varia a distância focal | Cinema
+CABO | Fio que liga o aparelho a outro | Também é onde se segura a faca | O submarino carrega quase toda a internet; o da Boa Esperança, navios | Tecnologia
+PELÉ | O Rei do Futebol | Vestia a camisa 10 do Santos | Único jogador a vencer três Copas; Edson era seu nome | Esportes
+PERU | País de Machu Picchu | Também é a ave da ceia de Natal | Abriga as linhas de Nazca e já foi o centro do Império Inca | Geografia
+YUAN | Moeda da China | Começa com Y | Também é chamada de renminbi | Economia
+ZEUS | Rei dos deuses gregos | Lança raios quando se irrita | Escapou de ser engolido pelo próprio pai, Cronos | Mitologia
+JAZZ | Gênero de Louis Armstrong, cheio de improviso | Nasceu em Nova Orleans | Miles Davis e Ella Fitzgerald são seus ícones | Música
 
 capitulo Mentes curiosas
-fase CÁLCULO | Conta matemática
-PERU | País de Machu Picchu | Também é a ave da ceia de Natal | Abriga as linhas de Nazca e já foi o centro do Império Inca | Geografia
-CENA | Trecho gravado em um mesmo lugar | Na novela, a do beijo é esperada | Quem rouba uma chama mais atenção que o protagonista | Cinema
-PELÉ | O Rei do Futebol | Vestia a camisa 10 do Santos | Único jogador a vencer três Copas; Edson era seu nome | Esportes
-CABO | Fio que liga o aparelho a outro | Também é onde se segura a faca | O submarino carrega quase toda a internet; o da Boa Esperança, navios | Tecnologia
-MICO | Pagar um é passar vergonha | Macaquinho pequeno | O leão-dourado estampa a nota de 20 reais | Dito popular
-DALÍ | Surrealista dos relógios derretidos | Usava bigode de pontas para cima | Desenhou o logotipo do pirulito Chupa Chups | Arte
-YUAN | Moeda da China | Começa com Y | Também é chamada de renminbi | Economia
-fase TRAVESSIA | Ato de cruzar um mar ou um deserto
+fase ARMADURA | Proteção de metal do guerreiro
+MINOTAURO | Monstro meio homem, meio touro | Vivia no labirinto de Creta | Teseu o matou com a ajuda do fio de Ariadne | Mitologia
+ASTEROIDE | Corpo rochoso comum no cinturão entre Marte e Júpiter | Um deles teria acabado com os dinossauros | O B-612 é o lar do Pequeno Príncipe | Astronomia
+ESCULTURA | Arte de Michelangelo em Davi | Pode ser de mármore ou bronze | Rodin e Aleijadinho se consagraram nela | Arte
+BEETHOVEN | Compositor que ficou surdo | Também é o cachorro de um filme | Sua Nona Sinfonia traz a Ode à Alegria | Música
 GUTENBERG | Alemão da prensa de tipos móveis | A primeira grande obra dele foi uma Bíblia | Sua Bíblia tinha 42 linhas por página | Invenções
 NAVEGADOR | Programa como o Chrome e o Firefox | Cabral também era um | O Netscape foi o rei deles nos anos 90 | Tecnologia
-ASTEROIDE | Corpo rochoso comum no cinturão entre Marte e Júpiter | Um deles teria acabado com os dinossauros | O B-612 é o lar do Pequeno Príncipe | Astronomia
-BEETHOVEN | Compositor que ficou surdo | Também é o cachorro de um filme | Sua Nona Sinfonia traz a Ode à Alegria | Música
-MINOTAURO | Monstro meio homem, meio touro | Vivia no labirinto de Creta | Teseu o matou com a ajuda do fio de Ariadne | Mitologia
-ESCULTURA | Arte de Michelangelo em Davi | Pode ser de mármore ou bronze | Rodin e Aleijadinho se consagraram nela | Arte
-fase SUJEITO | Na frase, é quem pratica a ação
-VÍRGULA | Sinal que marca uma pausa curta | É menor que o ponto | Muda tudo em "não espere" e "não, espere" | Português
-PÊNALTI | Cobrança a onze metros do gol | Baggio perdeu um em 1994 | A cavadinha é um jeito ousado de bater | Esportes
-SCANNER | Digitaliza documentos em papel | A palavra veio do inglês | O do hospital faz tomografia; o do escritório lê papel | Tecnologia
-EMPATIA | Capacidade de se colocar no lugar do outro | Vai além da simpatia | Alguns a relacionam aos neurônios-espelho | Psicologia
-JÚPITER | O maior planeta do Sistema Solar | Tem uma grande mancha vermelha | Io, Europa, Ganimedes e Calisto o acompanham | Astronomia
-CANUDOS | Arraial de Antônio Conselheiro | Euclides da Cunha narrou essa guerra | Resistiu a quatro expedições militares na Bahia, até 1897 | História
-PICASSO | Pintor espanhol de Guernica | Pablo era seu primeiro nome | Teve uma fase azul e outra rosa | Arte
-fase MARUJO | Trabalhador do mar
-SITE | Conjunto de páginas na internet | Seu endereço costuma começar com www | O primeiro foi criado por Tim Berners-Lee, no CERN | Tecnologia
-ZEUS | Rei dos deuses gregos | Lança raios quando se irrita | Escapou de ser engolido pelo próprio pai, Cronos | Mitologia
-EURO | Moeda da França e da Alemanha | Circula desde 2002 | Aposentou o marco, a lira e a peseta | Economia
-JAZZ | Gênero de Louis Armstrong, cheio de improviso | Nasceu em Nova Orleans | Miles Davis e Ella Fitzgerald são seus ícones | Música
-ZOOM | Aproxima a imagem | Também é um app de reuniões | Lente que varia a distância focal | Cinema
-fase TERAPIA | Tratamento feito no divã ou no consultório
+fase GOLEADA | O 7 a 1 foi uma bem dolorida
+CURIE | Marie, a cientista de dois Prêmios Nobel | Descobriu o polônio e o rádio | Seus cadernos ainda são radioativos | Cientistas
+RUBLO | Moeda da Rússia | Já foi a da União Soviética | Divide-se em cem copeques | Economia
+PARIS | Capital da França e da Torre Eiffel | É chamada de Cidade Luz | "Vale bem uma missa", teria dito Henrique IV sobre ela | Geografia
 TRIPÉ | Suporte de três pernas para a câmera | Evita foto tremida | Dá firmeza a quem usa longa exposição à noite | Cinema
-GRUTA | Cavidade natural na rocha | A do Lago Azul fica em Bonito | A de Lascaux guarda pinturas de 17 mil anos | Natureza
 PETRA | Cidade esculpida na rocha, na Jordânia | Também é nome de mulher | Aparece no fim de Indiana Jones e a Última Cruzada | História
-MADRI | Capital da Espanha | É a casa do Real, time de futebol | É lá que Guernica está exposta, no museu Reina Sofía | Geografia
-VÊNUS | Planeta mais quente, chamado de estrela-d'alva | Tem o nome da deusa romana do amor | Gira ao contrário, e seu dia dura mais que seu ano | Astronomia
-
-capitulo Volta ao mundo
-fase PEGADA | Marca que o pé deixa no chão
-MARADONA | Craque argentino da "mão de Deus" | Diego era seu primeiro nome | Driblou meio time da Inglaterra em 1986 | Esportes
-SHERLOCK | Detetive criado por Conan Doyle | Seu parceiro é o doutor Watson | Mora no 221B da Baker Street | Literatura
-AMAZONAS | O maior estado do Brasil em território | Sua capital é Manaus | Leva o nome das guerreiras da mitologia grega | Geografia
-SINÔNIMO | Palavra de sentido parecido com o de outra | Belo é o de bonito | "Alegre" é um para "feliz" | Português
-BRASÍLIA | Capital inaugurada em 1960 | Seu Plano Piloto lembra um avião | Marco do slogan "50 anos em 5" | História
-VESPEIRO | Mexer em um é arrumar confusão | Casa de insetos com ferrão | Provocar gente perigosa é cutucar isso | Dito popular
-ESTÔMAGO | Órgão da digestão, onde surge a gastrite | Ronca quando dá fome | Produz ácido clorídrico sem digerir a si mesmo | Corpo humano
-fase NATURAL | Que vem da natureza, não artificial
-ZAGALLO | "Vocês vão ter que me engolir!" é frase dele | Era supersticioso com o número 13 | Campeão mundial como jogador e como técnico | Esportes
+PÓDIO | Lugar dos três primeiros colocados | Tem um degrau mais alto no meio | Ayrton Senna subiu nele 80 vezes na Fórmula 1 | Esportes
+URANO | Planeta que gira praticamente deitado | Tem o nome do deus grego do céu | Muitas de suas luas têm nomes de personagens de Shakespeare | Astronomia
+GRUTA | Cavidade natural na rocha | A do Lago Azul fica em Bonito | A de Lascaux guarda pinturas de 17 mil anos | Natureza
+fase TRAVESSIA | Ato de cruzar um mar ou um deserto
+PICASSO | Pintor espanhol de Guernica | Pablo era seu primeiro nome | Teve uma fase azul e outra rosa | Arte
+VÍRGULA | Sinal que marca uma pausa curta | É menor que o ponto | Muda tudo em "não espere" e "não, espere" | Português
+EMPATIA | Capacidade de se colocar no lugar do outro | Vai além da simpatia | Alguns a relacionam aos neurônios-espelho | Psicologia
+CANUDOS | Arraial de Antônio Conselheiro | Euclides da Cunha narrou essa guerra | Resistiu a quatro expedições militares na Bahia, até 1897 | História
+SATURNO | Planeta famoso pelos anéis | É o sexto a partir do Sol | É menos denso que a água; deu nome ao sábado em inglês | Astronomia
+SCANNER | Digitaliza documentos em papel | A palavra veio do inglês | O do hospital faz tomografia; o do escritório lê papel | Tecnologia
+PÊNALTI | Cobrança a onze metros do gol | Baggio perdeu um em 1994 | A cavadinha é um jeito ousado de bater | Esportes
+fase SUJEITO | Na frase, é quem pratica a ação
 SERGIPE | O menor estado do Brasil | Sua capital é Aracaju | Terra de Tobias Barreto, banhada pela foz do São Francisco | Geografia
 POMPEIA | Cidade romana soterrada pelo Vesúvio | A erupção foi no ano 79 | Virou retrato congelado do dia a dia romano | História
-SATURNO | Planeta famoso pelos anéis | É o sexto a partir do Sol | É menos denso que a água; deu nome ao sábado em inglês | Astronomia
-PASTEUR | Francês que criou a vacina contra a raiva | O leite de caixinha passa por um processo criado por ele | "O acaso favorece as mentes preparadas" é frase dele | Cientistas
 TECLADO | Conjunto de teclas para digitar | Também é um instrumento musical | Seu layout QWERTY veio das máquinas de escrever | Tecnologia
-fase MOLDURA | Contorno que protege e enfeita o quadro
-MOZART | Compositor austríaco da Flauta Mágica | Foi menino prodígio | Morreu aos 35 anos, com o Réquiem inacabado | Música
-TÓQUIO | Capital do Japão | Recebeu a Olimpíada realizada em 2021 | Já se chamou Edo, na época dos xoguns | Geografia
-PHELPS | Nadador com 23 ouros olímpicos | Michael é seu primeiro nome | Só em Pequim, em 2008, ganhou oito ouros | Esportes
-DARWIN | Naturalista de A Origem das Espécies | Visitou as ilhas Galápagos | Viajou no Beagle e notou os bicos dos tentilhões | Cientistas
-MEDUSA | Górgona com cabelos de serpente | Quem a encarava virava pedra | Perseu a derrotou olhando o reflexo no escudo | Mitologia
+JÚPITER | O maior planeta do Sistema Solar | Tem uma grande mancha vermelha | Io, Europa, Ganimedes e Calisto o acompanham | Astronomia
+ZAGALLO | "Vocês vão ter que me engolir!" é frase dele | Era supersticioso com o número 13 | Campeão mundial como jogador e como técnico | Esportes
+PASTEUR | Francês que criou a vacina contra a raiva | O leite de caixinha passa por um processo criado por ele | "O acaso favorece as mentes preparadas" é frase dele | Cientistas
+fase TERAPIA | Tratamento feito no divã ou no consultório
+PULGA | Quem desconfia fica com uma atrás da orelha | Inseto que pula nos cães | Apelido de infância de Messi | Dito popular
+MADRI | Capital da Espanha | É a casa do Real, time de futebol | É lá que Guernica está exposta, no museu Reina Sofía | Geografia
+ÓPERA | Teatro cantado com orquestra | Carmen e Aida são exemplos | O Guarani, de Carlos Gomes, é uma | Música
+FILME | Obra exibida em sala escura, com pipoca | Nas câmeras antigas, precisava ser revelado | O dos irmãos Lumière mostrava operários saindo da fábrica | Cinema
+VÊNUS | Planeta mais quente, chamado de estrela-d'alva | Tem o nome da deusa romana do amor | Gira ao contrário, e seu dia dura mais que seu ano | Astronomia
+PALCO | Onde os atores se apresentam | Fica diante do público | A quarta parede separa quem está nele de quem assiste | Teatro
+PAMPA | Campos do Rio Grande do Sul | É a paisagem do gaúcho | Em quíchua, significa planície; também é um modelo de cavalo malhado | Natureza
+ATENA | Deusa da sabedoria | Dá nome à capital da Grécia | Nasceu adulta e armada da cabeça do pai | Mitologia
+
+capitulo Volta ao mundo
 fase ALGORITMO | Sequência de passos para resolver um problema
-METÁFORA | Comparação sem usar "como" | "Você é um anjo" é uma | "Amor é fogo que arde sem se ver", de Camões, traz uma | Português
-AQUARELA | Pintura de tinta diluída em água | Também é uma canção de Toquinho | Na música de Ary Barroso, é do Brasil | Arte
+SHERLOCK | Detetive criado por Conan Doyle | Seu parceiro é o doutor Watson | Mora no 221B da Baker Street | Literatura
+ESTÔMAGO | Órgão da digestão, onde surge a gastrite | Ronca quando dá fome | Produz ácido clorídrico sem digerir a si mesmo | Corpo humano
+VESPEIRO | Mexer em um é arrumar confusão | Casa de insetos com ferrão | Provocar gente perigosa é cutucar isso | Dito popular
 CAMALEÃO | Lagarto que muda de cor | Move cada olho para um lado | Apelido de David Bowie, por mudar sempre de estilo | Animais
+AQUARELA | Pintura de tinta diluída em água | Também é uma canção de Toquinho | Na música de Ary Barroso, é do Brasil | Arte
+SINÔNIMO | Palavra de sentido parecido com o de outra | Belo é o de bonito | "Alegre" é um para "feliz" | Português
 MARACANÃ | Estádio carioca da final de 2014 | Fica no Rio de Janeiro | Em 1950, calou-se diante do Uruguai | Esportes
 MONGÓLIA | Terra de Gengis Khan | Fica entre a Rússia e a China | Sua capital é Ulan Bator | Geografia
-HÉRCULES | Herói dos doze trabalhos | Matou o leão de Nemeia | Nome romano do filho de Alcmena, famoso pela força | Mitologia
-fase PRUMO | Peso no fio que mostra se a parede está reta
-PALCO | Onde os atores se apresentam | Fica diante do público | A quarta parede separa quem está nele de quem assiste | Teatro
-PULGA | Quem desconfia fica com uma atrás da orelha | Inseto que pula nos cães | Apelido de infância de Messi | Dito popular
-FILME | Obra exibida em sala escura, com pipoca | Nas câmeras antigas, precisava ser revelado | O dos irmãos Lumière mostrava operários saindo da fábrica | Cinema
-PAMPA | Campos do Rio Grande do Sul | É a paisagem do gaúcho | Em quíchua, significa planície; também é um modelo de cavalo malhado | Natureza
+fase TESOURO | O que o pirata enterra e marca com um X
+EIFFEL | Engenheiro do cartão-postal de ferro de Paris | Gustave era seu primeiro nome | Sua obra de 1889 deveria durar só vinte anos | Arquitetura
+DARWIN | Naturalista de A Origem das Espécies | Visitou as ilhas Galápagos | Viajou no Beagle e notou os bicos dos tentilhões | Cientistas
+MOZART | Compositor austríaco da Flauta Mágica | Foi menino prodígio | Morreu aos 35 anos, com o Réquiem inacabado | Música
+TÓQUIO | Capital do Japão | Recebeu a Olimpíada realizada em 2021 | Já se chamou Edo, na época dos xoguns | Geografia
+MEDUSA | Górgona com cabelos de serpente | Quem a encarava virava pedra | Perseu a derrotou olhando o reflexo no escudo | Mitologia
+VULCÃO | Abertura na crosta da Terra que solta lava | O Etna e o Vesúvio são exemplos | Krakatoa era um e foi ouvido a milhares de quilômetros | Natureza
+fase CÁLCULO | Conta matemática
+BOLT | Jamaicano mais rápido da história | Usain é seu primeiro nome | Correu os 100 metros em 9,58 segundos | Esportes
+DALÍ | Surrealista dos relógios derretidos | Usava bigode de pontas para cima | Desenhou o logotipo do pirulito Chupa Chups | Arte
+SITE | Conjunto de páginas na internet | Seu endereço costuma começar com www | O primeiro foi criado por Tim Berners-Lee, no CERN | Tecnologia
+BELL | Patenteou o telefone em 1876 | Alexander Graham vinham antes | O decibel homenageia seu sobrenome | Invenções
+ACRE | Estado do extremo oeste, com capital em Rio Branco | Foi terra de Chico Mendes | Foi comprado da Bolívia em 1903, pelo Tratado de Petrópolis | Geografia
+VALE | Área baixa entre dois morros | Também é o papel que se troca por algo | O do Silício fica na Califórnia | Natureza
+EURO | Moeda da França e da Alemanha | Circula desde 2002 | Aposentou o marco, a lira e a peseta | Economia
+CENA | Trecho gravado em um mesmo lugar | Na novela, a do beijo é esperada | Quem rouba uma chama mais atenção que o protagonista | Cinema
+fase ATRASO | É o oposto de pontualidade
 SUÍÇA | País dos relógios e do canivete | Não entrou nas grandes guerras | Tem quatro línguas oficiais e bandeira quadrada | Geografia
-ÓPERA | Teatro cantado com orquestra | Carmen e Aida são exemplos | O Guarani, de Carlos Gomes, é uma | Música
-PÓDIO | Lugar dos três primeiros colocados | Tem um degrau mais alto no meio | Ayrton Senna subiu nele 80 vezes na Fórmula 1 | Esportes
+VERBO | Classe de palavra que indica ação | Correr, ser e estar são exemplos | É conjugado; "no princípio era" ele, diz a Bíblia | Português
+CUZCO | Capital do Império Inca | Porta de entrada para Machu Picchu | Seu nome em quíchua costuma ser traduzido como "umbigo do mundo" | História
+QUEEN | Banda de Freddie Mercury | Em inglês, é rainha | Bohemian Rhapsody dura quase seis minutos e é dela | Música
+ÁBACO | Calculadora antiga de contas que deslizam | Foi muito usado na China | Em japonês, chama-se soroban | Invenções
+OTELO | Mouro ciumento de Shakespeare | Desconfia de Desdêmona | Iago envenena sua mente com um lenço | Teatro
+KAFKA | Autor de A Metamorfose | Seu personagem acorda virado em inseto | Situação absurda e burocrática leva um adjetivo com seu nome | Literatura
+ÁTOMO | Tem núcleo e eletrosfera | Seu nome significa indivisível em grego | Demócrito o imaginou; Rutherford viu que é quase todo vazio | Química
+fase PRUMO | Peso no fio que mostra se a parede está reta
+PULMÃO | Órgão da respiração; temos dois | O cigarro o prejudica | O esquerdo é menor, para dar espaço ao vizinho que bate | Corpo humano
+ATENAS | Capital da Grécia | Berço da democracia | Sediou os primeiros Jogos modernos, em 1896 | História
+METADE | Cinquenta por cento | Resultado de dividir por dois | O copo do otimista e o do pessimista têm água até ela | Matemática
+EDISON | Americano ligado à lâmpada elétrica e ao fonógrafo | Thomas era seu primeiro nome | "1% inspiração e 99% transpiração" é frase atribuída a ele | Invenções
+NEWTON | Inglês ligado à história da maçã que caiu | Formulou a gravitação universal | Disse ter visto mais longe sobre ombros de gigantes | Cientistas
+SAVANA | Campo africano de leões e elefantes | Tem capim alto e árvores espalhadas | Serengeti é um parque que protege uma | Natureza
+PLUTÃO | Deixou de ser chamado de planeta em 2006 | Hoje é classificado como planeta anão | Foi rebaixado por não limpar a própria órbita | Astronomia
+BRASIL | Maior país da América do Sul | Sua capital é a cidade planejada por Lúcio Costa | Seu nome veio de uma árvore que tingia tecidos de vermelho | Geografia
 
 capitulo Fio da história
-fase ATRASO | É o oposto de pontualidade
-MORSE | Criador do código de pontos e traços | O SOS foi transmitido com ele | Era pintor antes de criar um código; a primeira mensagem saiu em 1844 | Invenções
-OTELO | Mouro ciumento de Shakespeare | Desconfia de Desdêmona | Iago envenena sua mente com um lenço | Teatro
-CAIRO | Capital do Egito, perto das pirâmides de Gizé | Fica às margens do Nilo | A Rosa Púrpura do cinema de Woody Allen traz seu nome | Geografia
-KAFKA | Autor de A Metamorfose | Seu personagem acorda virado em inseto | Situação absurda e burocrática leva um adjetivo com seu nome | Literatura
-DÓLAR | Moeda dos Estados Unidos | O cifrão a representa | George Washington está na nota de um | Economia
-ÁTOMO | Tem núcleo e eletrosfera | Seu nome significa indivisível em grego | Demócrito o imaginou; Rutherford viu que é quase todo vazio | Química
 fase PLASMA | Quarto estado da matéria, presente nas estrelas
-NEWTON | Inglês ligado à história da maçã que caiu | Formulou a gravitação universal | Disse ter visto mais longe sobre ombros de gigantes | Cientistas
-PLUTÃO | Deixou de ser chamado de planeta em 2006 | Hoje é classificado como planeta anão | Foi rebaixado por não limpar a própria órbita | Astronomia
+PLANÍCIE | Terreno baixo e plano | É o oposto de região montanhosa | A Amazônica é um exemplo; nela predominam os sedimentos | Natureza
+MARATONA | Corrida de pouco mais de 42 quilômetros | A de séries se faz no sofá | Homenageia um mensageiro que teria corrido até Atenas | Esportes
+BRASÍLIA | Capital inaugurada em 1960 | Seu Plano Piloto lembra um avião | Marco do slogan "50 anos em 5" | História
+METÁFORA | Comparação sem usar "como" | "Você é um anjo" é uma | "Amor é fogo que arde sem se ver", de Camões, traz uma | Português
+BACTÉRIA | Micróbio combatido com antibióticos | Algumas fazem o iogurte | Ser procarionte; a mitocôndria já teria sido uma | Biologia
+HÉRCULES | Herói dos doze trabalhos | Matou o leão de Nemeia | Nome romano do filho de Alcmena, famoso pela força | Mitologia
+MERCÚRIO | O menor planeta | Também é o metal líquido dos termômetros antigos | Mensageiro dos deuses com asas nos pés | Astronomia
+fase NATURAL | Que vem da natureza, não artificial
 DUMONT | Brasileiro que voou no 14-Bis em 1906 | Santos vem antes desse sobrenome | Popularizou o relógio de pulso e projetou a casa A Encantada | Invenções
-ATENAS | Capital da Grécia | Berço da democracia | Sediou os primeiros Jogos modernos, em 1896 | História
-SAVANA | Campo africano de leões e elefantes | Tem capim alto e árvores espalhadas | Serengeti é um parque que protege uma | Natureza
-fase ELÉTRICA | Energia que chega pela tomada
-QUIXOTE | Cavaleiro criado por Cervantes | Seu escudeiro é Sancho Pança | Seu cavalo se chama Rocinante | Literatura
+MENDEL | Monge das ervilhas, pai da genética | Gregor era seu primeiro nome | Só foi reconhecido décadas após a morte, por suas leis da herança | Cientistas
+NÚMERO | O sete é um; o pi também | É mais que algarismo: representa quantidade | Euler dá nome a um deles, o "e" | Matemática
+PARANÁ | Estado de Curitiba | As Cataratas do Iguaçu ficam nele | Separou-se de São Paulo em 1853 e tem a usina de Itaipu | Geografia
+FRANCO | Moeda da Suíça | Também quer dizer sincero | Ditador espanhol com o mesmo nome governou até 1975 | Economia
+ORWELL | Autor de 1984 | Escreveu também A Revolução dos Bichos | Criou o Grande Irmão; seu nome verdadeiro era Eric Blair | Literatura
+fase TEOREMA | Afirmação matemática que precisa ser provada
+KREMLIN | Sede do governo russo | Fica em Moscou | Significa fortaleza e é vizinho da Praça Vermelha | Arquitetura
+CORAÇÃO | Órgão que bombeia o sangue | É o símbolo do amor | Tem quatro câmaras e razões que a própria razão desconhece | Corpo humano
 AXOLOTE | Anfíbio mexicano que regenera membros | Parece sorrir | Nunca vira adulto de verdade; Cortázar escreveu um conto sobre ele | Animais
 MEMÓRIA | A RAM guarda dados temporariamente | Quem esquece tudo tem pouca | Sua "persistência" foi pintada por Dalí | Tecnologia
 CRATERA | Buraco aberto pelo impacto de meteoritos | A superfície da Lua tem milhares | Chicxulub, no México, é uma de 66 milhões de anos | Astronomia
-CORAÇÃO | Órgão que bombeia o sangue | É o símbolo do amor | Tem quatro câmaras e razões que a própria razão desconhece | Corpo humano
-fase TESOURO | O que o pirata enterra e marca com um X
-QUEEN | Banda de Freddie Mercury | Em inglês, é rainha | Bohemian Rhapsody dura quase seis minutos e é dela | Música
-ÁBACO | Calculadora antiga de contas que deslizam | Foi muito usado na China | Em japonês, chama-se soroban | Invenções
-CUZCO | Capital do Império Inca | Porta de entrada para Machu Picchu | Seu nome em quíchua costuma ser traduzido como "umbigo do mundo" | História
+QUIXOTE | Cavaleiro criado por Cervantes | Seu escudeiro é Sancho Pança | Seu cavalo se chama Rocinante | Literatura
+fase MOLDURA | Contorno que protege e enfeita o quadro
+POLVO | Molusco de oito braços | Solta tinta para fugir | Tem três corações e sangue azul | Animais
+MORSE | Criador do código de pontos e traços | O SOS foi transmitido com ele | Era pintor antes de criar um código; a primeira mensagem saiu em 1844 | Invenções
+POUSO | O do módulo Eagle ocorreu em 20 de julho de 1969 | É o contrário de decolagem | O "pequeno passo para um homem" veio logo depois dele | Astronomia
+CAIRO | Capital do Egito, perto das pirâmides de Gizé | Fica às margens do Nilo | A Rosa Púrpura do cinema de Woody Allen traz seu nome | Geografia
 CRASE | Fusão marcada pelo acento em "à" | Não se usa antes de masculino | "Fui à feira" tem; "fui a pé" não tem | Português
-ATENA | Deusa da sabedoria | Dá nome à capital da Grécia | Nasceu adulta e armada da cabeça do pai | Mitologia
-fase TEOREMA | Afirmação matemática que precisa ser provada
-METADE | Cinquenta por cento | Resultado de dividir por dois | O copo do otimista e o do pessimista têm água até ela | Matemática
-EIFFEL | Engenheiro do cartão-postal de ferro de Paris | Gustave era seu primeiro nome | Sua obra de 1889 deveria durar só vinte anos | Arquitetura
-VULCÃO | Abertura na crosta da Terra que solta lava | O Etna e o Vesúvio são exemplos | Krakatoa era um e foi ouvido a milhares de quilômetros | Natureza
-PULMÃO | Órgão da respiração; temos dois | O cigarro o prejudica | O esquerdo é menor, para dar espaço ao vizinho que bate | Corpo humano
-BRASIL | Maior país da América do Sul | Sua capital é a cidade planejada por Lúcio Costa | Seu nome veio de uma árvore que tingia tecidos de vermelho | Geografia
-
-capitulo Sem fronteiras
-fase TORRE | A de Pisa é inclinada
-BOLT | Jamaicano mais rápido da história | Usain é seu primeiro nome | Correu os 100 metros em 9,58 segundos | Esportes
-BELL | Patenteou o telefone em 1876 | Alexander Graham vinham antes | O decibel homenageia seu sobrenome | Invenções
-VALE | Área baixa entre dois morros | Também é o papel que se troca por algo | O do Silício fica na Califórnia | Natureza
-REDE | Conjunto de computadores conectados | Na varanda, serve para descansar | Pode ser LAN, neural, social ou de pesca | Tecnologia
-IENE | Moeda do Japão | Tem quatro letras e três vogais | Seu símbolo é um Y cortado por dois traços | Economia
-ACRE | Estado do extremo oeste, com capital em Rio Branco | Foi terra de Chico Mendes | Foi comprado da Bolívia em 1903, pelo Tratado de Petrópolis | Geografia
-fase DÉCADA | Período de dez anos
-KREMLIN | Sede do governo russo | Fica em Moscou | Significa fortaleza e é vizinho da Praça Vermelha | Arquitetura
+DÓLAR | Moeda dos Estados Unidos | O cifrão a representa | George Washington está na nota de um | Economia
+fase ELÉTRICA | Energia que chega pela tomada
 RETRATO | Foto de uma pessoa | O 3x4 vai no documento | O de Dorian Gray envelhece no lugar dele | Cinema
+CRUZADA | Expedição cristã rumo a Jerusalém | Teve reis e nobres da Europa | Ricardo Coração de Leão participou da terceira, contra Saladino | História
+CLARICE | Lispector, autora de A Hora da Estrela | Nasceu na Ucrânia e cresceu no Recife | Criou a personagem Macabéa | Literatura
+DECRETO | Ordem escrita assinada pelo presidente | Não passa pela votação do Congresso | Ato do Executivo que costuma regulamentar uma lei | Cidadania
 MONITOR | Tela do computador de mesa | Também é quem ajuda o professor | Mostra resolução em pixels e taxa de atualização em hertz | Tecnologia
 COLIBRI | Outro nome do beija-flor | Bate as asas muito rápido | Única ave que voa para trás com facilidade | Animais
-CLARICE | Lispector, autora de A Hora da Estrela | Nasceu na Ucrânia e cresceu no Recife | Criou a personagem Macabéa | Literatura
-CRUZADA | Expedição cristã rumo a Jerusalém | Teve reis e nobres da Europa | Ricardo Coração de Leão participou da terceira, contra Saladino | História
-DECRETO | Ordem escrita assinada pelo presidente | Não passa pela votação do Congresso | Ato do Executivo que costuma regulamentar uma lei | Cidadania
-fase BANCO | Guarda dinheiro; na praça, serve para sentar
-PLANÍCIE | Terreno baixo e plano | É o oposto de região montanhosa | A Amazônica é um exemplo; nela predominam os sedimentos | Natureza
-POSEIDON | Deus grego dos mares | Carrega um tridente | Netuno, para os romanos; perseguiu Ulisses na volta para casa | Mitologia
-ISTAMBUL | Maior cidade da Turquia | Fica entre a Europa e a Ásia | Já se chamou Bizâncio e Constantinopla | História
-MERCÚRIO | O menor planeta | Também é o metal líquido dos termômetros antigos | Mensageiro dos deuses com asas nos pés | Astronomia
-MARATONA | Corrida de pouco mais de 42 quilômetros | A de séries se faz no sofá | Homenageia um mensageiro que teria corrido até Atenas | Esportes
-BACTÉRIA | Micróbio combatido com antibióticos | Algumas fazem o iogurte | Ser procarionte; a mitocôndria já teria sido uma | Biologia
-fase EVOLUÇÃO | Teoria sobre a mudança das espécies ao longo do tempo
-RUBLO | Moeda da Rússia | Já foi a da União Soviética | Divide-se em cem copeques | Economia
-CEARÁ | Estado de Fortaleza e de Jericoacoara | Quem nasce lá é cearense | Aboliu a escravidão quatro anos antes do resto do Brasil | Geografia
-POLVO | Molusco de oito braços | Solta tinta para fugir | Tem três corações e sangue azul | Animais
-VERBO | Classe de palavra que indica ação | Correr, ser e estar são exemplos | É conjugado; "no princípio era" ele, diz a Bíblia | Português
-POUSO | O do módulo Eagle ocorreu em 20 de julho de 1969 | É o contrário de decolagem | O "pequeno passo para um homem" veio logo depois dele | Astronomia
-fase PRAÇA | Espaço público com bancos e coreto
-ORWELL | Autor de 1984 | Escreveu também A Revolução dos Bichos | Criou o Grande Irmão; seu nome verdadeiro era Eric Blair | Literatura
-FRANCO | Moeda da Suíça | Também quer dizer sincero | Ditador espanhol com o mesmo nome governou até 1975 | Economia
-EDISON | Americano ligado à lâmpada elétrica e ao fonógrafo | Thomas era seu primeiro nome | "1% inspiração e 99% transpiração" é frase atribuída a ele | Invenções
-NÚMERO | O sete é um; o pi também | É mais que algarismo: representa quantidade | Euler dá nome a um deles, o "e" | Matemática
-PARANÁ | Estado de Curitiba | As Cataratas do Iguaçu ficam nele | Separou-se de São Paulo em 1853 e tem a usina de Itaipu | Geografia

@@ -74,10 +74,15 @@
   };
   const enfeite = (c, i) => (ENF[c] || ENF.floresta)[i % 3]();
 
-  /* Logotipo: CRUZA na horizontal e LUME na vertical, cruzando no U */
+  /* Logotipo em torre: três andares numerados, como no jogo. CRUZA e LUME em cima, e no terceiro andar
+     o U acende, ligado (número 1) aos dois U de cima: é a regra da torre em miniatura. */
   function logo() {
-    const p = (l, c, x, k) => `<i style="--l:${l};--c:${c}" class="${k || ''}">${x}</i>`;
-    return `<h1 class="logo" aria-label="Cruzalume">${[...'CRUZA'].map((x, i) => p(1, i, x, i === 2 ? 'luz' : '')).join('')}${p(0, 2, 'L', 'v')}${p(2, 2, 'M', 'v')}${p(3, 2, 'E', 'v')}</h1>`;
+    const casa = (l, c, x, k, n) => `<i style="--l:${l};--c:${c}" class="${k || ''}">${n ? `<small>${n}</small>` : ''}${x}</i>`;
+    const andar = (l) => `<b class="andar-logo" style="--l:${l}">${l + 1}</b>`;
+    return `<h1 class="logo" aria-label="Cruzalume">${andar(0)}${andar(1)}${andar(2)}
+      ${[...'CRUZA'].map((x, i) => casa(0, i, x, '', i === 2 ? 1 : 0)).join('')}
+      ${[...'LUME'].map((x, i) => casa(1, i, x, 'v', i === 1 ? 1 : 0)).join('')}${casa(1, 4, '★', 'v estrela')}
+      ${[0, 1, 2, 3, 4].map((i) => casa(2, i, i === 2 ? 'U' : '', i === 2 ? 'luz' : 'vazia', i === 2 ? 1 : 0)).join('')}</h1>`;
   }
   CL.arte = { lume, icone, moeda, presente, estrela, cena, enfeite, logo };
 })(globalThis.CL = globalThis.CL || {});

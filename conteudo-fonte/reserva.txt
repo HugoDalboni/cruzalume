@@ -9,3 +9,35 @@ MARÉ | Sobe e desce por influência da Lua | Pode ser alta ou baixa | Quando es
 RODA | Invenção circular que revolucionou o transporte | A gigante fica no parque | Povos da antiga Mesoamérica a usavam em brinquedos, não no transporte | Invenções
 PILHA | Alimenta o controle remoto | A palito é a AAA | A de Volta empilhava discos de zinco e cobre | Invenções
 CORDA | Usada no cabo de guerra | O violão tem seis | Teoria da física que imagina partículas como fios vibrantes | Invenções
+IENE | Moeda do Japão | Tem quatro letras e três vogais | Seu símbolo é um Y cortado por dois traços | Economia
+REDE | Conjunto de computadores conectados | Na varanda, serve para descansar | Pode ser LAN, neural, social ou de pesca | Tecnologia
+CEARÁ | Estado de Fortaleza e de Jericoacoara | Quem nasce lá é cearense | Aboliu a escravidão quatro anos antes do resto do Brasil | Geografia
+ISTAMBUL | Maior cidade da Turquia | Fica entre a Europa e a Ásia | Já se chamou Bizâncio e Constantinopla | História
+POSEIDON | Deus grego dos mares | Carrega um tridente | Netuno, para os romanos; perseguiu Ulisses na volta para casa | Mitologia
+MECA | Cidade sagrada dos muçulmanos | Fica na Arábia Saudita | Orações são feitas em sua direção; abriga a Caaba | Religião
+ILHA | Terra cercada de água por todos os lados | Fernando de Noronha é formada por várias | "Nenhum homem é uma", escreveu o poeta John Donne | Natureza
+PROGRAMA | Conjunto de instruções executado pelo computador | O de TV tem apresentador | "Olá, mundo!" costuma ser o primeiro de quem aprende | Tecnologia
+HITCHCOCK | Diretor chamado de mestre do suspense | Alfred era seu primeiro nome | Aparecia de relance em seus próprios filmes, como em Os Pássaros | Cinema
+DESCARTES | Autor de "penso, logo existo" | René era seu primeiro nome | O plano com eixos x e y se chama cartesiano por causa dele | Filosofia
+MAGALHÃES | Português da primeira volta ao mundo | Dá nome a um estreito no sul do Chile | Morreu nas Filipinas, antes de completar a viagem | História
+MINGUANTE | Fase em que a parte iluminada da Lua vai diminuindo | Vem antes da nova | Nesta fase, a Lua parece um C no céu do hemisfério norte | Astronomia
+METANO | Gás que o gado libera na digestão | É formado por carbono e hidrogênio | Aquece mais que o CO2; sua fórmula é CH4 | Natureza
+PRESSÃO | Na panela, faz o feijão cozinhar mais rápido | O pneu é calibrado de acordo com ela | É medida em pascal, e Bowie a cantou com o Queen | Física
+ALAVANCA | Barra com que Arquimedes moveria o mundo | A gangorra funciona como uma | Tem fulcro, potência e resistência | Invenções
+
+# Palavras secretas guardadas, no formato da linha "fase" dos mundos.
+fase TORRE | A de Pisa é inclinada
+fase DÉCADA | Período de dez anos
+fase BANCO | Guarda dinheiro; na praça, serve para sentar
+fase EVOLUÇÃO | Teoria sobre a mudança das espécies ao longo do tempo
+fase PRAÇA | Espaço público com bancos e coreto
+fase MEDALHA | Prêmio de ouro, prata ou bronze
+fase MIRANTE | Ponto alto de onde se admira a vista
+fase MISSÃO | Tarefa importante; a Apollo 11 foi uma
+fase TALENTO | Aptidão natural para fazer algo bem
+fase ESCRITA | Os sumérios inventaram a cuneiforme
+fase REGIÃO | O Brasil tem cinco: Norte, Sul, Nordeste...
+fase GÍRIA | Linguagem informal de um grupo
+fase LEITOR | Quem devora livros
+fase NOTURNO | Que acontece ou funciona à noite
+fase DISCO | Guarda arquivos no computador; o de vinil guarda músicas

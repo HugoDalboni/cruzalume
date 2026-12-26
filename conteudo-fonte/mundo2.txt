@@ -2,187 +2,175 @@ mundo n2 | Céu das Ideias | Livros, ciência, filosofia e grandes perguntas | c
 
 # Cada fase é uma torre: todas as respostas com o mesmo número de letras (4 a 10), de 4 a 8 perguntas.
 
+# Cada fase é uma torre: todas as respostas com o mesmo número de letras (4 a 10), de 4 a 8 perguntas.
+
 capitulo Olhar atento
 fase CHAVE | Abre a porta; também liga e desliga a luz
 VENEZA | Cidade italiana dos canais e das gôndolas | Recife é chamada de a brasileira | Tem a Praça de São Marcos e um festival de cinema | História
-COMETA | Astro de gelo e poeira que forma uma cauda | O Halley é o mais famoso | Bola de gelo suja; os antigos o viam como mau presságio | Astronomia
+CARVÃO | Combustível preto do churrasco | O mineral moveu as máquinas a vapor | Sob enorme pressão, seu elemento também forma o diamante | Invenções
 HOMERO | Poeta da Ilíada e da Odisseia | Ulisses é herói de um de seus poemas | A tradição diz que era cego | Literatura
 CANADÁ | País da folha de bordo na bandeira | Fala inglês e francês | Sua capital é Ottawa, não Toronto | Geografia
-CARVÃO | Combustível preto do churrasco | O mineral moveu as máquinas a vapor | Sob enorme pressão, seu elemento também forma o diamante | Invenções
+COMETA | Astro de gelo e poeira que forma uma cauda | O Halley é o mais famoso | Bola de gelo suja; os antigos o viam como mau presságio | Astronomia
 FRAÇÃO | Três quartos é um exemplo | Tem numerador e denominador | Meia entrada é uma: numerador 1, denominador 2 | Matemática
-fase BINÁRIO | Sistema que só usa zero e um
-SATÉLITE | Astro que gira em torno de um planeta | Os artificiais transmitem TV e GPS | Titã é um; o Hubble também, mas feito por gente | Astronomia
-COLÔMBIA | País de Bogotá e da cantora Shakira | É famoso pelo café e pelas esmeraldas | Pátria de Gabriel García Márquez | Geografia
-MONTANHA | Grande elevação, como o Everest | A russa fica no parque de diversões | Se Maomé não vai até ela, ela vai a Maomé | Natureza
-EINSTEIN | Físico alemão da teoria da relatividade | Aparece em uma foto mostrando a língua | Ganhou o Nobel pelo efeito fotoelétrico, não pela relatividade | Cientistas
-ALHAMBRA | Palácio mouro de Granada, na Espanha | O nome começa como muitas palavras árabes | Significa "a vermelha" em árabe | Arquitetura
-SERVIDOR | Computador que fornece dados aos outros | O público trabalha para o governo | Quando cai, a página exibe um erro da família 500 | Tecnologia
 fase TURISMO | Atividade de quem viaja a passeio
-ARTUR | Rei lendário da espada Excalibur | Foi aconselhado pelo mago Merlin | Era casado com Guinevere e reinava em Camelot | História
+ROMEU | Apaixonado por Julieta | É da família Montéquio | Toma veneno ao pensar que a amada morreu | Teatro
+FOBIA | Medo exagerado e sem controle | A de aranha é bem comum | "Claustro" e "acro" vêm antes dela | Psicologia
 FERRO | Metal de símbolo Fe | Quando enferruja, fica alaranjado | Dá nome a uma Idade e está na hemoglobina | Química
-LIBRA | Constelação representada pela balança | Também é a moeda inglesa | É a única do zodíaco que não representa um ser vivo | Astronomia
 BAHIA | Estado do acarajé e do Pelourinho | Sua capital é Salvador | Terra de Gil, Caetano e da primeira capital do país | Geografia
 TESLA | Defensor da corrente alternada | Hoje dá nome a uma marca de carros elétricos | Morreu pobre em Nova York e dá nome à unidade de campo magnético | Invenções
-ROMEU | Apaixonado por Julieta | É da família Montéquio | Toma veneno ao pensar que a amada morreu | Teatro
-fase REPÚBLICA | Foi proclamada em 15 de novembro de 1889
-PLACEBO | Remédio falso que às vezes funciona | É usado em testes clínicos | Pílula de farinha dada ao grupo de controle | Psicologia
-DRÁCULA | Conde vampiro de Bram Stoker | Vive em um castelo na Transilvânia | Inspirado no nome de Vlad, o Empalador | Literatura
-DESERTO | Lugar muito seco, como o Saara | Tem dunas, cactos e raros oásis | Nem sempre é quente: o maior do mundo é a Antártida | Natureza
-MÁSCARA | Cobre o rosto do ator ou do folião | O Zorro usa uma | Em latim, persona era isto | Teatro
-OLÍMPIA | Cidade grega dos Jogos da Antiguidade | Dá nome aos Jogos | É nela que se acende a tocha até hoje | Esportes
-CÍRCULO | Figura redonda sem cantos | Tem raio e diâmetro | Dante dividiu o Inferno em nove | Matemática
-fase CARGA | Aquilo que o caminhão transporta
-MINÉRIO | É retirado da mina para produzir metal | O de ferro é exportado pelo Brasil | A bauxita é um, e dela sai o alumínio | Natureza
+ARTUR | Rei lendário da espada Excalibur | Foi aconselhado pelo mago Merlin | Era casado com Guinevere e reinava em Camelot | História
+fase BINÁRIO | Sistema que só usa zero e um
 CIDADÃO | Pessoa com direitos e deveres | Vota e pode ser votado | No filme de Orson Welles, vem antes de Kane | Cidadania
-IRACEMA | A virgem dos lábios de mel, de José de Alencar | É também uma praia de Fortaleza | Seu nome é um anagrama de América | Literatura
-ESGRIMA | Esporte de florete, espada e sabre | Os atletas usam máscara | Os toques são detectados por sinal elétrico | Esportes
+DRÁCULA | Conde vampiro de Bram Stoker | Vive em um castelo na Transilvânia | Inspirado no nome de Vlad, o Empalador | Literatura
+CÍRCULO | Figura redonda sem cantos | Tem raio e diâmetro | Dante dividiu o Inferno em nove | Matemática
+SPUTNIK | Primeiro satélite artificial, lançado pelos soviéticos | Deu nome a uma vacina russa | Seu bipe, em 1957, deu início à corrida espacial | História
+MINÉRIO | É retirado da mina para produzir metal | O de ferro é exportado pelo Brasil | A bauxita é um, e dela sai o alumínio | Natureza
 PSICOSE | Filme da famosa cena do chuveiro | Norman Bates cuida do motel | O sangue da cena era calda de chocolate, em preto e branco | Cinema
+ESGRIMA | Esporte de florete, espada e sabre | Os atletas usam máscara | Os toques são detectados por sinal elétrico | Esportes
+PLACEBO | Remédio falso que às vezes funciona | É usado em testes clínicos | Pílula de farinha dada ao grupo de controle | Psicologia
+fase RESPOSTA | O que se dá a uma pergunta
+PREFEITO | Governa o município | É eleito a cada quatro anos | Chefe do Executivo que presta contas aos vereadores | Cidadania
+MONTANHA | Grande elevação, como o Everest | A russa fica no parque de diversões | Se Maomé não vai até ela, ela vai a Maomé | Natureza
+COLÔMBIA | País de Bogotá e da cantora Shakira | É famoso pelo café e pelas esmeraldas | Pátria de Gabriel García Márquez | Geografia
+BASTILHA | Prisão tomada em Paris em 1789 | Sua queda marca a Revolução Francesa | O feriado de 14 de julho lembra o ataque a ela | História
+EINSTEIN | Físico alemão da teoria da relatividade | Aparece em uma foto mostrando a língua | Ganhou o Nobel pelo efeito fotoelétrico, não pela relatividade | Cientistas
+SATÉLITE | Astro que gira em torno de um planeta | Os artificiais transmitem TV e GPS | Titã é um; o Hubble também, mas feito por gente | Astronomia
+ALHAMBRA | Palácio mouro de Granada, na Espanha | O nome começa como muitas palavras árabes | Significa "a vermelha" em árabe | Arquitetura
+SERVIDOR | Computador que fornece dados aos outros | O público trabalha para o governo | Quando cai, a página exibe um erro da família 500 | Tecnologia
+fase REPÚBLICA | Foi proclamada em 15 de novembro de 1889
+SENHA | Combinação secreta para entrar na conta | Nunca use 123456 | "Abre-te, Sésamo" é uma das mais antigas | Tecnologia
+LIBRA | Constelação representada pela balança | Também é a moeda inglesa | É a única do zodíaco que não representa um ser vivo | Astronomia
+ÉTICA | Reflexão sobre o que é certo fazer | Também há a profissional | Obra de Espinosa e ramo da filosofia que estuda a moral | Filosofia
+CUNHA | Peça que racha a lenha; o machado é um exemplo | Tem formato de V | Transforma uma pancada em duas forças para os lados | Invenções
+PESTE | A Negra matou um terço da Europa | Era transmitida por pulgas de ratos | Camus deu este título a um romance de 1947 | História
+JAPÃO | País do sol nascente | Terra do sumô e do anime | É um arquipélago de milhares de ilhas, com um imperador | Geografia
 
 capitulo Causa e efeito
-fase AROMA | Cheiro agradável
+fase DISPUTA | Competição entre adversários
+KUBRICK | Diretor de O Iluminado e Laranja Mecânica | Stanley era seu primeiro nome | Fez 2001: Uma Odisseia no Espaço | Cinema
+MÁSCARA | Cobre o rosto do ator ou do folião | O Zorro usa uma | Em latim, persona era isto | Teatro
+CARBONO | Elemento do diamante e do grafite | Seu símbolo é C | Seu isótopo 14 ajuda a datar múmias | Química
+DESERTO | Lugar muito seco, como o Saara | Tem dunas, cactos e raros oásis | Nem sempre é quente: o maior do mundo é a Antártida | Natureza
+MATÉRIA | Tudo o que tem massa e ocupa lugar | Na escola, história é uma | Cerca de 85% da que existe no universo é escura | Astronomia
+OLÍMPIA | Cidade grega dos Jogos da Antiguidade | Dá nome aos Jogos | É nela que se acende a tocha até hoje | Esportes
+IRACEMA | A virgem dos lábios de mel, de José de Alencar | É também uma praia de Fortaleza | Seu nome é um anagrama de América | Literatura
+BOLÍVIA | País de La Paz e do salar de Uyuni | Seu nome homenageia Simón Bolívar | Perdeu a saída para o mar em uma guerra no século XIX | Geografia
+fase SEGUNDO | Vem logo depois do primeiro; também mede o tempo
 LINK | Leva de uma página a outra com um clique | Também é o herói do jogo Zelda | Hiper vem antes dele; costuma aparecer sublinhado em azul | Tecnologia
 ROMA | Capital da Itália, onde está o Coliseu | Quem tem boca vai a ela | Lida ao contrário, vira amor | Geografia
 SAPO | Engolir um é aguentar algo desagradável | Nas histórias, vira príncipe com um beijo | Anfíbio que não lava o pé | Dito popular
 ONDA | O surfista espera por ela no mar | Quebra na praia | Netuno manda nela, o surfista a pega e o físico mede sua frequência | Natureza
 ZERO | Algarismo que sozinho não vale nada | Vem antes do um | Os indianos lhe deram valor; os romanos não tinham símbolo para ele | Matemática
+GAMA | Vasco, que chegou à Índia pelo mar | Está no nome de um clube carioca | Herói de Os Lusíadas, dobrou o Cabo da Boa Esperança | História
 JÚRI | Cidadãos que decidem se o réu é culpado | Aparece em filmes de tribunal | No Brasil, tem sete pessoas e julga crimes contra a vida | Cidadania
-fase CAPTCHA | Teste para provar que você não é um robô
-PESTE | A Negra matou um terço da Europa | Era transmitida por pulgas de ratos | Camus deu este título a um romance de 1947 | História
-ÉTICA | Reflexão sobre o que é certo fazer | Também há a profissional | Obra de Espinosa e ramo da filosofia que estuda a moral | Filosofia
-FOBIA | Medo exagerado e sem controle | A de aranha é bem comum | "Claustro" e "acro" vêm antes dela | Psicologia
-SENHA | Combinação secreta para entrar na conta | Nunca use 123456 | "Abre-te, Sésamo" é uma das mais antigas | Tecnologia
-CUNHA | Peça que racha a lenha; o machado é um exemplo | Tem formato de V | Transforma uma pancada em duas forças para os lados | Invenções
-JAPÃO | País do sol nascente | Terra do sumô e do anime | É um arquipélago de milhares de ilhas, com um imperador | Geografia
-fase DISPUTA | Competição entre adversários
-GUEPARDO | O mais rápido dos animais terrestres | É parecido com o leopardo | Felino que passa dos 100 km/h, mas não ruge | Animais
-CIRCUITO | Caminho fechado percorrido pela corrente | O de Interlagos recebe a Fórmula 1 | Em série, se uma parte queima, tudo apaga | Física
-PANTANAL | Planície alagada do Mato Grosso do Sul e do Mato Grosso | Terra do tuiuiú e da onça | O menor bioma do Brasil é a maior área úmida do mundo | Natureza
-MOLÉCULA | Grupo de átomos ligados, como o H2O | A da água tem três átomos | A do DNA tem forma de dupla hélice | Química
-INFLAÇÃO | Aumento geral dos preços | O IPCA mede a do Brasil | O Plano Real a derrubou em 1994 | Economia
-PREFEITO | Governa o município | É eleito a cada quatro anos | Chefe do Executivo que presta contas aos vereadores | Cidadania
-PARASITA | Filme sul-coreano que venceu o Oscar de 2020 | Também é quem vive às custas de outro ser | Primeiro em língua não inglesa a ganhar o Oscar principal | Cinema
-fase DIGITAL | O contrário de analógico; também a marca do dedo
-CRISTO | O Redentor fica no Corcovado | Está de braços abertos | Foi inaugurado em 1931 e é revestido de pedra-sabão | Arquitetura
-LOBATO | Criador do Sítio do Picapau Amarelo | Monteiro vem antes | Também criou o Jeca Tatu e fez campanha pelo petróleo | Literatura
-ÂNGULO | O reto mede 90 graus | É medido com transferidor | Pode ser agudo, obtuso ou, no futebol, a gaveta | Matemática
+GENE | Trecho do DNA que passa características aos filhos | Dá nome à genética | Dawkins chamou o seu de egoísta | Biologia
+fase CARGA | Aquilo que o caminhão transporta
+PYTHON | Linguagem de programação com nome de cobra | O nome veio do grupo Monty | Guido van Rossum criou, e a indentação é obrigatória | Tecnologia
 TRAUMA | Marca deixada por uma experiência dolorosa | O craniano é uma pancada na cabeça | Em grego, significa ferida | Psicologia
+LOBATO | Criador do Sítio do Picapau Amarelo | Monteiro vem antes | Também criou o Jeca Tatu e fez campanha pelo petróleo | Literatura
 PAPIRO | Os egípcios escreviam nele | Vem de uma planta do Nilo | De seu nome vem a palavra papel | Invenções
+ÂNGULO | O reto mede 90 graus | É medido com transferidor | Pode ser agudo, obtuso ou, no futebol, a gaveta | Matemática
+MATRIX | Filme em que Neo escolhe a pílula vermelha | Tem balas em câmera lenta | A pílula azul manteria o herói preso à simulação | Cinema
 TUNDRA | Vegetação rasteira das regiões geladas do Ártico | As renas pastam nela | Cresce sobre o permafrost, o solo sempre congelado | Natureza
-fase RESPOSTA | O que se dá a uma pergunta
-FIBONACCI | Italiano da sequência 1, 1, 2, 3, 5, 8 | Leonardo de Pisa era seu nome | Sua sequência surgiu de um problema sobre coelhos | Matemática
-NIETZSCHE | Alemão que escreveu "Deus está morto" | Tinha um bigode enorme | Assim Falou Zaratustra é obra dele | Filosofia
-ESCORPIÃO | Constelação do aracnídeo de ferrão | A estrela Antares é o seu coração | Matou o caçador do mito; por isso, um nasce quando o outro se põe | Astronomia
-MACUNAÍMA | Herói sem nenhum caráter | É personagem de Mário de Andrade | "Ai, que preguiça!" é seu bordão | Literatura
+CRISTO | O Redentor fica no Corcovado | Está de braços abertos | Foi inaugurado em 1931 e é revestido de pedra-sabão | Arquitetura
+fase CAPTCHA | Teste para provar que você não é um robô
 CAVALEIRO | Lutava montado e seguia um código de honra | Há os da Távola Redonda | Os Templários eram desse tipo | História
 TARANTINO | Diretor de Pulp Fiction e Kill Bill | Quentin é seu primeiro nome | Trabalhou em locadora antes de filmar Cães de Aluguel | Cinema
+MACUNAÍMA | Herói sem nenhum caráter | É personagem de Mário de Andrade | "Ai, que preguiça!" é seu bordão | Literatura
+FIBONACCI | Italiano da sequência 1, 1, 2, 3, 5, 8 | Leonardo de Pisa era seu nome | Sua sequência surgiu de um problema sobre coelhos | Matemática
+ESCORPIÃO | Constelação do aracnídeo de ferrão | A estrela Antares é o seu coração | Matou o caçador do mito; por isso, um nasce quando o outro se põe | Astronomia
+AMPULHETA | Marca o tempo com areia | É vista em jogos de tabuleiro | Virá-la recomeça a contagem; é símbolo de Cronos | Invenções
+NIETZSCHE | Alemão que escreveu "Deus está morto" | Tinha um bigode enorme | Assim Falou Zaratustra é obra dele | Filosofia
+fase DIGITAL | O contrário de analógico; também a marca do dedo
+PANTANAL | Planície alagada do Mato Grosso do Sul e do Mato Grosso | Terra do tuiuiú e da onça | O menor bioma do Brasil é a maior área úmida do mundo | Natureza
+MOLÉCULA | Grupo de átomos ligados, como o H2O | A da água tem três átomos | A do DNA tem forma de dupla hélice | Química
+PARASITA | Filme sul-coreano que venceu o Oscar de 2020 | Também é quem vive às custas de outro ser | Primeiro em língua não inglesa a ganhar o Oscar principal | Cinema
+GUEPARDO | O mais rápido dos animais terrestres | É parecido com o leopardo | Felino que passa dos 100 km/h, mas não ruge | Animais
+CIRCUITO | Caminho fechado percorrido pela corrente | O de Interlagos recebe a Fórmula 1 | Em série, se uma parte queima, tudo apaga | Física
+INFLAÇÃO | Aumento geral dos preços | O IPCA mede a do Brasil | O Plano Real a derrubou em 1994 | Economia
+PROTEÍNA | Nutriente abundante em carnes, ovos e feijão | Quem malha costuma procurar | É montada no ribossomo com aminoácidos | Biologia
+TONELADA | Equivale a mil quilos | Um carro costuma pesar cerca de uma | Tem mil quilos e pode ser imperial ou métrica | Matemática
 
 capitulo Novos horizontes
-fase ÂNCORA | Peça pesada que segura o navio no lugar
-AQUÁRIO | Constelação do homem que derrama água | Em casa, é onde vivem os peixinhos | "A era" dele é cantada no musical Hair | Astronomia
-CARBONO | Elemento do diamante e do grafite | Seu símbolo é C | Seu isótopo 14 ajuda a datar múmias | Química
-KUBRICK | Diretor de O Iluminado e Laranja Mecânica | Stanley era seu primeiro nome | Fez 2001: Uma Odisseia no Espaço | Cinema
-CERRADO | Bioma de árvores tortas do Brasil Central | Tem ipês, buritis e lobo-guará | Berço das águas do país; suas raízes profundas resistem ao fogo | Natureza
-BOLÍVIA | País de La Paz e do salar de Uyuni | Seu nome homenageia Simón Bolívar | Perdeu a saída para o mar em uma guerra no século XIX | Geografia
-COLISEU | Arena dos gladiadores em Roma | Virou símbolo da Itália | Seu nome oficial é Anfiteatro Flaviano | Arquitetura
-AÇAFRÃO | Tempero amarelo da paella | Um dos mais caros do mundo | Vem dos estigmas de uma flor, colhidos à mão | Culinária
 fase ORAÇÃO | Conversa com Deus; também uma frase com verbo
-AMADO | Jorge, autor de Gabriela e Capitães da Areia | Quer dizer querido | Baiano que criou Dona Flor e Tieta | Literatura
-FEUDO | Terra de um senhor medieval | Os servos trabalhavam nele | Unidade econômica entregue ao vassalo em troca de lealdade | História
-MOEDA | Dinheiro de metal | Tem cara e coroa | Os lídios cunharam as primeiras; Caronte cobrava uma | Invenções
-FÊMUR | O maior osso do corpo humano | Fica na coxa | Um deles curado seria o primeiro sinal de civilização, diz-se | Corpo humano
-TOURO | Constelação do animal de chifres | Fica entre Áries e a dos irmãos | Aldebarã é o seu olho, e as Plêiades moram nele | Astronomia
-FORÇA | É medida em newtons | Empurrar e puxar exigem | "Que ela esteja com você", em Star Wars | Física
-VÍRUS | Causa gripe e dengue | No computador, também causa estragos | Discute-se se é vivo, pois só se reproduz dentro de outro | Biologia
-fase METAL | Prata, níquel e titânio são exemplos
-LAÇO | Repete um trecho; for e while são exemplos | No presente, enfeita a embalagem | Sem condição de parada, este recurso trava o computador | Tecnologia
-GENE | Trecho do DNA que passa características aos filhos | Dá nome à genética | Dawkins chamou o seu de egoísta | Biologia
-PEÃO | Peça mais numerosa do xadrez | Também doma cavalos no rodeio | Pode virar rainha se chegar ao outro lado | Jogos
-BUDA | Fundador de uma religião surgida na Índia | É retratado meditando | Sidarta, o príncipe que se tornou "o desperto" | Religião
-ARCO | O do Triunfo fica em Paris | Também lança flechas | Estrutura curva que os romanos usaram em aquedutos | Arquitetura
-GAMA | Vasco, que chegou à Índia pelo mar | Está no nome de um clube carioca | Herói de Os Lusíadas, dobrou o Cabo da Boa Esperança | História
-VOTO | O eleitor registra o seu na urna | No Brasil, é secreto | No país, as mulheres o conquistaram em 1932 | Cidadania
-fase ECLIPSE | Acontece quando um astro cobre ou escurece outro
-CÚPULA | Teto em forma de meia esfera | O Congresso Nacional tem duas | Brunelleschi ergueu a de Florença sem andaime central | Arquitetura
-PYTHON | Linguagem de programação com nome de cobra | O nome veio do grupo Monty | Guido van Rossum criou, e a indentação é obrigatória | Tecnologia
-GÊMEOS | Constelação dos irmãos Castor e Pólux | São dois bebês de uma mesma gestação | Rômulo e Remo eram, e foram criados por uma loba | Astronomia
-TOMADA | Onde se liga o aparelho na parede | No Brasil, o padrão tem três pinos | A da Bastilha aconteceu em 1789 | Física
-MATRIX | Filme em que Neo escolhe a pílula vermelha | Tem balas em câmera lenta | A pílula azul manteria o herói preso à simulação | Cinema
-PLATÃO | Filósofo do mito da caverna | Escreveu A República | Fundou a Academia e foi mestre de Aristóteles | Filosofia
-fase SEGUNDO | Vem logo depois do primeiro; também mede o tempo
 MONGE | Religioso que vive no mosteiro | Copiava livros à mão | Personagem de O Nome da Rosa, de Umberto Eco | História
-ARADO | Revolve a terra antes do plantio | Era puxado por bois | Marcou o início da agricultura em larga escala | Invenções
+TOURO | Constelação do animal de chifres | Fica entre Áries e a dos irmãos | Aldebarã é o seu olho, e as Plêiades moram nele | Astronomia
 BOLSA | Onde se compram e vendem ações | Também se leva no ombro | A quebra da de Nova York, em 1929, abalou o mundo | Economia
 CORAL | Animal marinho que forma recifes coloridos | Também é um grupo de cantores | Quando a água esquenta, sofre branqueamento | Natureza
-TRUFA | Fungo caríssimo achado por cães farejadores | Também é um bombom recheado | A branca de Alba é leiloada a peso de ouro | Culinária
+FÊMUR | O maior osso do corpo humano | Fica na coxa | Um deles curado seria o primeiro sinal de civilização, diz-se | Corpo humano
+ARADO | Revolve a terra antes do plantio | Era puxado por bois | Marcou o início da agricultura em larga escala | Invenções
+fase AROMA | Cheiro agradável
+CHEIA | Fase da Lua em que o lobisomem aparece | O disco fica todo iluminado | É a única fase em que pode haver eclipse lunar | Astronomia
 EGITO | País das pirâmides e da Esfinge | Sua capital é o Cairo | O Canal de Suez passa por ele | Geografia
+AMADO | Jorge, autor de Gabriela e Capitães da Areia | Quer dizer querido | Baiano que criou Dona Flor e Tieta | Literatura
+FEUDO | Terra de um senhor medieval | Os servos trabalhavam nele | Unidade econômica entregue ao vassalo em troca de lealdade | História
+FORÇA | É medida em newtons | Empurrar e puxar exigem | "Que ela esteja com você", em Star Wars | Física
+VÍRUS | Causa gripe e dengue | No computador, também causa estragos | Discute-se se é vivo, pois só se reproduz dentro de outro | Biologia
+TRUFA | Fungo caríssimo achado por cães farejadores | Também é um bombom recheado | A branca de Alba é leiloada a peso de ouro | Culinária
+MOEDA | Dinheiro de metal | Tem cara e coroa | Os lídios cunharam as primeiras; Caronte cobrava uma | Invenções
+fase ECLIPSE | Acontece quando um astro cobre ou escurece outro
+IMPOSTO | Tributo pago ao governo | O leão simboliza um deles | IPTU, IPVA e ICMS são exemplos | Economia
+CERRADO | Bioma de árvores tortas do Brasil Central | Tem ipês, buritis e lobo-guará | Berço das águas do país; suas raízes profundas resistem ao fogo | Natureza
+MOLEQUE | Menino travesso | Pé dele é doce de amendoim | Em quimbundo, queria dizer apenas "menino" | Português
+GAMBITO | Abertura que sacrifica uma peça | O da Rainha virou série da Netflix | Beth Harmon tornou famoso o da Rainha | Jogos
+AÇAFRÃO | Tempero amarelo da paella | Um dos mais caros do mundo | Vem dos estigmas de uma flor, colhidos à mão | Culinária
+COLISEU | Arena dos gladiadores em Roma | Virou símbolo da Itália | Seu nome oficial é Anfiteatro Flaviano | Arquitetura
+AQUÁRIO | Constelação do homem que derrama água | Em casa, é onde vivem os peixinhos | "A era" dele é cantada no musical Hair | Astronomia
+COSTELA | Osso curvo que protege o peito | É também um corte de churrasco | De uma de Adão, segundo a Bíblia, Eva foi feita | Corpo humano
+fase METAL | Prata, níquel e titânio são exemplos
+CAVIAR | Ovas de esturjão, comida de luxo | Zeca Pagodinho diz que nunca viu, nem comeu | O beluga, do mar Cáspio, é o mais famoso | Culinária
+CÚPULA | Teto em forma de meia esfera | O Congresso Nacional tem duas | Brunelleschi ergueu a de Florença sem andaime central | Arquitetura
+CÓDIGO | Texto que o programador escreve | O Morse usa pontos e traços | O de Hamurabi é um dos mais antigos conjuntos de leis | Tecnologia
+COLUNA | Eixo formado pelas vértebras | Em um templo grego, sustenta o teto | Pode ser dórica, jônica, de jornal ou ter hérnia | Corpo humano
+GÊMEOS | Constelação dos irmãos Castor e Pólux | São dois bebês de uma mesma gestação | Rômulo e Remo eram, e foram criados por uma loba | Astronomia
+TOMADA | Onde se liga o aparelho na parede | No Brasil, o padrão tem três pinos | A da Bastilha aconteceu em 1789 | Física
+PLATÃO | Filósofo do mito da caverna | Escreveu A República | Fundou a Academia e foi mestre de Aristóteles | Filosofia
+DEGELO | Derretimento das calotas polares | Faz subir o nível do mar | Ameaça os ursos-polares; também é fim de conflito diplomático | Natureza
+fase SALTO | Pulo; também a parte alta do sapato
+PEÃO | Peça mais numerosa do xadrez | Também doma cavalos no rodeio | Pode virar rainha se chegar ao outro lado | Jogos
+LAÇO | Repete um trecho; for e while são exemplos | No presente, enfeita a embalagem | Sem condição de parada, este recurso trava o computador | Tecnologia
+ARCO | O do Triunfo fica em Paris | Também lança flechas | Estrutura curva que os romanos usaram em aquedutos | Arquitetura
+VOTO | O eleitor registra o seu na urna | No Brasil, é secreto | No país, as mulheres o conquistaram em 1932 | Cidadania
+SOMA | Resultado da adição | O sinal dela é o + | A dos ângulos internos de um polígono de três lados é 180 graus | Matemática
+BUDA | Fundador de uma religião surgida na Índia | É retratado meditando | Sidarta, o príncipe que se tornou "o desperto" | Religião
+MOLA | Espiral de metal que estica e volta | Está dentro do colchão | A lei de Hooke descreve sua deformação | Invenções
+PESO | Na Lua, o seu seria cerca de seis vezes menor | Também é a moeda da Argentina | É medido em newtons, embora todos digam quilos | Física
 
 capitulo Grandes perguntas
-fase TRIÂNGULO | Figura de três lados
-COUSTEAU | Francês que filmou o fundo do mar | Jacques era seu primeiro nome | Comandava o navio Calypso, de gorro vermelho | História
-OXIGÊNIO | Gás que respiramos, de símbolo O | O fogo precisa dele para queimar | É o elemento mais abundante na crosta terrestre | Química
-VARIÁVEL | Guarda um valor que pode mudar durante a execução | O x da equação também é | É o contrário de constante | Tecnologia
-PROTEÍNA | Nutriente abundante em carnes, ovos e feijão | Quem malha costuma procurar | É montada no ribossomo com aminoácidos | Biologia
-CAATINGA | Bioma do sertão, terra do mandacaru | É exclusivamente brasileiro | Em tupi, "mata branca", pela cor que assume na seca | Natureza
-TONELADA | Equivale a mil quilos | Um carro costuma pesar cerca de uma | Tem mil quilos e pode ser imperial ou métrica | Matemática
-fase LUCRO | O que sobra depois de pagar os custos
-ENERGIA | Capacidade de realizar trabalho | Pode ser cinética, térmica ou elétrica | Na equação E = mc², é a primeira letra | Física
-COSTELA | Osso curvo que protege o peito | É também um corte de churrasco | De uma de Adão, segundo a Bíblia, Eva foi feita | Corpo humano
-IMPOSTO | Tributo pago ao governo | O leão simboliza um deles | IPTU, IPVA e ICMS são exemplos | Economia
+fase MÁQUINA | A de costura e a de lavar são exemplos
+GAUDÍ | Arquiteto da Sagrada Família | Trabalhou em Barcelona | Morreu atropelado por um bonde, com sua obra inacabada | Arquitetura
+FREUD | Pai da psicanálise | Sigmund era seu primeiro nome | Escreveu A Interpretação dos Sonhos | Psicologia
+QUILO | Equivale a mil gramas | Também é um tipo de restaurante | Até 2019, era definido por um cilindro guardado na França | Matemática
+ÍNDIA | País do Taj Mahal | A vaca é sagrada por lá | Passou a China e virou o país mais populoso em 2023 | Geografia
+MASSA | Quantidade de matéria, medida em quilogramas | A de pizza vai ao forno | É a mesma na Terra e na Lua, ao contrário do que a balança sugere | Física
+JUROS | Custo de pegar dinheiro emprestado | A Selic é a taxa básica | Podem ser simples ou compostos | Economia
+fase TABELA | A periódica organiza os elementos
 MACBETH | Peça das três bruxas e do rei escocês | Também é de Shakespeare | Atores evitam dizer seu nome no teatro, por superstição | Teatro
-SPUTNIK | Primeiro satélite artificial, lançado pelos soviéticos | Deu nome a uma vacina russa | Seu bipe, em 1957, deu início à corrida espacial | História
-fase MEDALHA | Prêmio de ouro, prata ou bronze
-CAVIAR | Ovas de esturjão, comida de luxo | Zeca Pagodinho diz que nunca viu, nem comeu | O beluga, do mar Cáspio, é o mais famoso | Culinária
-JOELHO | Articulação que dobra no meio da perna | Quem reza às vezes se apoia nele | Abriga a patela e o temido ligamento cruzado | Corpo humano
-DEGELO | Derretimento das calotas polares | Faz subir o nível do mar | Ameaça os ursos-polares; também é fim de conflito diplomático | Natureza
+ELÉTRON | Partícula de carga negativa | Fica em volta do núcleo | Foi descoberto por Thomson, o do modelo "pudim de passas" | Química
+MÚSCULO | O bíceps é um deles | Cresce com exercício de força | Seu nome vem do latim "ratinho" | Corpo humano
+ENERGIA | Capacidade de realizar trabalho | Pode ser cinética, térmica ou elétrica | Na equação E = mc², é a primeira letra | Física
+GAGARIN | Primeiro ser humano no espaço | Yuri era seu primeiro nome | Deu uma volta na Terra em 108 minutos, em 1961 | História
+SERTÕES | Os de Euclides da Cunha narram uma guerra na Bahia | São regiões secas do interior | Obra de 1902 dividida em A Terra, O Homem e A Luta | Literatura
+fase ÂNCORA | Peça pesada que segura o navio no lugar
+FUNÇÃO | Bloco com nome que pode ser chamado várias vezes | Costuma receber parâmetros e devolver um resultado | Pode ser recursiva, quando chama a si mesma | Tecnologia
+MOINHO | Dom Quixote confundiu com gigantes | Usa vento ou água para triturar grãos | O da Galette foi pintado por Renoir; o Rouge é um cabaré | Invenções
+RISOTO | Arroz cremoso italiano | É mexido o tempo todo | Pede arroz arbóreo, vinho branco e paciência | Culinária
 ATRITO | Resistência entre superfícies que se esfregam | No chão molhado diminui, e a gente escorrega | Sem ele, seria impossível andar ou acender um fósforo | Física
-CÓDIGO | Texto que o programador escreve | O Morse usa pontos e traços | O de Hamurabi é um dos mais antigos conjuntos de leis | Tecnologia
+JOELHO | Articulação que dobra no meio da perna | Quem reza às vezes se apoia nele | Abriga a patela e o temido ligamento cruzado | Corpo humano
 COSMOS | Outro nome para o universo | Também é uma flor de jardim | Em grego, é ordem; o oposto do caos | Astronomia
 BAIKAL | Lago mais profundo do mundo, na Sibéria | Fica na Rússia | Guarda cerca de um quinto da água doce líquida da superfície | Geografia
-fase MÁQUINA | A de costura e a de lavar são exemplos
-JUROS | Custo de pegar dinheiro emprestado | A Selic é a taxa básica | Podem ser simples ou compostos | Economia
-QUILO | Equivale a mil gramas | Também é um tipo de restaurante | Até 2019, era definido por um cilindro guardado na França | Matemática
-FREUD | Pai da psicanálise | Sigmund era seu primeiro nome | Escreveu A Interpretação dos Sonhos | Psicologia
-GAUDÍ | Arquiteto da Sagrada Família | Trabalhou em Barcelona | Morreu atropelado por um bonde, com sua obra inacabada | Arquitetura
-MASSA | Quantidade de matéria, medida em quilogramas | A de pizza vai ao forno | É a mesma na Terra e na Lua, ao contrário do que a balança sugere | Física
-CHEIA | Fase da Lua em que o lobisomem aparece | O disco fica todo iluminado | É a única fase em que pode haver eclipse lunar | Astronomia
-ÍNDIA | País do Taj Mahal | A vaca é sagrada por lá | Passou a China e virou o país mais populoso em 2023 | Geografia
-fase TABELA | A periódica organiza os elementos
-MÚSCULO | O bíceps é um deles | Cresce com exercício de força | Seu nome vem do latim "ratinho" | Corpo humano
-ELÉTRON | Partícula de carga negativa | Fica em volta do núcleo | Foi descoberto por Thomson, o do modelo "pudim de passas" | Química
-MOLEQUE | Menino travesso | Pé dele é doce de amendoim | Em quimbundo, queria dizer apenas "menino" | Português
-GAGARIN | Primeiro ser humano no espaço | Yuri era seu primeiro nome | Deu uma volta na Terra em 108 minutos, em 1961 | História
-MATÉRIA | Tudo o que tem massa e ocupa lugar | Na escola, história é uma | Cerca de 85% da que existe no universo é escura | Astronomia
-GAMBITO | Abertura que sacrifica uma peça | O da Rainha virou série da Netflix | Beth Harmon tornou famoso o da Rainha | Jogos
-SERTÕES | Os de Euclides da Cunha narram uma guerra na Bahia | São regiões secas do interior | Obra de 1902 dividida em A Terra, O Homem e A Luta | Literatura
-
-capitulo Além do óbvio
-fase SALTO | Pulo; também a parte alta do sapato
-COLUNA | Eixo formado pelas vértebras | Em um templo grego, sustenta o teto | Pode ser dórica, jônica, de jornal ou ter hérnia | Corpo humano
-GÓTICO | Estilo das catedrais com vitrais, como Notre-Dame | Também é quem se veste de preto | Usa ogivas e arcobotantes para subir às alturas | Arquitetura
-MOINHO | Dom Quixote confundiu com gigantes | Usa vento ou água para triturar grãos | O da Galette foi pintado por Renoir; o Rouge é um cabaré | Invenções
-FUNÇÃO | Bloco com nome que pode ser chamado várias vezes | Costuma receber parâmetros e devolver um resultado | Pode ser recursiva, quando chama a si mesma | Tecnologia
-ALASCA | Maior estado dos Estados Unidos | É gelado e fica longe dos outros | Foi comprado da Rússia em 1867 | Geografia
-fase MIRANTE | Ponto alto de onde se admira a vista
-AMPULHETA | Marca o tempo com areia | É vista em jogos de tabuleiro | Virá-la recomeça a contagem; é símbolo de Cronos | Invenções
-MAGALHÃES | Português da primeira volta ao mundo | Dá nome a um estreito no sul do Chile | Morreu nas Filipinas, antes de completar a viagem | História
-HITCHCOCK | Diretor chamado de mestre do suspense | Alfred era seu primeiro nome | Aparecia de relance em seus próprios filmes, como em Os Pássaros | Cinema
-MINGUANTE | Fase em que a parte iluminada da Lua vai diminuindo | Vem antes da nova | Nesta fase, a Lua parece um C no céu do hemisfério norte | Astronomia
-DESCARTES | Autor de "penso, logo existo" | René era seu primeiro nome | O plano com eixos x e y se chama cartesiano por causa dele | Filosofia
-fase MISSÃO | Tarefa importante; a Apollo 11 foi uma
-MECA | Cidade sagrada dos muçulmanos | Fica na Arábia Saudita | Orações são feitas em sua direção; abriga a Caaba | Religião
-ILHA | Terra cercada de água por todos os lados | Fernando de Noronha é formada por várias | "Nenhum homem é uma", escreveu o poeta John Donne | Natureza
-PESO | Na Lua, o seu seria cerca de seis vezes menor | Também é a moeda da Argentina | É medido em newtons, embora todos digam quilos | Física
-SOMA | Resultado da adição | O sinal dela é o + | A dos ângulos internos de um polígono de três lados é 180 graus | Matemática
-MOLA | Espiral de metal que estica e volta | Está dentro do colchão | A lei de Hooke descreve sua deformação | Invenções
-fase TALENTO | Aptidão natural para fazer algo bem
-LÓGICA | Estudo do raciocínio correto | Sherlock usa muita | O silogismo de Aristóteles é o seu exemplo clássico | Filosofia
-BURACO | O negro suga tudo o que chega perto demais | Na rua, estraga o pneu | O horizonte de eventos marca o limite de um, na astronomia | Astronomia
-TECIDO | Conjunto de células com a mesma função | Também é o pano da roupa | O epitelial reveste; o nervoso conduz impulsos | Biologia
-CRÂNIO | Conjunto de ossos da cabeça | Está na bandeira dos piratas | Hamlet segura um ao refletir sobre a morte | Corpo humano
-RISOTO | Arroz cremoso italiano | É mexido o tempo todo | Pede arroz arbóreo, vinho branco e paciência | Culinária
-fase ESCRITA | Os sumérios inventaram a cuneiforme
-PROGRAMA | Conjunto de instruções executado pelo computador | O de TV tem apresentador | "Olá, mundo!" costuma ser o primeiro de quem aprende | Tecnologia
-BASTILHA | Prisão tomada em Paris em 1789 | Sua queda marca a Revolução Francesa | O feriado de 14 de julho lembra o ataque a ela | História
+fase LUCRO | O que sobra depois de pagar os custos
+COUSTEAU | Francês que filmou o fundo do mar | Jacques era seu primeiro nome | Comandava o navio Calypso, de gorro vermelho | História
+SÓCRATES | Filósofo do "só sei que nada sei" | Foi condenado a beber cicuta | Não deixou nada escrito; conhecemos suas ideias pelos discípulos | Filosofia
+VARIÁVEL | Guarda um valor que pode mudar durante a execução | O x da equação também é | É o contrário de constante | Tecnologia
+OXIGÊNIO | Gás que respiramos, de símbolo O | O fogo precisa dele para queimar | É o elemento mais abundante na crosta terrestre | Química
 PETRÓLEO | Dele vem a gasolina | É retirado do pré-sal | "É nosso!", dizia a campanha que levou à Petrobras | Invenções
 TELEFONE | Aparelho do alô | O de lata usa barbante | "Meu Deus, isto fala!", teria dito Dom Pedro II ao testá-lo | Comunicação
-SÓCRATES | Filósofo do "só sei que nada sei" | Foi condenado a beber cicuta | Não deixou nada escrito; conhecemos suas ideias pelos discípulos | Filosofia
+CAATINGA | Bioma do sertão, terra do mandacaru | É exclusivamente brasileiro | Em tupi, "mata branca", pela cor que assume na seca | Natureza
+fase TRIÂNGULO | Figura de três lados
+BURACO | O negro suga tudo o que chega perto demais | Na rua, estraga o pneu | O horizonte de eventos marca o limite de um, na astronomia | Astronomia
+TECIDO | Conjunto de células com a mesma função | Também é o pano da roupa | O epitelial reveste; o nervoso conduz impulsos | Biologia
+ALASCA | Maior estado dos Estados Unidos | É gelado e fica longe dos outros | Foi comprado da Rússia em 1867 | Geografia
+LÓGICA | Estudo do raciocínio correto | Sherlock usa muita | O silogismo de Aristóteles é o seu exemplo clássico | Filosofia
+CRÂNIO | Conjunto de ossos da cabeça | Está na bandeira dos piratas | Hamlet segura um ao refletir sobre a morte | Corpo humano
+GÓTICO | Estilo das catedrais com vitrais, como Notre-Dame | Também é quem se veste de preto | Usa ogivas e arcobotantes para subir às alturas | Arquitetura

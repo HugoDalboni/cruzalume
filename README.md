@@ -1,6 +1,6 @@
 # Cruzalume
 
-Jogo Android de perguntas em torre, original e 100% offline. Cada fase é uma **torre de perguntas**: todas as respostas têm o mesmo número de letras, uma por andar, e cada resposta certa acende letras nas outras perguntas. São 75 fases (3 mundos, 5 capítulos por mundo, 5 fases por capítulo), 447 perguntas de campanha, cada uma com pista direta, pista extra e pista esperta, e um desafio diário com banco próprio de 121 perguntas. Cada pergunta de uma fase é de um assunto diferente (são 34 assuntos).
+Jogo Android de perguntas em torre, original e 100% offline. Cada fase é uma **torre de perguntas**: todas as respostas têm o mesmo número de letras, uma por andar, e cada resposta certa acende letras nas outras perguntas. São 60 fases (3 mundos, 4 capítulos por mundo, 5 fases por capítulo), 432 perguntas de campanha, cada uma com pista direta, pista extra e pista esperta, e um desafio diário com banco próprio de 121 perguntas. Cada pergunta de uma fase é de um assunto diferente (são 34 assuntos).
 
 ## Como a torre funciona
 - Cada andar é uma pergunta. Todas as respostas da torre têm o mesmo tamanho (4 a 10 letras), e a torre tem de 4 a 8 andares.
@@ -8,7 +8,7 @@ Jogo Android de perguntas em torre, original e 100% offline. Cada fase é uma **
 - O gerador escolhe as ligações sozinho: cada pergunta fica ligada a pelo menos uma outra e a torre toda fica conectada. A quantidade e se os números aparecem ficam em `config.js` (`torre.ligacoes` e `torre.mostrarNumeros`).
 - A palavra secreta continua: as casas com número vermelho no canto formam a secreta, nessa ordem.
 - **Presentes:** a cada 5 fases novas concluídas o jogador ganha dicas grátis, que não gastam moedas e aparecem no botão Dica. O ritmo e os itens ficam em `config.js` (`presentes`).
-- O desafio diário também é uma torre: 5 perguntas do mesmo tamanho, cada uma de um tema diferente do banco diário.
+- O desafio diário também é uma torre: 6 perguntas do mesmo tamanho, cada uma de um tema diferente do banco diário.
 
 ## Dificuldade
 | Nível | Pista | Dicas | Prêmio por fase |
@@ -81,7 +81,7 @@ Cada letra digitada grava o estado inteiro. São duas gavetas em rodízio (A e B
 Não há anúncios nem compras. O ponto de entrada seria um novo motivo em `Jogador._pagar(chave, n, motivo)` (por exemplo, anúncio opcional que dá moedas). Pacotes de fases são só mundos novos.
 
 ## Testes
-- `node --test testes/nucleo.test.js`: 27 testes de regras, inclusive terminar as 75 torres, as ligações entre as casas, os presentes e 731 dias de desafio diário.
+- `node --test testes/nucleo.test.js`: 30 testes de regras, inclusive terminar as 60 torres, as ligações entre as casas, os presentes e 731 dias de desafio diário.
 - `python3 testes/telas.py`: 51 verificações com toques num Chromium offline, em 6 tamanhos de tela.
 
 | Exigido | Onde é testado |
