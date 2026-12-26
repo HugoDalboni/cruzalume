@@ -35,7 +35,8 @@
     semExtraDificil: 'No Difícil não há pista extra.',
     som: 'Efeitos sonoros', musica: 'Música', vibracao: 'Vibração', idioma: 'Idioma', ligado: 'ligado', desligado: 'desligado',
     comoJogar: 'Como jogar', creditos: 'Créditos', privacidade: 'Política de privacidade', apagarTudo: 'Apagar meu progresso', apagarPergunta: 'Apagar todo o progresso?', apagarSobre: 'Fases, moedas e estatísticas voltam ao zero. Não dá para desfazer.', apagarSim: 'Apagar tudo', apagado: 'Progresso apagado.',
-    versao: 'Versão {v}', falhaSalvar: 'Não consegui salvar. Verifique o espaço livre do aparelho.', entendi: 'Entendi', fechar: 'Fechar', maisIdiomas: 'Outros idiomas poderão ser adicionados em atualizações.',
+    versao: 'Versão {v}', atuProcurar: 'Procurar versão nova', atuProcurando: 'Procurando versão nova…', atuEmDia: 'Você já tem a versão mais nova.', atuSemInternet: 'Não consegui verificar agora. Confira a internet.',
+    atuTitulo: 'Nova versão {v}', atuSobre: 'Seu progresso continua salvo depois de atualizar.', atuAgora: 'Atualizar', atuDepois: 'Agora não', atuBaixando: 'Baixando… {n}%', atuInstalar: 'Toque em Instalar na tela do Android. Se ele pedir, permita que o Cruzalume instale apps.', atuFalhou: 'Não consegui baixar. Tente de novo com internet.', falhaSalvar: 'Não consegui salvar. Verifique o espaço livre do aparelho.', entendi: 'Entendi', fechar: 'Fechar', maisIdiomas: 'Outros idiomas poderão ser adicionados em atualizações.',
     ajuda: [
       ['Escolha uma pergunta', 'Toque num andar da torre. A pista aparece logo acima do teclado. Todas as respostas têm o mesmo número de letras.'],
       ['Digite a resposta', 'Não precisa de acento: MACA vale como MAÇÃ. Se quiser acentuar, use a tecla Á depois da letra.'],
@@ -43,7 +44,8 @@
       ['Descubra a secreta', 'As casas com número vermelho no canto formam a palavra secreta, nessa ordem. Adivinhe antes do fim e ganhe bônus.']
     ],
     textoCreditos: ['Cruzalume é um jogo original: nome, mascote, ilustrações, sons, código e perguntas foram criados para ele.', 'Conteúdo, código e arte produzidos com apoio de inteligência artificial (Claude, da Anthropic).', 'Fontes: Grandstander e Atkinson Hyperlegible, sob a licença SIL Open Font License 1.1.'],
-    textoPrivacidade: ['O Cruzalume não coleta, não envia e não compartilha dados pessoais.', 'Progresso, moedas e ajustes ficam somente neste aparelho. O aplicativo Android nem pede permissão de internet.', 'Não há anúncios, compras, cadastro nem rastreamento nesta versão.', 'A única permissão usada é a de vibração, que você pode desligar em Ajustes.', 'Para apagar seus dados, use "Apagar meu progresso" em Ajustes ou desinstale o aplicativo.']
+    textoPrivacidade: ['O Cruzalume não coleta, não envia e não compartilha dados pessoais.', 'Progresso, moedas e ajustes ficam somente neste aparelho. O jogo funciona sem internet.',
+      'O aplicativo Android usa a internet só para procurar versões novas do Cruzalume no GitHub e baixá-las quando você pede. Nenhum dado do seu progresso é enviado.', 'Não há anúncios, compras, cadastro nem rastreamento nesta versão.', 'As permissões usadas são vibração (dá para desligar em Ajustes), internet e instalar apps, essas duas só para as atualizações.', 'Para apagar seus dados, use "Apagar meu progresso" em Ajustes ou desinstale o aplicativo.']
   };
   let atual = 'pt-BR';
   CL.definirIdioma = (i) => { if (CL.idiomas[i]) atual = i; };

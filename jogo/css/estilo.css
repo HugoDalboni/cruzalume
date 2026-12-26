@@ -172,3 +172,4 @@ svg.presente{width:22px;height:22px;flex:none}
 @keyframes presente{0%{opacity:0;transform:scale(.4) translateY(20px)}100%{opacity:1;transform:none}}
 @keyframes balanca{25%{transform:rotate(-12deg) scale(1.1)}75%{transform:rotate(12deg) scale(1.1)}}
 @media (prefers-reduced-motion:reduce){.casa.liberada,.casa.liberada::after,.caixa-presente,.caixa-presente svg.presente{animation:none}}
+.novidades{text-align:left;margin:4px 0 10px;padding-left:20px;list-style:disc}.novidades li{margin:3px 0;font-size:15px}.atu-estado{font-size:14.5px;margin-bottom:12px}

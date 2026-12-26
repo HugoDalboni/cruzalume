@@ -1,0 +1,63 @@
+# Publica uma versão nova do Cruzalume: APK assinado com a chave oficial, em Releases.
+# Como usar: aumente "versao" em jogo/js/nucleo/config.js, escreva novidades/vX.Y.Z.md,
+# e em Actions > "Publicar versão" toque em Run workflow.
+# Precisa do segredo CRUZALUME_SENHA (Settings > Secrets and variables > Actions), com 16 caracteres ou mais.
+# Na primeira vez, a chave oficial é criada aqui e guardada em android/chave-oficial.p12.enc, trancada com essa senha.
+name: Publicar versão
+on:
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: publicar-versao, cancel-in-progress: false }
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    env:
+      CRUZALUME_SENHA: ${{ secrets.CRUZALUME_SENHA }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Gera as fases e roda os testes
+        run: node ferramentas/gerar.js && node --test testes/nucleo.test.js
+      - name: Confere senha, versão e novidades
+        run: |
+          V=$(grep -oP "versao: '\K[0-9]+\.[0-9]+\.[0-9]+" jogo/js/nucleo/config.js)
+          echo "TAG=v$V" >> "$GITHUB_ENV"
+          if [ -z "$CRUZALUME_SENHA" ]; then echo "::error::Falta o segredo CRUZALUME_SENHA (Settings > Secrets and variables > Actions)."; exit 1; fi
+          if [ ${#CRUZALUME_SENHA} -lt 16 ]; then echo "::error::A senha do segredo CRUZALUME_SENHA precisa ter 16 caracteres ou mais."; exit 1; fi
+          if [ ! -f "novidades/v$V.md" ]; then echo "::error::Escreva novidades/v$V.md com o que mudou."; exit 1; fi
+          if gh release view "v$V" > /dev/null 2>&1; then echo "::error::A versão v$V já foi publicada. Aumente versao em jogo/js/nucleo/config.js."; exit 1; fi
+      - name: Prepara a chave oficial
+        run: |
+          K="$RUNNER_TEMP/cruzalume.p12"; E=android/chave-oficial.p12.enc
+          if [ -f "$E" ]; then
+            openssl enc -d -aes-256-cbc -pbkdf2 -iter 1000000 -in "$E" -out "$K" -pass env:CRUZALUME_SENHA
+          else
+            keytool -genkeypair -storetype PKCS12 -keystore "$K" -storepass:env CRUZALUME_SENHA -keypass:env CRUZALUME_SENHA \
+              -alias cruzalume -keyalg RSA -keysize 4096 -validity 36500 -dname "CN=Cruzalume"
+            openssl enc -aes-256-cbc -pbkdf2 -iter 1000000 -salt -in "$K" -out "$E" -pass env:CRUZALUME_SENHA
+            git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add "$E"; git commit -m "Guarda a chave oficial de assinatura, trancada com a senha dos segredos"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
+          echo "CRUZALUME_CHAVE=$K" >> "$GITHUB_ENV"
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '8.13' }
+      - name: Monta o APK assinado
+        run: gradle assembleRelease --no-daemon
+        working-directory: android
+      - name: Confere a assinatura
+        run: |
+          cp android/app/build/outputs/apk/release/app-release.apk cruzalume.apk
+          BT="$ANDROID_HOME/build-tools/$(ls "$ANDROID_HOME/build-tools" | sort -V | tail -1)"
+          "$BT/apksigner" verify --print-certs cruzalume.apk | grep -q "CN=Cruzalume"
+      - name: Publica a versão
+        run: |
+          gh release create "$TAG" cruzalume.apk --target "$(git rev-parse HEAD)" --title "Cruzalume ${TAG#v}" --notes-file "novidades/$TAG.md" --latest
+          echo "APK: https://github.com/$GITHUB_REPOSITORY/releases/latest/download/cruzalume.apk" >> "$GITHUB_STEP_SUMMARY"
+      - name: Apaga a chave aberta
+        if: always()
+        run: rm -f "$RUNNER_TEMP/cruzalume.p12"

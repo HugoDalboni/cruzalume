@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <!-- De propósito, não há permissão de INTERNET: o jogo é 100% offline. -->
+    <!-- O jogo é 100% offline. A internet serve só para procurar versões novas do Cruzalume no GitHub. -->
     <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
     <application
         android:allowBackup="false"
         android:enableOnBackInvokedCallback="false"
@@ -19,5 +21,11 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <!-- Entrega o APK baixado ao instalador do Android (ver ArquivoApk.java). -->
+        <provider
+            android:name=".ArquivoApk"
+            android:authorities="br.cruzalume.app.apk"
+            android:exported="false"
+            android:grantUriPermissions="true" />
     </application>
 </manifest>

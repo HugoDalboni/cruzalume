@@ -1,5 +1,10 @@
 plugins { id 'com.android.application' }
 
+// A versão vem de jogo/js/nucleo/config.js (campo versao), para o jogo e o app nunca discordarem.
+def versao = (file('../../jogo/js/nucleo/config.js').text =~ /versao: '(\d+)\.(\d+)\.(\d+)'/)[0]
+// Chave oficial: só existe na publicação de versões, vinda dos segredos do GitHub (ver .github/workflows/versao.yml).
+def chaveOficial = System.getenv('CRUZALUME_CHAVE')
+
 android {
     namespace 'br.cruzalume.app'
     compileSdk 36
@@ -8,8 +13,8 @@ android {
         applicationId 'br.cruzalume.app'
         minSdk 24
         targetSdk 36
-        versionCode 4
-        versionName '2.0.0'
+        versionCode versao[1].toInteger() * 10000 + versao[2].toInteger() * 100 + versao[3].toInteger()
+        versionName "${versao[1]}.${versao[2]}.${versao[3]}"
     }
     // O jogo mora em ../../jogo: a mesma pasta roda no navegador e no app.
     sourceSets { main { assets.srcDirs = ['../../jogo'] } }
@@ -18,10 +23,14 @@ android {
         // Chave PÚBLICA de teste: serve só para instalar e atualizar versões de teste.
         // Para a Play Store, crie a sua (Android Studio: Build > Generate Signed App Bundle).
         teste { storeFile file('../teste.keystore'); storePassword 'android'; keyAlias 'teste'; keyPassword 'android' }
+        // Chave oficial das versões publicadas: todo APK publicado precisa dela para atualizar por cima.
+        if (chaveOficial) {
+            oficial { storeFile file(chaveOficial); storeType 'pkcs12'; storePassword System.getenv('CRUZALUME_SENHA'); keyAlias 'cruzalume'; keyPassword System.getenv('CRUZALUME_SENHA') }
+        }
     }
     buildTypes {
         debug { signingConfig signingConfigs.teste }
-        release { minifyEnabled false }
+        release { minifyEnabled false; if (chaveOficial) signingConfig signingConfigs.oficial }
     }
     compileOptions { sourceCompatibility JavaVersion.VERSION_11; targetCompatibility JavaVersion.VERSION_11 }
 }

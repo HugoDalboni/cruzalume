@@ -18,6 +18,8 @@
     torre: { ligacoes: 2, mostrarNumeros: true, linhas: [4, 8] },
     /* Presente grátis a cada "cada" fases novas concluídas. Os itens seguem em rodízio e são dicas
        que não gastam moedas: letra, escolher (letra à escolha) e resolver (palavra inteira). */
+    /* Aviso de versão nova no app Android: confere a última versão publicada no GitHub (releases). */
+    atualizacao: { repo: 'HugoDalboni/cruzalume', arquivo: 'cruzalume.apk', intervaloHoras: 12 },
     presentes: { cada: 5, itens: [{ letra: 2 }, { escolher: 1 }, { letra: 2, escolher: 1 }, { resolver: 1 }] }
   };
 })(globalThis.CL = globalThis.CL || {});

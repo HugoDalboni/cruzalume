@@ -142,3 +142,6 @@ test('presente a cada 5 fases novas: dicas grátis que não gastam moedas', () =
   a.equal(J.usarGratis('resolver', () => t.resolver(), t).ok, false, 'sem estoque não usa');
   for (let i = P.cada; i < 2 * P.cada; i++) jogar(todas[i]); a.equal(J.d.gratis.escolher, P.itens[1].escolher || 0);
 });
+test('a versão atual tem novidades escritas para publicar', () => {
+  const fs = require('fs'); a.match(CL.config.versao, /^\d+\.\d+\.\d+$/); a.ok(fs.existsSync(path.join(__dirname, '..', 'novidades', 'v' + CL.config.versao + '.md')), 'escreva novidades/v' + CL.config.versao + '.md');
+});
