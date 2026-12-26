@@ -20,6 +20,13 @@
         });
         this.palavras.push({ id: p.id, r: p.r, p: p.p, x: p.x, m: p.m, cat: p.c, d: p.d, cel, pronta: false });
       });
+      /* Torre: cada ligação junta casas com a mesma letra em perguntas diferentes. */
+      this.torre = fase.tipo === 'torre'; this.ligas = [];
+      (fase.ligas || []).forEach((par, n) => {
+        const cel = par.map(([l, c]) => this.mapa[l + ',' + c]);
+        cel.forEach((i) => { this.celulas[i].liga = n + 1; });
+        this.ligas.push(cel);
+      });
       const s = fase.secreta;
       this.secreta = { id: 'secreta', r: s.r, p: s.p, cel: s.celulas.map(([l, c]) => this.mapa[l + ',' + c]), pronta: false, secreta: true };
       this.secreta.cel.forEach((i, n) => { this.celulas[i].ordem = n + 1; });
@@ -35,6 +42,7 @@
     pistaExtra(p) { return this.nivel === 1 ? p.x : p.p; }
     mudarNivel(n) { this.nivel = n; this.menor = Math.min(this.menor, n); }
     numerar() {
+      if (this.torre) { this.palavras.forEach((p) => { p.num = this.celulas[p.cel[0]].l + 1; }); return; }   // na torre, o número é a linha
       let n = 0; const vistos = {};
       this.palavras.slice().sort((a, b) => this.celulas[a.cel[0]].l - this.celulas[b.cel[0]].l || this.celulas[a.cel[0]].c - this.celulas[b.cel[0]].c)
         .forEach((p) => { const i = p.cel[0]; if (!vistos[i]) { vistos[i] = ++n; this.celulas[i].num = n; } p.num = vistos[i]; });
@@ -114,6 +122,7 @@
           if (p.pronta || !certa(p)) continue;
           p.pronta = true; mudou = true;
           p.cel.forEach((i) => { this.celulas[i].firme = true; this.celulas[i].rasc = ''; });
+          if (!p.secreta) { const lib = this.liberar(p); if (lib.length) ev.push({ t: 'liberou', id: p.id, cel: lib }); }
           if (p.secreta) { /* só vale bônus se o jogador digitou a própria secreta */ this.antecipada = !!avisarErro && this.sel === 'secreta' && this.palavras.some((q) => !q.pronta); ev.push({ t: 'secreta', id: p.id, antecipada: this.antecipada }); }
           else ev.push({ t: 'palavra', id: p.id });
         }
@@ -123,6 +132,13 @@
         this.cursor = a.cel.filter((i) => !this.celulas[i].firme).pop(); ev.push({ t: 'erro', id: a.id }); }
       if (!this.completa && this.palavras.every((p) => p.pronta)) { this.completa = true; ev.push({ t: 'fim' }); }
       return ev;
+    }
+    /* Resposta certa na torre: acende a casa ligada nas outras perguntas. */
+    liberar(p) {
+      const lib = [];
+      p.cel.forEach((i) => { const n = this.celulas[i].liga; if (!n) return;
+        this.ligas[n - 1].forEach((j) => { const c = this.celulas[j]; if (j !== i && !c.firme) { c.firme = true; c.rasc = ''; lib.push(j); } }); });
+      return lib;
     }
     vagas(p) { return (p || this.atual()).cel.filter((i) => !this.celulas[i].firme); }
     /* Dica 1: sorteia uma letra. Dica 2: o jogador indica a célula. */

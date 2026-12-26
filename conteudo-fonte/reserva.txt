@@ -1,0 +1,11 @@
+# Perguntas guardadas para torres futuras (o gerador não lê este arquivo).
+# Formato igual ao dos mundos: RESPOSTA | Pista direta | Pista extra | Pista esperta | Assunto
+VAR | Árbitro de vídeo | Tem três letras | Estreou em Copas em 2018, na Rússia | Esportes
+RIM | Órgão que filtra o sangue e produz a urina | Pode ter pedras | Tem formato de feijão e abriga os néfrons | Corpo humano
+SOL | A estrela que ilumina a Terra | Todos os planetas do sistema giram em torno dela | Concentra mais de 99% da massa do sistema e funde hidrogênio | Astronomia
+SOM | Onda que não se propaga no vácuo | O volume mede o quanto é alto | No espaço, ninguém ouviria o seu grito: falta ele | Física
+ARMSTRONG | Sobrenome do primeiro homem a pisar na Lua | Seu primeiro nome era Neil | Tem o mesmo sobrenome do trompetista de What a Wonderful World | Astronomia
+MARÉ | Sobe e desce por influência da Lua | Pode ser alta ou baixa | Quando está para peixe, é bom sinal; a de sizígia vem na lua nova | Natureza
+RODA | Invenção circular que revolucionou o transporte | A gigante fica no parque | Povos da antiga Mesoamérica a usavam em brinquedos, não no transporte | Invenções
+PILHA | Alimenta o controle remoto | A palito é a AAA | A de Volta empilhava discos de zinco e cobre | Invenções
+CORDA | Usada no cabo de guerra | O violão tem seis | Teoria da física que imagina partículas como fios vibrantes | Invenções

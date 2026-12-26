@@ -1,6 +1,14 @@
 # Cruzalume
 
-Jogo Android de palavras cruzadas, original e 100% offline. São 75 fases (3 mundos, 5 capítulos por mundo, 5 fases por capítulo), 467 palavras de campanha, cada uma com pista direta, pista extra e pista esperta e um desafio diário com banco próprio de 121 palavras. Cada palavra de uma fase é de um assunto diferente (são 34 assuntos). O desafio diário é a exceção: tem um tema por dia.
+Jogo Android de perguntas em torre, original e 100% offline. Cada fase é uma **torre de perguntas**: todas as respostas têm o mesmo número de letras, uma por andar, e cada resposta certa acende letras nas outras perguntas. São 75 fases (3 mundos, 5 capítulos por mundo, 5 fases por capítulo), 447 perguntas de campanha, cada uma com pista direta, pista extra e pista esperta, e um desafio diário com banco próprio de 121 perguntas. Cada pergunta de uma fase é de um assunto diferente (são 34 assuntos).
+
+## Como a torre funciona
+- Cada andar é uma pergunta. Todas as respostas da torre têm o mesmo tamanho (4 a 10 letras), e a torre tem de 4 a 8 andares.
+- Algumas casas têm um **número pequeno**: casas com o mesmo número têm a mesma letra, em perguntas diferentes. Ao acertar uma resposta, a letra acende na casa ligada, com brilho e um som que sobe a cada letra.
+- O gerador escolhe as ligações sozinho: cada pergunta fica ligada a pelo menos uma outra e a torre toda fica conectada. A quantidade e se os números aparecem ficam em `config.js` (`torre.ligacoes` e `torre.mostrarNumeros`).
+- A palavra secreta continua: as casas com número vermelho no canto formam a secreta, nessa ordem.
+- **Presentes:** a cada 5 fases novas concluídas o jogador ganha dicas grátis, que não gastam moedas e aparecem no botão Dica. O ritmo e os itens ficam em `config.js` (`presentes`).
+- O desafio diário também é uma torre: 5 perguntas do mesmo tamanho, cada uma de um tema diferente do banco diário.
 
 ## Dificuldade
 | Nível | Pista | Dicas | Prêmio por fase |
@@ -43,8 +51,9 @@ Copie o APK, toque nele e permita "instalar apps desconhecidos" para o gerenciad
    fase SECRETA | Pista da secreta
    RESPOSTA | Pista direta | Pista extra | Pista esperta | Assunto
    ```
-   Respostas com 3 a 10 letras maiúsculas, acentuadas, sem espaço nem hífen. As letras da secreta precisam existir nas respostas da fase.
-2. Rode `node ferramentas/gerar.js`. Ele recusa resposta repetida, assunto repetido na mesma fase, pista que entrega a resposta (dela ou de outra da mesma fase) e secreta impossível, e aponta a linha do erro.
+   Cada fase é uma torre: de 4 a 8 respostas, **todas com o mesmo número de letras** (4 a 10), maiúsculas, acentuadas, sem espaço nem hífen. A ordem das linhas é a ordem dos andares. As letras da secreta precisam existir nas respostas da fase.
+2. Rode `node ferramentas/gerar.js`. Ele recusa resposta repetida, tamanhos diferentes na mesma torre, assunto repetido na mesma fase, pista que entrega a resposta (dela ou de outra da mesma fase), pergunta sem letra em comum com as outras e secreta impossível, e aponta a linha do erro. As ligações entre as casas são calculadas sozinhas.
+   Perguntas que ainda não entraram numa torre ficam em `conteudo-fonte/reserva.txt` (o gerador não lê esse arquivo).
 3. Rode `node --test testes/nucleo.test.js`.
 
 **Mundo novo:** crie `mundo4.txt` (primeira linha: `mundo n4 | Nome | Descrição | floresta`), gere e inclua `<script src="conteudo/n4.js"></script>` no `index.html`. O cenário pode ser `floresta`, `ceu` ou `oficina`; um cenário novo entra em `arte.js` e ganha cores em `estilo.css`.
@@ -61,13 +70,14 @@ Cada letra digitada grava o estado inteiro. São duas gavetas em rodízio (A e B
 Não há anúncios nem compras. O ponto de entrada seria um novo motivo em `Jogador._pagar(chave, n, motivo)` (por exemplo, anúncio opcional que dá moedas). Pacotes de fases são só mundos novos.
 
 ## Testes
-- `node --test testes/nucleo.test.js`: 23 testes de regras, inclusive terminar as 75 fases e 731 dias de desafio diário.
+- `node --test testes/nucleo.test.js`: 27 testes de regras, inclusive terminar as 75 torres, as ligações entre as casas, os presentes e 731 dias de desafio diário.
 - `python3 testes/telas.py`: 51 verificações com toques num Chromium offline, em 6 tamanhos de tela.
 
 | Exigido | Onde é testado |
 |---|---|
 | Seleção, digitação, comparação, acentuação | núcleo e telas |
-| Letras compartilhadas e preenchimento automático | núcleo |
+| Letras ligadas que acendem ao acertar | núcleo e telas |
+| Presentes de dicas grátis | núcleo |
 | Dicas e desconto de moedas | núcleo e telas |
 | Conclusão, palavra secreta | núcleo e telas |
 | Desbloqueio de capítulos e mundos | núcleo (os dois) e telas (capítulos) |
@@ -78,7 +88,7 @@ Não há anúncios nem compras. O ponto de entrada seria um novo motivo em `Joga
 - O APK não foi testado em aparelho físico. A ponte nativa foi conferida em classes simuladas, e o jogo, em Chromium de computador.
 - As pistas têm no máximo cerca de 80 letras; as mais longas usam letra menor em telas estreitas.
 - As perguntas foram escritas e revisadas com IA; vale uma leitura humana antes de publicar.
-- Em telas pequenas (360x640), as grades de 10 linhas ficam com casas de 25 px. Em 320x568, chegam a 18 px.
+- Em telas muito pequenas (320x568), as torres de 7 andares ficam com casas pequenas, perto de 25 px.
 - O desafio diário usa a data do aparelho: mudar o relógio libera outros dias.
 - Depois de cerca de 20 dias, as perguntas do diário voltam em combinações diferentes.
 - Só há português. A estrutura para outros idiomas existe, mas as fases precisam ser escritas em cada um.

@@ -101,6 +101,64 @@
     return melhor;
   }
 
+  /* ---------- Torre de perguntas ----------
+     Todas as respostas têm o mesmo tamanho e ficam uma por linha. Uma "ligação" junta
+     duas casas de linhas diferentes que têm exatamente a mesma letra: quando uma das
+     respostas é acertada, a casa ligada acende na outra pergunta.
+     respostas: ['CHAVE', ...] -> { larg, alt, itens:[{i,l,c,d}], ligas:[[[l,c],[l,c]], ...] } ou null */
+  function montarTorre(respostas, opc) {
+    const o = Object.assign({ ligacoes: 2, semente: 1, tentativas: 200 }, opc);
+    const rnd = sorteador(o.semente), pal = respostas.map((r) => [...CL.texto.maiuscula(r)]);
+    const n = pal[0].length, R = pal.length;
+    if (pal.some((p) => p.length !== n)) return null;
+    const itens = pal.map((_, i) => ({ i, l: i, c: 0, d: 'H' }));
+    /* Pares possíveis entre duas linhas: posições com a mesma letra (acento igual também). */
+    const pares = (a, b, usadas) => {
+      const v = [];
+      for (let x = 0; x < n; x++) for (let y = 0; y < n; y++) if (pal[a][x] === pal[b][y] && !usadas.has(a * 100 + x) && !usadas.has(b * 100 + y)) v.push([x, y]);
+      return v;
+    };
+    let melhor = null;
+    for (let t = 0; t < o.tentativas; t++) {
+      const usadas = new Set(), ligas = [], grau = Array(R).fill(0), ligado = new Set();
+      const ligar = (a, b) => {
+        const v = pares(a, b, usadas); if (!v.length) return false;
+        const [x, y] = v[Math.floor(rnd() * v.length)];
+        usadas.add(a * 100 + x); usadas.add(b * 100 + y); grau[a]++; grau[b]++;
+        ligas.push([[a, x], [b, y]]); return true;
+      };
+      /* 1. Árvore: toda linha fica ligada à torre, para que um acerto sempre ajude outra pergunta. */
+      const ordem = embaralhar(itens.map((x) => x.i), rnd); ligado.add(ordem[0]);
+      let fila = ordem.slice(1), travou = false;
+      while (fila.length && !travou) {
+        travou = true;
+        for (const b of fila) {
+          const alvos = embaralhar([...ligado], rnd).sort((x, y) => grau[x] - grau[y]);
+          if (alvos.some((a) => ligar(a, b))) { ligado.add(b); fila = fila.filter((x) => x !== b); travou = false; break; }
+        }
+      }
+      if (fila.length) continue;
+      /* 2. Completa até "ligacoes" por linha, sem repetir o mesmo par de linhas. */
+      const juntos = new Set(ligas.map(([[a], [b]]) => Math.min(a, b) * 100 + Math.max(a, b)));
+      for (let volta = 0; volta < 3; volta++) {
+        for (const a of embaralhar(itens.map((x) => x.i), rnd)) {
+          if (grau[a] >= o.ligacoes) continue;
+          const outros = embaralhar(itens.map((x) => x.i).filter((b) => b !== a && grau[b] < o.ligacoes && !juntos.has(Math.min(a, b) * 100 + Math.max(a, b))), rnd);
+          for (const b of outros) if (ligar(a, b)) { juntos.add(Math.min(a, b) * 100 + Math.max(a, b)); break; }
+        }
+      }
+      /* Nota: perto da meta em todas as linhas, e as casas ligadas bem espalhadas pelas colunas. */
+      const colunas = new Set(ligas.flat().map(([, x]) => x)).size;
+      const nota = -grau.reduce((s, g) => s + Math.abs(o.ligacoes - g), 0) * 10 + colunas + rnd();
+      if (!melhor || nota > melhor.nota) melhor = { nota, ligas };
+    }
+    if (!melhor) return null;
+    /* Numera as ligações de cima para baixo, da esquerda para a direita. */
+    const ligas = melhor.ligas.map((par) => par.sort((p, q) => p[0] - q[0] || p[1] - q[1]))
+      .sort((p, q) => p[0][0] - q[0][0] || p[0][1] - q[0][1]);
+    return { larg: n, alt: R, itens, ligas };
+  }
+
   /* Escolhe uma célula para cada letra da secreta, variando as palavras de origem. */
   function marcarSecreta(respostas, disp, secreta, semente) {
     const rnd = sorteador(semente || 7), cel = new Map();
@@ -119,5 +177,5 @@
     }
     return saida;
   }
-  CL.gerador = { sorteador, hash, embaralhar, montar, marcarSecreta };
+  CL.gerador = { sorteador, hash, embaralhar, montar, montarTorre, marcarSecreta };
 })(globalThis.CL = globalThis.CL || {});

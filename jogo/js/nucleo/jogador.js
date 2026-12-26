@@ -3,11 +3,12 @@
    Cada operação altera tudo e grava uma vez só (funciona como uma transação). */
 (function (CL) {
   'use strict';
-  const VERSAO = 3;
+  const VERSAO = 4;
   const novo = () => ({
     v: VERSAO, criado: Date.now(), moedas: CL.config.moedasIniciais, pagos: {}, historico: [],
     fases: {}, partidas: {}, atual: null, dias: {}, seq: { n: 0, ultimo: null, melhor: 0 }, diarios: {},
     cfg: { som: true, musica: true, vibra: true, idioma: 'pt-BR', nivel: 2 }, visto: {},
+    gratis: { letra: 0, escolher: 0, resolver: 0 },        // dicas ganhas de presente, que não gastam moedas
     est: { palavras: 0, secretasAntes: 0, dicas: 0, gastas: 0, ganhas: 0, semDicas: 0 }
   });
   /* Migrações futuras: acrescente aqui { 1: d => {...; d.v = 2} } sem apagar as antigas. */
@@ -15,11 +16,12 @@
   function reiniciarCampanha(d) {
     d.campanhaNova = d.campanhaNova || Object.keys(d.fases || {}).length > 0;
     d.fases = {}; d.partidas = {}; d.atual = null; delete d.diarioFase;
-    Object.keys(d.pagos || {}).forEach((k) => { if (/^(fase|cap|mundo):|^(sec|limpa):[mn]\d/.test(k)) delete d.pagos[k]; });
+    Object.keys(d.pagos || {}).forEach((k) => { if (/^(fase|cap|mundo|presente):|^(sec|limpa):[mn]\d/.test(k)) delete d.pagos[k]; });
   }
   const migracoes = {
     1: (d) => { reiniciarCampanha(d); d.v = 2; },          // 1.1: temas variados e níveis
-    2: (d) => { reiniciarCampanha(d); d.v = 3; }           // 1.2: assuntos misturados dentro da fase
+    2: (d) => { reiniciarCampanha(d); d.v = 3; },          // 1.2: assuntos misturados dentro da fase
+    3: (d) => { reiniciarCampanha(d); delete d.diarioFase; Object.keys(d.partidas || {}).forEach((k) => { delete d.partidas[k]; }); d.v = 4; }   // 2.0: torre de perguntas
   };
   const dia = (d) => { const x = d || new Date(); return x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0'); };
   const diaMais = (k, n) => { const [a, m, d] = k.split('-').map(Number); return dia(new Date(a, m - 1, d + n)); };
@@ -30,7 +32,7 @@
       let d = cofre.carregar();
       while (d && d.v < VERSAO && migracoes[d.v]) migracoes[d.v](d);
       const base = novo();
-      if (d) { ['cfg', 'est', 'seq'].forEach((k) => { d[k] = Object.assign(base[k], d[k]); }); }
+      if (d) { ['cfg', 'est', 'seq', 'gratis'].forEach((k) => { d[k] = Object.assign(base[k], d[k]); }); }
       this.d = Object.assign(base, d);
     }
     salvar() { return this.cofre.gravar(this.d); }
@@ -58,6 +60,25 @@
       this.d.moedas -= custo; this.d.est.gastas += custo; this.d.est.dicas++;
       this.d.partidas[tab.fase.id] = tab.salvar(); this.salvar();
       return { ok: true, r };
+    }
+    /* Dica de presente: não gasta moedas; só desconta se a ação der certo. */
+    usarGratis(tipo, acao, tab) {
+      if (!(this.d.gratis[tipo] > 0)) return { ok: false };
+      const r = acao();
+      if (!r) return { ok: false };
+      this.d.gratis[tipo]--; this.d.est.dicas++;
+      this.d.partidas[tab.fase.id] = tab.salvar(); this.salvar();
+      return { ok: true, r };
+    }
+    /* Quantas fases novas faltam para o próximo presente. */
+    faltaPresente() { const c = CL.config.presentes.cada; return c - (this.feitasTotal() % c); }
+    _presente() {
+      const P = CL.config.presentes, n = this.feitasTotal();
+      if (!n || n % P.cada || this.d.pagos['presente:' + n]) return null;
+      this.d.pagos['presente:' + n] = 1;
+      const itens = P.itens[(n / P.cada - 1) % P.itens.length];
+      Object.keys(itens).forEach((k) => { this.d.gratis[k] = (this.d.gratis[k] || 0) + itens[k]; });
+      return { n, itens };
     }
     guardarPartida(tab) { this.d.partidas[tab.fase.id] = tab.salvar(); if (!tab.fase.diario) this.d.atual = tab.fase.id; this.salvar(); }
     registrarPalavra(n) { this.d.est.palavras += n || 1; }
@@ -106,6 +127,7 @@
         if (p.capitulo.fases.every((x) => this.feita(x.id))) add('cap:' + p.capitulo.id, P.capitulo, 'capitulo');
         if (this.feitasNoMundo(p.mundo) === CL.conteudo.fasesDoMundo(p.mundo)) add('mundo:' + p.mundo.id, P.mundo, 'mundo');
       }
+      const presente = f.diario ? null : this._presente();
       const nova = itens.length > 0;
       if (tab.antecipada) { add('sec:' + id, P.secretaAntes, 'secretaAntes'); if (nova) this.d.est.secretasAntes++; } else add('sec:' + id, P.secreta, 'secreta');
       if (!tab.dicas) { const n = itens.length; add('limpa:' + id, P.semDicas, 'semDicas'); if (itens.length > n) this.d.est.semDicas++; }
@@ -114,7 +136,7 @@
       if (!f.diario) this.d.atual = this.proxima(id) || id;
       this.salvar();
       const abertos = this._abertos().filter((x) => !antes.includes(x));
-      return { itens, total: itens.reduce((s, x) => s + x.n, 0), abertos };
+      return { itens, total: itens.reduce((s, x) => s + x.n, 0), abertos, presente, falta: f.diario ? null : this.faltaPresente() };
     }
     _abertos() {
       const v = [];
