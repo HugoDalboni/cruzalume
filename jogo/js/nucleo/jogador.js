@@ -3,7 +3,7 @@
    Cada operação altera tudo e grava uma vez só (funciona como uma transação). */
 (function (CL) {
   'use strict';
-  const VERSAO = 4;
+  const VERSAO = 5;
   const novo = () => ({
     v: VERSAO, criado: Date.now(), moedas: CL.config.moedasIniciais, pagos: {}, historico: [],
     fases: {}, partidas: {}, atual: null, dias: {}, seq: { n: 0, ultimo: null, melhor: 0 }, diarios: {},
@@ -21,7 +21,14 @@
   const migracoes = {
     1: (d) => { reiniciarCampanha(d); d.v = 2; },          // 1.1: temas variados e níveis
     2: (d) => { reiniciarCampanha(d); d.v = 3; },          // 1.2: assuntos misturados dentro da fase
-    3: (d) => { reiniciarCampanha(d); delete d.diarioFase; Object.keys(d.partidas || {}).forEach((k) => { delete d.partidas[k]; }); d.v = 4; }   // 2.0: torre de perguntas
+    3: (d) => { reiniciarCampanha(d); delete d.diarioFase; Object.keys(d.partidas || {}).forEach((k) => { delete d.partidas[k]; }); d.v = 4; },  // 2.0: torre de perguntas
+    /* 2.0.1: torres maiores e 4 capítulos por mundo. Fases concluídas e prêmios ficam; partidas pela metade
+       e o 5º capítulo de cada mundo saem, porque as casas mudaram de lugar. */
+    4: (d) => {
+      d.partidas = {}; d.atual = null; delete d.diarioFase;
+      Object.keys(d.fases || {}).forEach((k) => { if (/c5f\d$/.test(k)) delete d.fases[k]; });
+      d.v = 5;
+    }
   };
   const dia = (d) => { const x = d || new Date(); return x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0'); };
   const diaMais = (k, n) => { const [a, m, d] = k.split('-').map(Number); return dia(new Date(a, m - 1, d + n)); };

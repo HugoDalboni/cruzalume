@@ -98,7 +98,7 @@ with sync_playwright() as pw:
     g.evaluate("window.__s=0;window.CruzalumeNativo={sair(){window.__s++}}"); g.tap('[data-ir=mapa] >> nth=0'); g.tap('[data-f=n1c2f1]'); g.tap('#dica')
     g.evaluate("voltarAndroid()"); ok(tela(g) == 'jogo' and not g.locator('.painel').count(), 'Voltar fecha o painel'); g.evaluate("voltarAndroid()"); ok(tela(g) == 'mapa', 'Voltar sai da fase'); g.evaluate("voltarAndroid()"); ok(tela(g) == 'inicio', 'Voltar vai ao início'); g.evaluate("voltarAndroid()"); ok(g.evaluate('__s') == 1, 'Voltar no início sai do app')
     g.evaluate("CL.ui.ir('ajustes')"); g.tap('#ap'); g.tap('#sim'); ok(moedas(g) == 100 and g.evaluate('CL.jogador.feitasTotal()') == 0, 'apagar progresso')
-    # todas as telas e as 75 fases em vários tamanhos
+    # todas as telas e as 60 fases em vários tamanhos
     g.evaluate("CL.jogador.d.visto.ajuda=1;CL.jogador.d.visto.nivel=1"); ruim = []; menor = 99; teclas = 99
     for w, h in ((320, 568), (360, 640), (360, 740), (412, 915), (600, 960), (800, 1280)):
         g.set_viewport_size({'width': w, 'height': h})
@@ -110,8 +110,8 @@ with sync_playwright() as pw:
           const cs=[...document.querySelectorAll('.casa')].map(e=>e.getBoundingClientRect());m=Math.min(m,...cs.map(c=>Math.min(c.width,c.height)));tk=Math.min(tk,document.querySelector('.tc').getBoundingClientRect().height);
           if(q.top<p.top-1||q.bottom>p.bottom+1||q.left<p.left||q.right>p.right||k.bottom>innerHeight+1||cs.some(c=>Math.abs(c.width-c.height)>1.5))o.push(id);const s=document.querySelector('.secreta div');if(s.getBoundingClientRect().right>document.querySelector('.secreta').getBoundingClientRect().right)o.push(id+' secreta'); const pi=document.querySelector('#pista');for(const p of CL.conteudo.achar(id).fase.palavras.flatMap(p=>[p,{r:p.r+' esperta',p:p.m,c:p.c}])){const d=document.createElement('p');d.textContent=p.p;const as=pi.querySelector('.assunto');if(as&&p.c)as.textContent=p.c;pi.lastElementChild.replaceWith(d);CL.ajustarPista();if(pi.scrollHeight>pi.parentNode.clientHeight)o.push(p.r+' pista')}} return [o,m,tk]}""")
         print(f'      {w}x{h}: menor casa {r[1]:.0f}px, tecla {r[2]:.0f}px'); r[0] and ruim.append((w, h, r[0][:5]))
-    ok(not ruim, 'telas e 75 fases cabem em 6 tamanhos ' + str(ruim or ''))
+    ok(not ruim, 'telas e 60 fases cabem em 6 tamanhos ' + str(ruim or ''))
     if FOTOS:
-        g.set_viewport_size({'width': 360, 'height': 640}); g.evaluate("CL.ui.ir('jogo',{id:'n3c5f3'})"); foto(g, '19-pequena'); g.evaluate("CL.ui.ir('jogo',{id:'n2c4f5'})"); foto(g, '20-ceu'); g.evaluate("CL.ui.ir('inicio')"); foto(g, '21-inicio-pequeno')
+        g.set_viewport_size({'width': 360, 'height': 640}); g.evaluate("CL.ui.ir('jogo',{id:'n3c4f3'})"); foto(g, '19-pequena'); g.evaluate("CL.ui.ir('jogo',{id:'n2c4f5'})"); foto(g, '20-ceu'); g.evaluate("CL.ui.ir('inicio')"); foto(g, '21-inicio-pequeno')
     c.close()
 print(f'\n{n} verificações, {len(erros)} problema(s)'); [print(' -', e) for e in erros]; sys.exit(bool(erros))

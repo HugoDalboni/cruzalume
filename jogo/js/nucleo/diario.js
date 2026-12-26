@@ -4,9 +4,9 @@
   'use strict';
   const G = () => CL.gerador;
   function numeroDoDia(k) { const [a, m, d] = k.split('-').map(Number); return Math.round(Date.UTC(a, m - 1, d) / 864e5); }
-  /* Torre do dia: 5 perguntas do mesmo tamanho, cada uma de um tema diferente do banco diário.
+  /* Torre do dia: 6 perguntas do mesmo tamanho, cada uma de um tema diferente do banco diário.
      O tamanho gira entre 5 e 8 letras, para cada dia ter uma cara. */
-  const TAMANHOS = [7, 6, 8, 5, 7, 6, 8], LINHAS = 5;
+  const TAMANHOS = [7, 6, 8, 5, 7, 6, 8], LINHAS = 6;
   function gerar(dataK) {
     const temas = CL.conteudo.diario, n = numeroDoDia(dataK), L = TAMANHOS[n % TAMANHOS.length];
     const banco = temas.flatMap((t) => t.palavras.map((p) => Object.assign({ tema: t.id, cat: t.categoria }, p))).filter((p) => [...p.r].length === L);
