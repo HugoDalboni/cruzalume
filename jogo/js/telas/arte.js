@@ -32,6 +32,8 @@
   };
   const icone = (n) => svg('0 0 24 24', I[n], 'class="ic" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"');
   const moeda = () => svg('0 0 24 24', '<circle cx="12" cy="13" r="10" fill="#C77812"/><circle cx="12" cy="11.500" r="10" fill="#FFC93C"/><circle cx="12" cy="11.500" r="7" fill="none" stroke="#E79A1F" stroke-width="1.800"/><path d="M12 6.500l1.500 3.300 3.500.4-2.600 2.400.7 3.500-3.100-1.800-3.100 1.800.7-3.500L7 10.200l3.500-.4z" fill="#FFF3C4"/>', 'class="moeda"');
+  /* Caixinha de presente, para as dicas grátis */
+  const presente = () => svg('0 0 24 24', '<rect x="3" y="10" width="18" height="11" rx="2" fill="#EC5B45"/><rect x="2" y="7" width="20" height="5" rx="1.500" fill="#F27A63"/><rect x="10.500" y="7" width="3" height="14" fill="#FFD54A"/><path d="M12 7C9 2 5 3 6 6c.6 1.400 3.500 1 6 1zM12 7c3-5 7-4 6-1-.6 1.400-3.500 1-6 1z" fill="#FFD54A" stroke="#E79A1F" stroke-width="1"/>', 'class="presente"');
   const estrela = () => svg('0 0 24 24', '<path d="M12 2l3 6.500 7 .8-5.200 4.800 1.400 7L12 17.600 5.800 21.100l1.400-7L2 9.300l7-.8z" fill="currentColor"/>', 'class="ic"');
 
   /* ---------- cenários em camadas ---------- */
@@ -77,5 +79,5 @@
     const p = (l, c, x, k) => `<i style="--l:${l};--c:${c}" class="${k || ''}">${x}</i>`;
     return `<h1 class="logo" aria-label="Cruzalume">${[...'CRUZA'].map((x, i) => p(1, i, x, i === 2 ? 'luz' : '')).join('')}${p(0, 2, 'L', 'v')}${p(2, 2, 'M', 'v')}${p(3, 2, 'E', 'v')}</h1>`;
   }
-  CL.arte = { lume, icone, moeda, estrela, cena, enfeite, logo };
+  CL.arte = { lume, icone, moeda, presente, estrela, cena, enfeite, logo };
 })(globalThis.CL = globalThis.CL || {});

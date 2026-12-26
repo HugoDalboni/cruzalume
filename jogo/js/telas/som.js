@@ -26,9 +26,13 @@
     letra: (t) => { nota(880, t, 0.18, 0.18); nota(1320, t + 0.06, 0.25, 0.12); },
     moeda: (t) => { nota(988, t, 0.08, 0.14, 'square'); nota(1319, t + 0.07, 0.2, 0.10, 'square'); },
     vitoria: (t) => [523, 659, 784, 1047, 784, 1047, 1319].forEach((f, i) => nota(f, t + i * 0.11, 0.42, 0.2)),
-    abrir: (t) => [392, 523, 659].forEach((f, i) => nota(f, t + i * 0.1, 0.5, 0.18))
+    abrir: (t) => [392, 523, 659].forEach((f, i) => nota(f, t + i * 0.1, 0.5, 0.18)),
+    /* Letra liberada na torre: um "plim" de cristal que sobe meio tom a cada letra da mesma jogada. */
+    libera: (t, k) => { const f = 1047 * Math.pow(2, Math.min(k || 0, 12) / 12); nota(f, t, 0.16, 0.16, 'triangle'); nota(f * 1.5, t + 0.045, 0.22, 0.09); nota(f * 2, t + 0.09, 0.3, 0.05); },
+    /* Presente aberto: brilhos subindo e um acorde que fica no ar. */
+    presente: (t) => { [784, 988, 1175, 1568, 1976].forEach((f, i) => nota(f, t + i * 0.06, 0.25, 0.12, 'triangle')); [523, 659, 784].forEach((f) => nota(f, t + 0.32, 0.9, 0.09)); }
   };
-  function tocar(n) { if (cfg().som && iniciar()) F[n](ctx.currentTime + 0.005); }
+  function tocar(n, x) { if (cfg().som && iniciar()) F[n](ctx.currentTime + 0.005, x); }
 
   /* Música: caixinha de música lenta em escala pentatônica, com baixo suave */
   const ACORDES = [[196, 294, 392, 494], [165, 247, 330, 392], [131, 262, 330, 392], [147, 294, 370, 440]];

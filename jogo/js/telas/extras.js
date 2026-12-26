@@ -26,6 +26,8 @@
       const est = { fases: J.feitasTotal(), palavras: d.est.palavras, secretasAntes: d.est.secretasAntes, semDicas: d.est.semDicas, dicas: d.est.dicas, melhor: d.seq.melhor };
       r.innerHTML = `${U.topo(t('premios'))}<main class="rolar"><section class="bloco destaque"><span>${t('sequencia')}</span><h1>${seq === 0 ? t('sequencia0') : seq === 1 ? t('sequencia1') : t('sequenciaN', { n: seq })}</h1>
         <div class="semana">${P.sequencia.map((n, i) => { const k = base + i + 1, on = k <= seq; return `<i class="${on ? 'on' : ''}"><small>${t('diaN', { n: k })}</small>${on ? A.icone('certo') : A.moeda()}<b>${n}</b></i>`; }).join('')}</div></section>
+        <section class="bloco"><h2>${t('presentes')}</h2><p>${t('presentesSobre', { n: C.presentes.cada })}</p><p class="falta-presente">${A.presente()}${J.faltaPresente() === 1 ? t('presenteFalta1') : t('presenteFalta', { n: J.faltaPresente() })}</p>
+          <ul class="linhas">${Object.keys(d.gratis).map((k) => `<li><span>${t('presenteItens.' + k, { n: '' }).replace(/^\s*×\s*/, '')}</span><b>${d.gratis[k]}</b></li>`).join('')}</ul></section>
         <section class="bloco"><h2>${t('numeros')}</h2><div class="nums">${Object.keys(est).map((k) => `<div><b>${est[k]}</b><span>${t('est.' + k)}</span></div>`).join('')}</div></section>
         <section class="bloco"><h2>${t('historico')}</h2>${d.historico.length ? `<ul class="linhas">${d.historico.slice(0, 12).map((x) => ln(t('motivo.' + x.m) + ', ' + dataCurta(CL.datas.dia(new Date(x.q))), '+' + x.n, 1)).join('')}</ul>` : `<p>${t('historicoVazio')}</p>`}</section>
         <section class="bloco"><h2>${t('comoGanhar')}</h2><ul class="linhas">${['fase', 'secreta', 'secretaAntes', 'semDicas', 'capitulo', 'mundo', 'diario'].map((k) => ln(t('motivo.' + k), Array.isArray(P[k]) ? P[k].join(' / ') : P[k], 1)).join('')}</ul></section>
@@ -49,12 +51,13 @@
       const acao = (id, n) => `<button class="item" id="${id}"><b>${t(n)}</b>${A.icone('dir')}</button>`;
       r.innerHTML = `${U.topo(t('ajustes'))}<main class="rolar"><section class="bloco lista">${chave('som', 'som')}${chave('musica', 'musica')}${chave('vibra', 'vibracao')}
         <label class="item"><b>${t('idioma')}</b><select id="idioma">${Object.keys(CL.idiomas).map((k) => `<option value="${k}" ${k === cfg.idioma ? 'selected' : ''}>${CL.idiomas[k].nomeIdioma}</option>`).join('')}</select></label></section>
-        <section class="bloco lista"><button class="item" id="nv"><b>${t('nivel')}</b><span class="chave">${t('nomesNivel')[cfg.nivel - 1]}${A.icone('dir')}</span></button>${acao('aj', 'comoJogar')}${acao('cr', 'creditos')}${acao('pv', 'privacidade')}</section>
+        <section class="bloco lista"><button class="item" id="nv"><b>${t('nivel')}</b><span class="chave">${t('nomesNivel')[cfg.nivel - 1]}${A.icone('dir')}</span></button>${acao('aj', 'comoJogar')}${CL.atualizacao && CL.atualizacao.disponivel() ? acao('atu', 'atuProcurar') : ''}${acao('cr', 'creditos')}${acao('pv', 'privacidade')}</section>
         <section class="bloco lista">${acao('ap', 'apagarTudo')}</section><p class="rodape">${t('versao', { v: C.versao })}. ${t('maisIdiomas')}</p></main>`;
       r.querySelectorAll('[data-c]').forEach((b) => { b.onclick = () => { const k = b.dataset.c; cfg[k] = !cfg[k]; CL.jogador.salvar(); b.setAttribute('aria-checked', cfg[k]); U.$('small', b).textContent = cfg[k] ? t('ligado') : t('desligado'); CL.som.musica(); if (k === 'som') CL.som.tocar('palavra'); if (k === 'vibra') CL.som.vibrar(40); }; });
       U.$('#idioma').onchange = (e) => { cfg.idioma = e.target.value; CL.definirIdioma(cfg.idioma); CL.jogador.salvar(); U.ir('ajustes'); };
       U.$('#nv').onclick = () => CL.escolherNivel(cfg.nivel, () => U.ir('ajustes'));
       U.$('#aj').onclick = CL.mostrarAjuda;
+      if (U.$('#atu')) U.$('#atu').onclick = () => CL.atualizacao.procurar(true);
       U.$('#cr').onclick = () => texto(t('creditos'), t('textoCreditos'));
       U.$('#pv').onclick = () => texto(t('privacidade'), t('textoPrivacidade'));
       U.$('#ap').onclick = () => U.confirmar({ titulo: t('apagarPergunta'), texto: t('apagarSobre'), sim: t('apagarSim'), perigo: true, acao: () => { CL.jogador.apagarTudo(); U.ir('inicio'); U.avisar(t('apagado')); } });

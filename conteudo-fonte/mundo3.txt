@@ -1,199 +1,190 @@
 mundo n3 | Oficina dos Mestres | Conexões difíceis para quem já viu de tudo | oficina
 
+# Cada fase é uma torre: todas as respostas com o mesmo número de letras (4 a 10), de 4 a 8 perguntas.
+
 capitulo Engrenagens
-fase JUSTIÇA | É representada por uma mulher de olhos vendados
-CALOR | Passa do corpo quente para o corpo frio | Dá vontade de ligar o ventilador | Não é o mesmo que temperatura: só existe em trânsito | Física
-JORNAL | Publicação diária vendida na banca | No dia seguinte, embrulha peixe | Watergate foi revelado por um, o Washington Post | Comunicação
-SAARA | Maior deserto quente do mundo | Fica no norte da África | Também é um centro de comércio popular no Rio | Geografia
-INSULINA | Hormônio que controla o açúcar no sangue | Falta a muitos diabéticos | É produzida no pâncreas e foi isolada em 1921 | Medicina
-COOKIE | Arquivo que o site guarda no navegador | Também é um biscoito com gotas | Aquele aviso de "aceitar todos" fala dele | Tecnologia
-TORÁ | Livro sagrado do judaísmo | É lida em rolos na sinagoga | Corresponde aos cinco primeiros livros da Bíblia | Religião
-MANDELA | Sul-africano que lutou contra o apartheid | Ficou preso por 27 anos | Dividiu o Nobel da Paz com De Klerk em 1993 | História
-fase ANEMIA | Falta de glóbulos vermelhos ou de ferro no sangue
-PÓLVORA | Invenção chinesa usada em fogos de artifício | Explode | Alquimistas chineses a acharam buscando a imortalidade | Invenções
-NIEMEYER | Arquiteto das curvas de Brasília | Oscar era seu primeiro nome | Projetou a Igreja da Pampulha e viveu 104 anos | Arquitetura
-FUNGO | Grupo dos mofos e das leveduras | Causa micose na pele | Está mais próximo dos animais que das plantas na árvore da vida | Biologia
-DAMA | Peça mais poderosa do xadrez | Também é uma mulher educada | Com o plural, vira outro jogo de tabuleiro | Jogos
+fase IDEAL | Causa pela qual se luta; também é o par perfeito
+LESTE | Lado onde o Sol nasce | É o oposto do oeste | Do Muro de Berlim para lá, ficava o bloco soviético | Geografia
+DRONE | Aeronave pequena pilotada à distância | Faz imagens aéreas de casamentos | Em inglês, seu nome significa zangão | Jogos
 UMAMI | O quinto gosto básico | O nome é japonês | Glutamato, parmesão e cogumelos o provocam | Culinária
-EXPANSÃO | Crescimento; o universo está em constante | É o contrário de contração | Movimento do universo revelado pelo desvio para o vermelho | Astronomia
-fase NOTÍCIA | O que o repórter apura
-PIPOCA | Milho que estoura na panela | Vai bem com cinema | Em tupi, significa algo como "pele estourada" | Português
 PRIMO | Número divisível só por 1 e por ele mesmo | Também é o filho do tio | O 2 é o único par desse tipo | Matemática
 ZINCO | Material de telhas e de barracões | Seu símbolo é Zn | O óxido dele protege a pele do sol; galvanizar é cobrir de quê? | Química
-GOOGLE | Buscador mais usado do mundo | É dono do YouTube | O nome é um trocadilho com 1 seguido de cem zeros | Tecnologia
-COLOMBO | Chegou à América em 1492 | Cristóvão era seu primeiro nome | Morreu achando que tinha alcançado as Índias | História
-LESTE | Lado onde o Sol nasce | É o oposto do oeste | Do Muro de Berlim para lá, ficava o bloco soviético | Geografia
-CICLONE | Tempestade de ventos que giram | O extratropical atinge o Sul do Brasil | No hemisfério sul, gira no sentido horário | Natureza
-fase OUSADIA | Coragem de arriscar
-PESQUISA | Investigação sobre um assunto | A eleitoral mostra a intenção de voto | A básica busca conhecer; a aplicada, resolver | Ciência
-DRONE | Aeronave pequena pilotada à distância | Faz imagens aéreas de casamentos | Em inglês, seu nome significa zangão | Jogos
-LUZ | Viaja a cerca de 300 mil quilômetros por segundo | Nada é mais rápido que ela | É onda e partícula; "faça-se", disse o Criador | Astronomia
-FUSÍVEL | Queima para proteger a instalação | Está na caixa elétrica do carro | Sacrifica-se derretendo quando a corrente passa do limite | Física
-VATICANO | Menor país do mundo, onde vive o papa | Fica dentro de Roma | É protegido pela Guarda Suíça | Religião
-AQUEDUTO | Obra romana que levava água às cidades | Os Arcos da Lapa foram um | O de Segóvia tem dois andares e nenhum cimento | Invenções
-fase FALAR | Expressar-se com a voz
-CONCHA | Casca dura de moluscos, achada na areia | Na cozinha, serve o feijão | Vênus chega sobre uma na pintura de Botticelli | Natureza
-NILO | Rio que atravessa o Egito | Suas cheias fertilizavam as terras | Heródoto chamou o Egito de dádiva dele | Geografia
-CORREIO | Serviço que entrega cartas e encomendas | O elegante aparece na festa junina | Na internet, o eletrônico aposentou boa parte do seu trabalho | Comunicação
-AÇO | Liga de ferro e carbono | O Super-Homem é o homem de... | O inoxidável leva cromo | Química
-FLEMING | Descobridor da penicilina | Alexander era seu primeiro nome | Notou um mofo matando bactérias em 1928 | Medicina
-CUCO | Pássaro que sai da casinha do relógio de parede | Faz o som do próprio nome | Bota ovos no ninho alheio e também marca as horas | Invenções
 LENIN | Líder da Revolução Russa de 1917 | Seu corpo embalsamado está em Moscou | Vladimir Ulianov ficou conhecido por este nome | História
+FUNGO | Grupo dos mofos e das leveduras | Causa micose na pele | Está mais próximo dos animais que das plantas na árvore da vida | Biologia
+fase FÔLEGO | O que falta a quem corre demais
+FUSÍVEL | Queima para proteger a instalação | Está na caixa elétrica do carro | Sacrifica-se derretendo quando a corrente passa do limite | Física
+COLOMBO | Chegou à América em 1492 | Cristóvão era seu primeiro nome | Morreu achando que tinha alcançado as Índias | História
+PÓLVORA | Invenção chinesa usada em fogos de artifício | Explode | Alquimistas chineses a acharam buscando a imortalidade | Invenções
+FLEMING | Descobridor da penicilina | Alexander era seu primeiro nome | Notou um mofo matando bactérias em 1928 | Medicina
+CORREIO | Serviço que entrega cartas e encomendas | O elegante aparece na festa junina | Na internet, o eletrônico aposentou boa parte do seu trabalho | Comunicação
+CICLONE | Tempestade de ventos que giram | O extratropical atinge o Sul do Brasil | No hemisfério sul, gira no sentido horário | Natureza
+fase NOTÍCIA | O que o repórter apura
+VATICANO | Menor país do mundo, onde vive o papa | Fica dentro de Roma | É protegido pela Guarda Suíça | Religião
+NIEMEYER | Arquiteto das curvas de Brasília | Oscar era seu primeiro nome | Projetou a Igreja da Pampulha e viveu 104 anos | Arquitetura
+PESQUISA | Investigação sobre um assunto | A eleitoral mostra a intenção de voto | A básica busca conhecer; a aplicada, resolver | Ciência
+AQUEDUTO | Obra romana que levava água às cidades | Os Arcos da Lapa foram um | O de Segóvia tem dois andares e nenhum cimento | Invenções
+INSULINA | Hormônio que controla o açúcar no sangue | Falta a muitos diabéticos | É produzida no pâncreas e foi isolada em 1921 | Medicina
+EXPANSÃO | Crescimento; o universo está em constante | É o contrário de contração | Movimento do universo revelado pelo desvio para o vermelho | Astronomia
+fase ANEMIA | Falta de glóbulos vermelhos ou de ferro no sangue
+GOOGLE | Buscador mais usado do mundo | É dono do YouTube | O nome é um trocadilho com 1 seguido de cem zeros | Tecnologia
+ALARME | Toca para acordar ou avisar perigo | A função soneca o adia | Quem grita "lobo!" sem haver lobo dá um falso | Invenções
+PIPOCA | Milho que estoura na panela | Vai bem com cinema | Em tupi, significa algo como "pele estourada" | Português
+JORNAL | Publicação diária vendida na banca | No dia seguinte, embrulha peixe | Watergate foi revelado por um, o Washington Post | Comunicação
+CONCHA | Casca dura de moluscos, achada na areia | Na cozinha, serve o feijão | Vênus chega sobre uma na pintura de Botticelli | Natureza
+CÂMBIO | Troca de moedas de países diferentes | No carro, tem marchas | Pode ser fixo ou flutuante; a casa que o faz vende dólar | Economia
+fase OLIMPO | Monte onde moravam os deuses
+OURO | Metal amarelo da medalha de primeiro lugar | Nem tudo que reluz é | Seu símbolo é Au, e a Serra Pelada ficou famosa por ele | Natureza
+ROBÔ | Máquina que executa tarefas sozinha | Existe até um que aspira a casa | O nome veio de uma peça tcheca de 1920 e lembra trabalho forçado | Português
+PROA | Parte da frente do barco | É o oposto da popa | Jack e Rose abriram os braços nela | Mar e navios
+DAMA | Peça mais poderosa do xadrez | Também é uma mulher educada | Com o plural, vira outro jogo de tabuleiro | Jogos
+TORÁ | Livro sagrado do judaísmo | É lida em rolos na sinagoga | Corresponde aos cinco primeiros livros da Bíblia | Religião
+NILO | Rio que atravessa o Egito | Suas cheias fertilizavam as terras | Heródoto chamou o Egito de dádiva dele | Geografia
+CUCO | Pássaro que sai da casinha do relógio de parede | Faz o som do próprio nome | Bota ovos no ninho alheio e também marca as horas | Invenções
 
 capitulo Peças soltas
-fase PLACAR | Mostra quantos pontos cada lado fez
-PALMO | Medida feita com a mão aberta | Vai do polegar ao dedo mínimo | "Sete deles debaixo da terra" é a cova | Matemática
-FERMENTO | Faz a massa crescer | O biológico é um ser vivo | Libera o gás carbônico que forma as bolhas do pão | Culinária
-CAFUNÉ | Carinho feito na cabeça | Dá sono em muita gente | Palavra de origem africana, difícil de traduzir em outros idiomas | Português
-VOLT | Unidade de tensão elétrica | As casas usam 127 ou 220 | Corrente vezes resistência, na lei de Ohm, resulta nesta unidade | Física
-CHATBOT | Programa que conversa por texto | O ChatGPT é um | ELIZA, de 1966, foi o pioneiro | Tecnologia
-VÁCUO | Ausência total de ar | A embalagem de café costuma ter | A natureza o abomina, dizia Aristóteles | Astronomia
-fase IDEAL | Causa pela qual se luta; também é o par perfeito
-AMUNDSEN | Norueguês, primeiro a chegar ao polo Sul | Roald era seu primeiro nome | Venceu a corrida contra o inglês Scott em 1911 | História
-PROA | Parte da frente do barco | É o oposto da popa | Jack e Rose abriram os braços nela | Mar e navios
-KASPAROV | Enxadrista russo que enfrentou o Deep Blue | Garry é seu primeiro nome | Perdeu para um computador da IBM em 1997 | Jogos
-OURO | Metal amarelo da medalha de primeiro lugar | Nem tudo que reluz é | Seu símbolo é Au, e a Serra Pelada ficou famosa por ele | Natureza
-PANDEMIA | Epidemia que se espalha pelo mundo | A de covid-19 começou em 2020 | Gripe Espanhola e Peste Negra são exemplos | Medicina
-CÂMBIO | Troca de moedas de países diferentes | No carro, tem marchas | Pode ser fixo ou flutuante; a casa que o faz vende dólar | Economia
-PÊNDULO | Peso que balança de um lado para o outro | Foucault usou um para mostrar o giro da Terra | Galileu notou sua regularidade; Umberto Eco fez dele um romance | Invenções
-fase PRÊMIO | O Nobel é um dos mais importantes
-ISLÂNDIA | Ilha europeia de vulcões e gêiseres | Sua capital é Reykjavik | Seu nome significa terra do gelo | Geografia
-BITCOIN | A criptomoeda mais conhecida | Não tem notas nem banco central | Foi criada por alguém que assina Satoshi Nakamoto | Tecnologia
-LÂMPADA | Ilumina e simboliza uma ideia | A do gênio realiza três desejos | Há uma acesa desde 1901 em um quartel da Califórnia | Física
-CÉLULA | Menor unidade dos seres vivos | O tronco dela é usado em pesquisas | Robert Hooke a batizou ao observar cortiça no microscópio | Biologia
-ÓRION | Constelação do caçador, onde estão as Três Marias | Betelgeuse faz parte dela | Seu cinturão alinha Mintaka, Alnilam e Alnitak | Astronomia
-ROBÔ | Máquina que executa tarefas sozinha | Existe até um que aspira a casa | O nome veio de uma peça tcheca de 1920 e lembra trabalho forçado | Português
-fase LUGAR | Local, ponto ou posição
-ALARME | Toca para acordar ou avisar perigo | A função soneca o adia | Quem grita "lobo!" sem haver lobo dá um falso | Invenções
-RÉGUA | Serve para medir e traçar linhas retas | Faz parte do material escolar | Com ela e o compasso, os gregos faziam geometria | Matemática
-SELO | Vai colado no envelope | O brasileiro Olho de Boi é raríssimo | O Penny Black foi o primeiro do mundo | Comunicação
-ARGILA | Barro usado para fazer potes | É a matéria-prima do oleiro | Os sumérios escreviam nela; o Egito fazia tijolos com ela | Natureza
-GUEVARA | Revolucionário argentino conhecido como Che | Estampa camisetas até hoje | Viajou de moto pela América do Sul antes da Revolução Cubana | História
-CONSOLE | Aparelho como PlayStation e Xbox | É ligado à TV para jogar | O Mega Drive e o Super Nintendo disputaram uma guerra deles | Jogos
-NAVIO | Grande embarcação de cruzeiros e de carga | O Titanic era um | O Negreiro é poema de Castro Alves | Mar e navios
-fase CRÍTICA | Avaliação publicada depois da estreia
-COBRE | Material avermelhado dos fios elétricos | Seu símbolo é Cu | A Estátua da Liberdade é verde porque ele oxidou | Química
-LINUX | Sistema operacional do pinguim | É gratuito e de código aberto | Nasceu em 1991 pelas mãos de um estudante finlandês | Tecnologia
-COPÉRNICO | Polonês que pôs o Sol no centro do sistema | Sua teoria é o heliocentrismo | Publicou sua teoria no ano em que morreu, 1543 | Astronomia
+fase FALAR | Expressar-se com a voz
 CHOQUE | Descarga que o corpo leva ao tocar em parte energizada | Também é um susto forte | O cultural atinge quem se muda para outro país | Física
-ESTUFA | Efeito que mantém a Terra aquecida | Também é casa de vidro para plantas | Sem este efeito natural, a média da Terra seria de -18 °C | Natureza
-ERA | A do Gelo foi muito fria | É sinônimo de época | Mesozoica e Cenozoica são exemplos; também começa os contos de fadas | Biologia
+COOKIE | Arquivo que o site guarda no navegador | Também é um biscoito com gotas | Aquele aviso de "aceitar todos" fala dele | Tecnologia
+ARGILA | Barro usado para fazer potes | É a matéria-prima do oleiro | Os sumérios escreviam nela; o Egito fazia tijolos com ela | Natureza
+HUBBLE | Dá nome ao telescópio espacial lançado em 1990 | O astrônomo mostrou que o universo se expande | Provou que Andrômeda era outra galáxia, fora da nossa | Astronomia
+CÉLULA | Menor unidade dos seres vivos | O tronco dela é usado em pesquisas | Robert Hooke a batizou ao observar cortiça no microscópio | Biologia
+CAFUNÉ | Carinho feito na cabeça | Dá sono em muita gente | Palavra de origem africana, difícil de traduzir em outros idiomas | Português
+fase MELODIA | A parte da música que se assobia
+PÊNDULO | Peso que balança de um lado para o outro | Foucault usou um para mostrar o giro da Terra | Galileu notou sua regularidade; Umberto Eco fez dele um romance | Invenções
+BITCOIN | A criptomoeda mais conhecida | Não tem notas nem banco central | Foi criada por alguém que assina Satoshi Nakamoto | Tecnologia
+MANDELA | Sul-africano que lutou contra o apartheid | Ficou preso por 27 anos | Dividiu o Nobel da Paz com De Klerk em 1993 | História
+ALGODÃO | Fibra branca usada em tecidos e curativos | O doce se come no parque | O nome vem do árabe al-qutun | Português
+LÂMPADA | Ilumina e simboliza uma ideia | A do gênio realiza três desejos | Há uma acesa desde 1901 em um quartel da Califórnia | Física
+fase PLACAR | Mostra quantos pontos cada lado fez
+ÓRION | Constelação do caçador, onde estão as Três Marias | Betelgeuse faz parte dela | Seu cinturão alinha Mintaka, Alnilam e Alnitak | Astronomia
+NAVIO | Grande embarcação de cruzeiros e de carga | O Titanic era um | O Negreiro é poema de Castro Alves | Mar e navios
+CALOR | Passa do corpo quente para o corpo frio | Dá vontade de ligar o ventilador | Não é o mesmo que temperatura: só existe em trânsito | Física
+RAMPA | Plano inclinado usado por cadeirantes e skatistas | Substitui a escada | Teria ajudado a erguer as pirâmides | Invenções
+SAARA | Maior deserto quente do mundo | Fica no norte da África | Também é um centro de comércio popular no Rio | Geografia
+PALMO | Medida feita com a mão aberta | Vai do polegar ao dedo mínimo | "Sete deles debaixo da terra" é a cova | Matemática
+VIDRO | Material transparente da janela | É feito de areia derretida | Cinderela perdeu um sapato feito dele | Química
+fase OUSADIA | Coragem de arriscar
+AMUNDSEN | Norueguês, primeiro a chegar ao polo Sul | Roald era seu primeiro nome | Venceu a corrida contra o inglês Scott em 1911 | História
+FERMENTO | Faz a massa crescer | O biológico é um ser vivo | Libera o gás carbônico que forma as bolhas do pão | Culinária
+PANDEMIA | Epidemia que se espalha pelo mundo | A de covid-19 começou em 2020 | Gripe Espanhola e Peste Negra são exemplos | Medicina
+ALUMÍNIO | Material leve das latinhas | O Brasil recicla quase todo ele | Já foi mais caro que ouro; Napoleão III tinha talheres dele | Química
+ISLÂNDIA | Ilha europeia de vulcões e gêiseres | Sua capital é Reykjavik | Seu nome significa terra do gelo | Geografia
+KASPAROV | Enxadrista russo que enfrentou o Deep Blue | Garry é seu primeiro nome | Perdeu para um computador da IBM em 1997 | Jogos
+ENCHENTE | Inundação das ruas | Acontece quando o rio transborda | Em 2024, uma histórica parou Porto Alegre | Natureza
+fase JUSTIÇA | É representada por uma mulher de olhos vendados
+TURBINA | Gira com a água ou o vento para gerar energia | O avião a jato também tem | Whittle patenteou a do avião a jato em 1930 | Invenções
+CHATBOT | Programa que conversa por texto | O ChatGPT é um | ELIZA, de 1966, foi o pioneiro | Tecnologia
+BARROCO | Estilo das igrejas de Ouro Preto | Aleijadinho é seu grande nome no Brasil | Movimento de contrastes; Gregório de Matos o representa nas letras | Arquitetura
+CONSOLE | Aparelho como PlayStation e Xbox | É ligado à TV para jogar | O Mega Drive e o Super Nintendo disputaram uma guerra deles | Jogos
+GUEVARA | Revolucionário argentino conhecido como Che | Estampa camisetas até hoje | Viajou de moto pela América do Sul antes da Revolução Cubana | História
+AZULEJO | Ladrilho que reveste paredes | É tradição em Portugal | Apesar do som, o nome vem do árabe "pedrinha polida", não de uma cor | Português
 
 capitulo Alta tensão
-fase LHAMA | Animal peludo típico dos Andes
-BALSA | Leva carros de uma margem à outra | Também é uma madeira muito leve | A Kon-Tiki, de Heyerdahl, cruzou o Pacífico assim | Mar e navios
-ALGODÃO | Fibra branca usada em tecidos e curativos | O doce se come no parque | O nome vem do árabe al-qutun | Português
-PULSO | Parte do braço onde se usa o relógio | Nele se sentem os batimentos | O dos médicos conta batimentos; o do líder é firme | Invenções
-MINUTO | A hora tem sessenta | A partida de futebol tem noventa | Há 1.440 por dia, e o de silêncio é uma homenagem | Matemática
-CARTA | Mensagem em papel, dentro do envelope | O baralho tem 52 | A de Caminha é tida como certidão de nascimento do país | Comunicação
-MURO | O de Berlim caiu em 1989 | Separa terrenos | Chamado de "da vergonha", dividiu uma capital por 28 anos | História
-GANESHA | Deus hindu com cabeça de elefante | É invocado para afastar obstáculos | Filho de Shiva e Parvati | Religião
-fase SECA | Longo período sem chuva
-TURBINA | Gira com a água ou o vento para gerar energia | O avião a jato também tem | Whittle patenteou a do avião a jato em 1930 | Invenções
-FIO | Conduz a eletricidade | O dental limpa entre os dentes | O de Ariadne levava à saída do labirinto | Física
-EVEREST | Montanha mais alta do mundo | Fica no Himalaia | Hillary e Norgay chegaram ao topo em 1953 | Geografia
-SUDOKU | Quebra-cabeça de números em grade 9 por 9 | O nome é japonês | Não exige conta: só não pode repetir algarismo | Jogos
-ENCHENTE | Inundação das ruas | Acontece quando o rio transborda | Em 2024, uma histórica parou Porto Alegre | Natureza
+fase LUGAR | Local, ponto ou posição
+VÁCUO | Ausência total de ar | A embalagem de café costuma ter | A natureza o abomina, dizia Aristóteles | Astronomia
+CASCO | Parte do barco que fica na água | A tartaruga também tem um | O do cavalo leva ferradura; o do Titanic, um iceberg abriu | Mar e navios
+RÉGUA | Serve para medir e traçar linhas retas | Faz parte do material escolar | Com ela e o compasso, os gregos faziam geometria | Matemática
 PROVA | Evidência que confirma algo | Na escola, vale nota | O ônus dela cabe a quem acusa | Ciência
-fase RAZÃO | Faculdade de pensar; quem está certo a tem
-MÉDIA | Soma dos valores dividida pela quantidade | Também é um café com leite | Um único milionário na sala a distorce | Matemática
-BARROCO | Estilo das igrejas de Ouro Preto | Aleijadinho é seu grande nome no Brasil | Movimento de contrastes; Gregório de Matos o representa nas letras | Arquitetura
-VIDRO | Material transparente da janela | É feito de areia derretida | Cinderela perdeu um sapato feito dele | Química
-AZULEJO | Ladrilho que reveste paredes | É tradição em Portugal | Apesar do som, o nome vem do árabe "pedrinha polida", não de uma cor | Português
-HUBBLE | Dá nome ao telescópio espacial lançado em 1990 | O astrônomo mostrou que o universo se expande | Provou que Andrômeda era outra galáxia, fora da nossa | Astronomia
-ADA | Lovelace, considerada a primeira programadora | O nome é igual de trás para a frente | Era filha do poeta Lord Byron | Tecnologia
-MAMUTE | Parente peludo e já extinto do elefante | Tinha enormes presas curvas | Os últimos viveram na ilha Wrangel, já no tempo das pirâmides | Biologia
-fase MELODIA | A parte da música que se assobia
+COBRE | Material avermelhado dos fios elétricos | Seu símbolo é Cu | A Estátua da Liberdade é verde porque ele oxidou | Química
+NORTE | Direção oposta ao sul | A agulha imantada aponta para lá | Quem se perde na vida perde o seu | Geografia
+LINUX | Sistema operacional do pinguim | É gratuito e de código aberto | Nasceu em 1991 pelas mãos de um estudante finlandês | Tecnologia
+fase PRÊMIO | O Nobel é um dos mais importantes
 VOLUME | Espaço ocupado por um corpo | No controle remoto, regula o som | Arquimedes descobriu como medi-lo na banheira e gritou "Eureca!" | Física
 AVATAR | Figura que representa o jogador | Também é filme de James Cameron | Em sânscrito, é a descida de um deus à Terra | Jogos
-EÓLICA | Energia dos ventos | O nome vem do deus grego Éolo | O Nordeste lidera sua geração no Brasil | Invenções
-KENNEDY | Presidente americano morto em Dallas | John era seu primeiro nome | Prometeu a Lua até o fim dos anos 60 e não viu o feito | História
-OZÔNIO | Gás da camada que filtra os raios ultravioleta | Tinha um buraco sobre a Antártida | Formado por três átomos de oxigênio | Natureza
-SUBMARINO | Embarcação que viaja debaixo da água | Usa periscópio; o dos Beatles é amarelo | O Nautilus, do Capitão Nemo, é um | Mar e navios
-fase FÔLEGO | O que falta a quem corre demais
-NORTE | Direção oposta ao sul | A agulha imantada aponta para lá | Quem se perde na vida perde o seu | Geografia
-LEI | A da Gravidade nunca é revogada | O Congresso também faz e vota | A de Murphy diz que o que pode dar errado dará | Ciência
-ALUMÍNIO | Material leve das latinhas | O Brasil recicla quase todo ele | Já foi mais caro que ouro; Napoleão III tinha talheres dele | Química
-FÓSSIL | Resto ou vestígio de ser antigo preservado na rocha | É o que o paleontólogo procura | Luzia, encontrada em Minas Gerais, é um | Biologia
-PITÁGORAS | Grego da soma dos quadrados dos catetos | Foi filósofo e matemático | Seus seguidores acreditavam que tudo é número | Matemática
-BACKUP | Cópia de segurança dos arquivos | Deve ficar em outro lugar | A regra 3-2-1 ensina a fazer | Tecnologia
 VACINA | Estimula a defesa do corpo contra uma doença | O Zé Gotinha faz campanha por ela | Seu nome vem de vaca; no Rio, causou revolta em 1904 | Medicina
+BACKUP | Cópia de segurança dos arquivos | Deve ficar em outro lugar | A regra 3-2-1 ensina a fazer | Tecnologia
+MINUTO | A hora tem sessenta | A partida de futebol tem noventa | Há 1.440 por dia, e o de silêncio é uma homenagem | Matemática
+ESTUFA | Efeito que mantém a Terra aquecida | Também é casa de vidro para plantas | Sem este efeito natural, a média da Terra seria de -18 °C | Natureza
+MAMUTE | Parente peludo e já extinto do elefante | Tinha enormes presas curvas | Os últimos viveram na ilha Wrangel, já no tempo das pirâmides | Biologia
+fase LHAMA | Animal peludo típico dos Andes
+MURO | O de Berlim caiu em 1989 | Separa terrenos | Chamado de "da vergonha", dividiu uma capital por 28 anos | História
+LAVA | Material incandescente que escorre do vulcão | Antes de sair, chama-se magma | Quando esfria depressa, pode virar basalto ou obsidiana | Natureza
+ERRO | Engano; também faz parte do aprendizado | É o contrário de acerto | Em estatística, tem margem; em latim, é humano | Ciência
+SELO | Vai colado no envelope | O brasileiro Olho de Boi é raríssimo | O Penny Black foi o primeiro do mundo | Comunicação
+VOLT | Unidade de tensão elétrica | As casas usam 127 ou 220 | Corrente vezes resistência, na lei de Ohm, resulta nesta unidade | Física
+HORA | O dia tem vinte e quatro | No horário de verão, adianta-se uma | A do rush irrita; a H é a decisiva | Invenções
+fase SECA | Longo período sem chuva
+PULSO | Parte do braço onde se usa o relógio | Nele se sentem os batimentos | O dos médicos conta batimentos; o do líder é firme | Invenções
+TESTE | Verifica se a ideia funciona | O de carro se chama test drive | O duplo-cego evita que a expectativa influencie o resultado | Ciência
+BALSA | Leva carros de uma margem à outra | Também é uma madeira muito leve | A Kon-Tiki, de Heyerdahl, cruzou o Pacífico assim | Mar e navios
+BISPO | Peça do xadrez que anda na diagonal | Também é um cargo da Igreja | No tabuleiro, nunca muda de cor de casa | Jogos
+CARTA | Mensagem em papel, dentro do envelope | O baralho tem 52 | A de Caminha é tida como certidão de nascimento do país | Comunicação
+MÉDIA | Soma dos valores dividida pela quantidade | Também é um café com leite | Um único milionário na sala a distorce | Matemática
+fase CINEMA | A sétima arte
+GANESHA | Deus hindu com cabeça de elefante | É invocado para afastar obstáculos | Filho de Shiva e Parvati | Religião
+MADEIRA | Material do marceneiro, vem das árvores | Também é uma ilha portuguesa | Pinóquio e o cavalo de Troia eram feitos dela | Química
+KENNEDY | Presidente americano morto em Dallas | John era seu primeiro nome | Prometeu a Lua até o fim dos anos 60 e não viu o feito | História
+EVEREST | Montanha mais alta do mundo | Fica no Himalaia | Hillary e Norgay chegaram ao topo em 1953 | Geografia
+CAVERNA | Abrigo dos homens pré-históricos | Suas paredes guardam pinturas antigas | Platão prendeu nela os homens que só viam sombras | Biologia
 
 capitulo Projeto ousado
-fase LEITOR | Quem devora livros
-LÍQUIDO | Estado da água na torneira | Toma a forma do recipiente | O mercúrio é o único metal assim à temperatura ambiente | Física
-PONTEIRO | Gira no mostrador; há o das horas e o dos minutos | Os modelos digitais não têm | Dois deles se encontram 22 vezes por dia | Invenções
-LAVA | Material incandescente que escorre do vulcão | Antes de sair, chama-se magma | Quando esfria depressa, pode virar basalto ou obsidiana | Natureza
+fase PLATEIA | Público do teatro
+OZÔNIO | Gás da camada que filtra os raios ultravioleta | Tinha um buraco sobre a Antártida | Formado por três átomos de oxigênio | Natureza
+SUDOKU | Quebra-cabeça de números em grade 9 por 9 | O nome é japonês | Não exige conta: só não pode repetir algarismo | Jogos
+TURING | Britânico que ajudou a decifrar a Enigma | O filme O Jogo da Imitação conta sua vida | Propôs um teste para saber se a máquina parece humana | Tecnologia
+KEPLER | Alemão das três leis do movimento dos planetas | Descobriu que as órbitas são elipses | Usou os dados de Tycho Brahe; hoje dá nome a um caçador de exoplanetas | Astronomia
+VIETNÃ | País asiático da guerra que os Estados Unidos perderam | Sua capital é Hanói | Apocalypse Now se passa na guerra travada nele | História
+EÓLICA | Energia dos ventos | O nome vem do deus grego Éolo | O Nordeste lidera sua geração no Brasil | Invenções
+FÓSSIL | Resto ou vestígio de ser antigo preservado na rocha | É o que o paleontólogo procura | Luzia, encontrada em Minas Gerais, é um | Biologia
+fase RUÍNAS | Restos de construções antigas
+PITÁGORAS | Grego da soma dos quadrados dos catetos | Foi filósofo e matemático | Seus seguidores acreditavam que tudo é número | Matemática
+TELÉGRAFO | Enviava mensagens por fio, em sinais elétricos | Usava o código de pontos e traços | Marechal Rondon instalou suas linhas pelo interior do Brasil | Comunicação
+WOODSTOCK | Festival de rock de 1969 | Teve paz, amor e lama | Snoopy tem um amigo passarinho com esse nome | Música
+COPÉRNICO | Polonês que pôs o Sol no centro do sistema | Sua teoria é o heliocentrismo | Publicou sua teoria no ano em que morreu, 1543 | Astronomia
+SUBMARINO | Embarcação que viaja debaixo da água | Usa periscópio; o dos Beatles é amarelo | O Nautilus, do Capitão Nemo, é um | Mar e navios
+ANTIVÍRUS | Programa que remove pragas do computador | O Windows já traz um | Compara arquivos com assinaturas conhecidas | Tecnologia
+fase RAZÃO | Faculdade de pensar; quem está certo a tem
+ESCALA | Relação entre o tamanho no mapa e o real | Na música, vai de dó a si | Pode ser 1:100.000, Richter ou parada de avião | Geografia
+HACKER | Pessoa que invade ou testa sistemas | Nem sempre é criminoso | O de chapéu branco ajuda empresas a se proteger | Tecnologia
+GANDHI | Líder indiano da resistência sem violência | Era chamado de Mahatma | Em 1930, caminhou até o mar em protesto contra o imposto do sal | História
+PÉROLA | Joia formada dentro da ostra | Geralmente é branca, redonda e brilhante | Defesa da ostra contra um grão intruso; brinco em quadro de Vermeer | Natureza
 HALLEY | Inglês que previu a volta de um cometa famoso | O cometa passa a cada 76 anos, mais ou menos | Convenceu Newton a publicar sua obra-prima | Astronomia
 OSSADA | Conjunto de ossos de um esqueleto | É o que resta do animal morto | O paleontólogo a monta como um quebra-cabeça | Biologia
-GANDHI | Líder indiano da resistência sem violência | Era chamado de Mahatma | Em 1930, caminhou até o mar em protesto contra o imposto do sal | História
-fase REGIÃO | O Brasil tem cinco: Norte, Sul, Nordeste...
-HACKER | Pessoa que invade ou testa sistemas | Nem sempre é criminoso | O de chapéu branco ajuda empresas a se proteger | Tecnologia
-BÚSSOLA | Instrumento de agulha imantada que mostra a direção | Ajudou os navegadores das caravelas | Invenção chinesa que obedece ao campo magnético da Terra | Geografia
-ROCHA | Pedra grande; o granito é um tipo | Forma as montanhas | Pode ser ígnea, sedimentar ou metamórfica | Natureza
-TELÉGRAFO | Enviava mensagens por fio, em sinais elétricos | Usava o código de pontos e traços | Marechal Rondon instalou suas linhas pelo interior do Brasil | Comunicação
-TESTE | Verifica se a ideia funciona | O de carro se chama test drive | O duplo-cego evita que a expectativa influencie o resultado | Ciência
-USINA | Itaipu é uma, movida a água | Também produz açúcar e álcool | Angra dos Reis tem as únicas nucleares do país | Invenções
-EUCLIDES | Grego considerado pai da geometria | Tem o mesmo nome do autor de Os Sertões | Escreveu Os Elementos, em Alexandria | Matemática
-fase PLATEIA | Público do teatro
-WOODSTOCK | Festival de rock de 1969 | Teve paz, amor e lama | Snoopy tem um amigo passarinho com esse nome | Música
-MADEIRA | Material do marceneiro, vem das árvores | Também é uma ilha portuguesa | Pinóquio e o cavalo de Troia eram feitos dela | Química
-KEPLER | Alemão das três leis do movimento dos planetas | Descobriu que as órbitas são elipses | Usou os dados de Tycho Brahe; hoje dá nome a um caçador de exoplanetas | Astronomia
-FUSÃO | Derretimento, em linguagem científica | O gelo faz isso a 0 °C | A nuclear alimenta as estrelas | Física
-SOLAR | Energia captada por painéis no telhado | Vem do astro rei | Tipo de sistema com oito planetas; também é uma mansão antiga | Invenções
-JOYSTICK | Alavanca de comando dos videogames | O nome em inglês começa com alegria | O do Atari tinha um único botão vermelho | Jogos
-fase RUÍNAS | Restos de construções antigas
-ALAVANCA | Barra com que Arquimedes moveria o mundo | A gangorra funciona como uma | Tem fulcro, potência e resistência | Invenções
-MARÉ | Sobe e desce por influência da Lua | Pode ser alta ou baixa | Quando está para peixe, é bom sinal; a de sizígia vem na lua nova | Natureza
 ENZIMA | Proteína que acelera reações no corpo | A lactase é uma | Funciona como chave e fechadura com o substrato | Medicina
-CAVERNA | Abrigo dos homens pré-históricos | Suas paredes guardam pinturas antigas | Platão prendeu nela os homens que só viam sombras | Biologia
-ESCALA | Relação entre o tamanho no mapa e o real | Na música, vai de dó a si | Pode ser 1:100.000, Richter ou parada de avião | Geografia
-TURING | Britânico que ajudou a decifrar a Enigma | O filme O Jogo da Imitação conta sua vida | Propôs um teste para saber se a máquina parece humana | Tecnologia
-GÁS | O de cozinha vem no botijão | O hélio é um deles | O nobre quase não reage; o de efeito estufa preocupa | Física
-fase ESPAÇO | O que fica além da atmosfera
-VIETNÃ | País asiático da guerra que os Estados Unidos perderam | Sua capital é Hanói | Apocalypse Now se passa na guerra travada nele | História
-CASCO | Parte do barco que fica na água | A tartaruga também tem um | O do cavalo leva ferradura; o do Titanic, um iceberg abriu | Mar e navios
-INFINITO | O que não tem fim | Seu símbolo é um oito deitado | Cantor provou que existe mais de um tamanho dele | Matemática
+fase CRÍTICA | Avaliação publicada depois da estreia
+PONTEIRO | Gira no mostrador; há o das horas e o dos minutos | Os modelos digitais não têm | Dois deles se encontram 22 vezes por dia | Invenções
+FIREWALL | Barreira que filtra o tráfego da rede | Em inglês, é parede corta-fogo | Decide quais portas ficam abertas | Tecnologia
 HIPÓTESE | Explicação provisória que ainda será testada | Em inglês, começa com hypo | A do contínuo e a de Riemann ainda desafiam matemáticos | Ciência
-BISPO | Peça do xadrez que anda na diagonal | Também é um cargo da Igreja | No tabuleiro, nunca muda de cor de casa | Jogos
-HORA | O dia tem vinte e quatro | No horário de verão, adianta-se uma | A do rush irrita; a H é a decisiva | Invenções
+JOYSTICK | Alavanca de comando dos videogames | O nome em inglês começa com alegria | O do Atari tinha um único botão vermelho | Jogos
+EUCLIDES | Grego considerado pai da geometria | Tem o mesmo nome do autor de Os Sertões | Escreveu Os Elementos, em Alexandria | Matemática
+fase ESPAÇO | O que fica além da atmosfera
+ROCHA | Pedra grande; o granito é um tipo | Forma as montanhas | Pode ser ígnea, sedimentar ou metamórfica | Natureza
+GLOBO | Representação da Terra em forma de esfera | Gira sobre um suporte na sala de aula | Único mapa que não distorce os continentes | Geografia
+USINA | Itaipu é uma, movida a água | Também produz açúcar e álcool | Angra dos Reis tem as únicas nucleares do país | Invenções
+FUSÃO | Derretimento, em linguagem científica | O gelo faz isso a 0 °C | A nuclear alimenta as estrelas | Física
+PIXEL | Cada pontinho que forma a imagem na tela | Mais deles, mais nitidez | Contração de picture e element | Jogos
 
 capitulo Obra-prima
-fase CINEMA | A sétima arte
-CRISTAL | Mineral transparente, como o quartzo | É também um vidro fino de taças | A estrutura do sal de cozinha é a de um, em cubinhos | Natureza
-SAGAN | Carl, apresentador da série Cosmos | Escreveu Contato e Pálido Ponto Azul | "Somos feitos de poeira de estrelas" é ideia que ele popularizou | Astronomia
-FIREWALL | Barreira que filtra o tráfego da rede | Em inglês, é parede corta-fogo | Decide quais portas ficam abertas | Tecnologia
-RÉPTIL | Classe do jacaré, da cobra e da tartaruga | O lagarto também é um | Tem sangue frio; os pterossauros eram deste grupo | Biologia
-ALCORÃO | Livro sagrado do islamismo | Foi escrito em árabe | Divide-se em 114 suras | Religião
-RAMPA | Plano inclinado usado por cadeirantes e skatistas | Substitui a escada | Teria ajudado a erguer as pirâmides | Invenções
-EBULIÇÃO | A da água ocorre a 100 °C ao nível do mar | Forma bolhas | No Everest, a da água acontece perto dos 70 °C | Física
-fase NOTURNO | Que acontece ou funciona à noite
+fase REGIÃO | O Brasil tem cinco: Norte, Sul, Nordeste...
 ROLDANA | Peça com sulco usada para puxar o balde do poço | Também se chama polia | Se for móvel, reduz o esforço pela metade | Invenções
-DADOS | Informações coletadas em um estudo | No jogo de tabuleiro, têm seis faces | Einstein dizia que Deus não joga | Ciência
-LEGENDA | Explica os símbolos usados no mapa | No filme estrangeiro, traduz as falas | Sem ela, as cores do mapa não dizem nada | Geografia
-SÉCULO | Período de cem anos | Estamos no XXI | O de Péricles foi o auge de Atenas | Matemática
-CONCRETO | Mistura de cimento, areia, pedra e água | O armado leva ferro por dentro | O Panteão de Roma tem a maior cúpula deste material sem armação | Química
-PIXEL | Cada pontinho que forma a imagem na tela | Mais deles, mais nitidez | Contração de picture e element | Jogos
-fase GÍRIA | Linguagem informal de um grupo
-ELVIS | O Rei do Rock | Presley é seu sobrenome | Graceland era sua casa; a tevê já o filmou só da cintura para cima | Música
-ANTIVÍRUS | Programa que remove pragas do computador | O Windows já traz um | Compara arquivos com assinaturas conhecidas | Tecnologia
-SÓLIDO | Estado do gelo e da pedra | Tem forma própria | "Tudo que é assim desmancha no ar", escreveu Marx | Física
-IMPRENSA | Conjunto dos veículos de jornalismo | Também é a letra que não é cursiva | É chamada de quarto poder | Comunicação
-PÉROLA | Joia formada dentro da ostra | Geralmente é branca, redonda e brilhante | Defesa da ostra contra um grão intruso; brinco em quadro de Vermeer | Natureza
 PANGEIA | Supercontinente que reunia todas as terras | Começou a se separar há cerca de 200 milhões de anos | Alfred Wegener a imaginou ao ver a África encaixar no Brasil | Biologia
-PILHA | Alimenta o controle remoto | A palito é a AAA | A de Volta empilhava discos de zinco e cobre | Invenções
-fase DISCO | Guarda arquivos no computador; o de vinil guarda músicas
-JANGADA | Barco de pesca típico do Ceará | É feita de troncos e tem uma vela | Dragão do Mar parou o transporte de escravizados feito nela | Mar e navios
+BÚSSOLA | Instrumento de agulha imantada que mostra a direção | Ajudou os navegadores das caravelas | Invenção chinesa que obedece ao campo magnético da Terra | Geografia
 GALILEU | Italiano que observou as luas de Júpiter em 1610 | Foi julgado por defender que a Terra se move | "E, no entanto, ela se move", teria murmurado | Astronomia
-ERRO | Engano; também faz parte do aprendizado | É o contrário de acerto | Em estatística, tem margem; em latim, é humano | Ciência
-CORDA | Usada no cabo de guerra | O violão tem seis | Teoria da física que imagina partículas como fios vibrantes | Invenções
-SENSOR | Detecta movimento, luz ou calor | O da porta do shopping faz ela abrir | O LIDAR e o de presença são exemplos | Jogos
-GLOBO | Representação da Terra em forma de esfera | Gira sobre um suporte na sala de aula | Único mapa que não distorce os continentes | Geografia
-fase OLIMPO | Monte onde moravam os deuses
-PRESSÃO | Na panela, faz o feijão cozinhar mais rápido | O pneu é calibrado de acordo com ela | É medida em pascal, e Bowie a cantou com o Queen | Física
+LÍQUIDO | Estado da água na torneira | Toma a forma do recipiente | O mercúrio é o único metal assim à temperatura ambiente | Física
+ALCORÃO | Livro sagrado do islamismo | Foi escrito em árabe | Divide-se em 114 suras | Religião
+fase GÍRIA | Linguagem informal de um grupo
 PHISHING | Golpe que usa mensagem falsa para roubar dados | Lembra pescaria, em inglês | O e-mail "do banco" com link estranho é um caso típico | Tecnologia
-RODA | Invenção circular que revolucionou o transporte | A gigante fica no parque | Povos da antiga Mesoamérica a usavam em brinquedos, não no transporte | Invenções
-METANO | Gás que o gado libera na digestão | É formado por carbono e hidrogênio | Aquece mais que o CO2; sua fórmula é CH4 | Natureza
+EBULIÇÃO | A da água ocorre a 100 °C ao nível do mar | Forma bolhas | No Everest, a da água acontece perto dos 70 °C | Física
 ASPIRINA | Comprimido famoso contra dor de cabeça | É o ácido acetilsalicílico | Surgiu a partir de uma substância do salgueiro | Medicina
+INFINITO | O que não tem fim | Seu símbolo é um oito deitado | Cantor provou que existe mais de um tamanho dele | Matemática
+CONCRETO | Mistura de cimento, areia, pedra e água | O armado leva ferro por dentro | O Panteão de Roma tem a maior cúpula deste material sem armação | Química
+IMPRENSA | Conjunto dos veículos de jornalismo | Também é a letra que não é cursiva | É chamada de quarto poder | Comunicação
+ALAVANCA | Barra com que Arquimedes moveria o mundo | A gangorra funciona como uma | Tem fulcro, potência e resistência | Invenções
+fase LEITOR | Quem devora livros
 LITRO | Unidade que mede leite e gasolina | Equivale a mil mililitros | Corresponde ao volume de um cubo de dez centímetros de lado | Matemática
+DADOS | Informações coletadas em um estudo | No jogo de tabuleiro, têm seis faces | Einstein dizia que Deus não joga | Ciência
+SOLAR | Energia captada por painéis no telhado | Vem do astro rei | Tipo de sistema com oito planetas; também é uma mansão antiga | Invenções
+SAGAN | Carl, apresentador da série Cosmos | Escreveu Contato e Pálido Ponto Azul | "Somos feitos de poeira de estrelas" é ideia que ele popularizou | Astronomia
+ELVIS | O Rei do Rock | Presley é seu sobrenome | Graceland era sua casa; a tevê já o filmou só da cintura para cima | Música
+fase NOTURNO | Que acontece ou funciona à noite
+SENSOR | Detecta movimento, luz ou calor | O da porta do shopping faz ela abrir | O LIDAR e o de presença são exemplos | Jogos
+RÉPTIL | Classe do jacaré, da cobra e da tartaruga | O lagarto também é um | Tem sangue frio; os pterossauros eram deste grupo | Biologia
+SÉCULO | Período de cem anos | Estamos no XXI | O de Péricles foi o auge de Atenas | Matemática
+METANO | Gás que o gado libera na digestão | É formado por carbono e hidrogênio | Aquece mais que o CO2; sua fórmula é CH4 | Natureza
+SÓLIDO | Estado do gelo e da pedra | Tem forma própria | "Tudo que é assim desmancha no ar", escreveu Marx | Física
+fase DISCO | Guarda arquivos no computador; o de vinil guarda músicas
 BEATLES | Banda de John, Paul, George e Ringo | Eram de Liverpool | Atravessaram a faixa de pedestres na capa de Abbey Road | Música
+LEGENDA | Explica os símbolos usados no mapa | No filme estrangeiro, traduz as falas | Sem ela, as cores do mapa não dizem nada | Geografia
+CRISTAL | Mineral transparente, como o quartzo | É também um vidro fino de taças | A estrutura do sal de cozinha é a de um, em cubinhos | Natureza
+JANGADA | Barco de pesca típico do Ceará | É feita de troncos e tem uma vela | Dragão do Mar parou o transporte de escravizados feito nela | Mar e navios
+PRESSÃO | Na panela, faz o feijão cozinhar mais rápido | O pneu é calibrado de acordo com ela | É medida em pascal, e Bowie a cantou com o Queen | Física

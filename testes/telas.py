@@ -13,7 +13,7 @@ SEM = "s=>CL.texto.semAcento(s)"
 def moedas(g): return g.evaluate('CL.jogador.d.moedas')
 def tela(g): return g.evaluate('CL.ui.atual().nome')
 def digitar_palavra(g, p):
-    """Toca na palavra (alternando no cruzamento) e digita só as casas vazias."""
+    """Vai até a pergunta pelas setas e digita só as casas vazias."""
     for _ in range(12):
         if g.inner_text('#pista p >> nth=0') == p['p']: break
         g.tap('[data-passo="1"]')
@@ -51,6 +51,7 @@ with sync_playwright() as pw:
     for _ in p0['r'][1:]: g.tap('.tc[data-k="<"]')
     ok(g.locator('.casa.rasc').count() == 0, 'apagar limpa a palavra')
     digitar_palavra(g, p0); ok(g.locator('.lampadas .on').count() == 1, 'resposta certa acende a palavra')
+    ok(g.locator('.casa.firme').count() > len(p0['r']), 'resposta certa acende letras ligadas em outras perguntas')
     g.wait_for_timeout(800)
     sel = g.locator('.casa.sel').count(); ok(sel >= 3, 'palavra selecionada fica destacada')
     vaga = g.locator('.casa.sel:not(.firme)').first.get_attribute('data-i'); g.tap(f'.casa[data-i="{vaga}"]'); g.tap('.tc[data-k="W"]'); antes = g.evaluate("JSON.stringify(CL.jogador.d.partidas['n1c1f1'])"); foto(g, '04-jogo')

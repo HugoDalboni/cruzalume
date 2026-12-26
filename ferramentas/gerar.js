@@ -21,7 +21,6 @@ function conferirPergunta(onde, r, p, x, m, vistas) {
 
 /* ---------- campanha ---------- */
 const vistas = new Map(), secretas = new Map(), pistas = new Set(); let total = 0; const resumo = [];
-const LIMITES = [[9, 7], [9, 7], [9, 8], [9, 8], [9, 9]];       // [colunas, linhas] por capítulo
 const arquivos = fs.readdirSync(fonte).filter((f) => /^mundo\d+\.txt$/.test(f)).sort((a, b) => parseInt(a.slice(5)) - parseInt(b.slice(5)));
 for (const arq of arquivos) {
   let m, c, f;
@@ -50,19 +49,22 @@ for (const arq of arquivos) {
       fa.bruto.forEach((x) => alvo.forEach((o) => { if (o !== x.r && palavrasDe([x.p, x.x, x.m].join(' ')).includes(T.semAcento(o))) erros.push(`${x.onde}: pista de ${x.r} cita ${o}, da mesma fase`); }));
       resp.forEach((o) => { if (palavrasDe(fa.sec.p).includes(T.semAcento(o))) erros.push(`${fa.onde}: pista da secreta cita ${o}`); });
       if (secretas.has(T.semAcento(resp.join('')))) erros.push(fa.id);
-      const maior = Math.max(...resp.map((r) => [...r].length));
-      let [larg, alt] = LIMITES[Math.min(j, 4)]; let disp = null, sec = null;
-      for (let extra = 0; extra < 4 && !sec; extra++) {
-        for (let t = 0; t < 6 && !sec; t++) {
-          disp = CL.gerador.montar(resp, { larg: Math.min(9, Math.max(larg, maior) + extra), alt: Math.min(10, alt + extra), semente: CL.gerador.hash(fa.id) + t, tentativas: 1500 });
-          if (disp) sec = CL.gerador.marcarSecreta(resp, disp, fa.sec.r, 7 + t);
-        }
+      /* Torre: respostas do mesmo tamanho, uma por linha, ligadas por letras iguais. */
+      const tam = [...new Set(resp.map((r) => [...r].length))], [minL, maxL] = CL.config.torre.linhas;
+      if (tam.length > 1) { erros.push(`${fa.id} (${fa.onde}): as respostas precisam ter o mesmo número de letras (${resp.map((r) => r + ' ' + [...r].length).join(', ')})`); return null; }
+      if (resp.length < minL || resp.length > maxL) { erros.push(`${fa.id} (${fa.onde}): a torre precisa de ${minL} a ${maxL} perguntas, tem ${resp.length}`); return null; }
+      if (tam[0] < 4) { erros.push(`${fa.id} (${fa.onde}): respostas de 3 letras não servem para a torre`); return null; }
+      let disp = null, sec = null;
+      for (let t = 0; t < 8 && !sec; t++) {
+        disp = CL.gerador.montarTorre(resp, { ligacoes: CL.config.torre.ligacoes, semente: CL.gerador.hash(fa.id) + t });
+        if (disp) sec = CL.gerador.marcarSecreta(resp, disp, fa.sec.r, 7 + t);
       }
-      if (!disp) { erros.push(`${fa.id} (${fa.onde}): não consegui cruzar ${resp.join(', ')}`); return null; }
+      if (!disp) { erros.push(`${fa.id} (${fa.onde}): alguma resposta não tem letra em comum com as outras (${resp.join(', ')})`); return null; }
       if (!sec) { erros.push(`${fa.id}: faltam letras para a secreta ${fa.sec.r}`); return null; }
-      resumo.push({ id: fa.id, n: resp.length, larg: disp.larg, alt: disp.alt, x: disp.cruzamentos });
-      return { id: fa.id, dif: Math.min(5, j + 1), larg: disp.larg, alt: disp.alt,
+      resumo.push({ id: fa.id, n: resp.length, larg: disp.larg, alt: disp.alt, x: disp.ligas.length });
+      return { id: fa.id, tipo: 'torre', dif: Math.min(5, j + 1), larg: disp.larg, alt: disp.alt,
         palavras: disp.itens.map((p) => { const o = fa.bruto[p.i]; return { id: 'p' + (p.i + 1), r: o.r, p: o.p, x: o.x, m: o.m, c: o.c, l: p.l, k: p.c, d: p.d }; }),
+        ligas: disp.ligas,
         secreta: { r: fa.sec.r, p: fa.sec.p, celulas: sec } };
     });
   });
@@ -86,4 +88,4 @@ avisos.forEach((a) => console.log('aviso  ' + a));
 if (erros.length) { erros.forEach((e) => console.log('ERRO   ' + e)); console.log(`\n${erros.length} erro(s). Nada incompleto foi publicado.`); process.exit(1); }
 const med = (k) => (resumo.reduce((s, r) => s + r[k], 0) / resumo.length).toFixed(1), mx = (k) => Math.max(...resumo.map((r) => r[k]));
 console.log(`${resumo.length} fases, ${total} perguntas; ${temas.length} temas diários com ${temas.reduce((s, t) => s + t.palavras.length, 0)} perguntas`);
-console.log(`grade máxima ${mx('larg')}x${mx('alt')}, média ${med('larg')}x${med('alt')}, cruzamentos por fase ${med('x')}`);
+console.log(`torre máxima ${mx('larg')} letras x ${mx('alt')} perguntas, média ${med('larg')}x${med('alt')}, ligações por fase ${med('x')}`);

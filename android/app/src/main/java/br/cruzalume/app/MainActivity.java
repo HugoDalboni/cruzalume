@@ -23,7 +23,7 @@ public class MainActivity extends Activity implements View.OnApplyWindowInsetsLi
         s.setDomStorageEnabled(true);
         s.setMediaPlaybackRequiresUserGesture(false);
         s.setTextZoom(100);
-        web.addJavascriptInterface(new Ponte(this), "CruzalumeNativo");
+        web.addJavascriptInterface(new Ponte(this, web), "CruzalumeNativo");
         raiz.addView(web);
         // Do Android 15 em diante o app ocupa a tela toda: afasta das barras do sistema.
         raiz.setOnApplyWindowInsetsListener(this);
