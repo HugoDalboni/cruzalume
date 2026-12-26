@@ -34,11 +34,11 @@ As versões oficiais ficam em *Releases* do GitHub, assinadas sempre com a mesma
 
 1. Aumente `versao` em `jogo/js/nucleo/config.js` (o Gradle tira dali o `versionName` e o `versionCode`).
 2. Escreva `novidades/vX.Y.Z.md` com o que mudou, uma linha por novidade começando com `-`.
-3. Em *Actions > Publicar versão*, toque em *Run workflow*.
+3. Junte as mudanças na `main` e, em *Actions > Publicar versão*, toque em *Run workflow* (ou envie uma tag `vX.Y.Z`).
 
 Link fixo do APK mais novo: `https://github.com/HugoDalboni/cruzalume/releases/latest/download/cruzalume.apk`.
 
-**A chave oficial:** o segredo `CRUZALUME_SENHA` (Settings > Secrets and variables > Actions) guarda uma senha longa. Na primeira publicação, a chave é criada no próprio GitHub e salva em `android/chave-oficial.p12.enc`, trancada com essa senha. **Não apague esse arquivo nem troque a senha**: sem eles, uma versão nova não instala por cima e todo mundo teria que desinstalar (perdendo o progresso).
+**A chave oficial:** o segredo `CRUZALUME_SENHA` (Settings > Secrets and variables > Actions) guarda uma senha longa. Na primeira publicação, a chave é criada no próprio GitHub e salva no ramo `chave-oficial`, trancada com essa senha. **Não apague esse ramo nem troque a senha**: sem eles, uma versão nova não instala por cima e todo mundo teria que desinstalar (perdendo o progresso).
 
 ## Instalar no celular
 Copie o APK, toque nele e permita "instalar apps desconhecidos" para o gerenciador de arquivos. Requer Android 7.0 ou superior. Os APKs de teste (Actions > Testar e gerar APK) usam a chave pública `android/teste.keystore`. As versões publicadas usam a chave oficial, então **não dá para instalar uma por cima da outra**: para trocar de uma para a outra, desinstale antes (o progresso se perde).

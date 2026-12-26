@@ -1,11 +1,13 @@
 # Publica uma versão nova do Cruzalume: APK assinado com a chave oficial, em Releases.
 # Como usar: aumente "versao" em jogo/js/nucleo/config.js, escreva novidades/vX.Y.Z.md,
-# e em Actions > "Publicar versão" toque em Run workflow.
+# e em Actions > "Publicar versão" toque em Run workflow (ou envie uma tag vX.Y.Z).
 # Precisa do segredo CRUZALUME_SENHA (Settings > Secrets and variables > Actions), com 16 caracteres ou mais.
-# Na primeira vez, a chave oficial é criada aqui e guardada em android/chave-oficial.p12.enc, trancada com essa senha.
+# Na primeira vez, a chave oficial é criada aqui e guardada no ramo "chave-oficial" (arquivo chave-oficial.p12.enc),
+# trancada com essa senha. Não apague esse ramo.
 name: Publicar versão
 on:
   workflow_dispatch:
+  push: { tags: ['v*'] }
 permissions: { contents: write }
 concurrency: { group: publicar-versao, cancel-in-progress: false }
 jobs:
@@ -24,22 +26,25 @@ jobs:
         run: |
           V=$(grep -oP "versao: '\K[0-9]+\.[0-9]+\.[0-9]+" jogo/js/nucleo/config.js)
           echo "TAG=v$V" >> "$GITHUB_ENV"
+          if [ "$GITHUB_REF_TYPE" = tag ] && [ "$GITHUB_REF_NAME" != "v$V" ]; then echo "::error::A tag $GITHUB_REF_NAME não bate com versao $V do config.js."; exit 1; fi
           if [ -z "$CRUZALUME_SENHA" ]; then echo "::error::Falta o segredo CRUZALUME_SENHA (Settings > Secrets and variables > Actions)."; exit 1; fi
           if [ ${#CRUZALUME_SENHA} -lt 16 ]; then echo "::error::A senha do segredo CRUZALUME_SENHA precisa ter 16 caracteres ou mais."; exit 1; fi
           if [ ! -f "novidades/v$V.md" ]; then echo "::error::Escreva novidades/v$V.md com o que mudou."; exit 1; fi
           if gh release view "v$V" > /dev/null 2>&1; then echo "::error::A versão v$V já foi publicada. Aumente versao em jogo/js/nucleo/config.js."; exit 1; fi
       - name: Prepara a chave oficial
         run: |
-          K="$RUNNER_TEMP/cruzalume.p12"; E=android/chave-oficial.p12.enc
-          if [ -f "$E" ]; then
-            openssl enc -d -aes-256-cbc -pbkdf2 -iter 1000000 -in "$E" -out "$K" -pass env:CRUZALUME_SENHA
+          K="$RUNNER_TEMP/cruzalume.p12"; E="$RUNNER_TEMP/chave"
+          if git fetch -q origin chave-oficial 2> /dev/null; then
+            git show FETCH_HEAD:chave-oficial.p12.enc > "$E.enc"
+            openssl enc -d -aes-256-cbc -pbkdf2 -iter 1000000 -in "$E.enc" -out "$K" -pass env:CRUZALUME_SENHA
           else
             keytool -genkeypair -storetype PKCS12 -keystore "$K" -storepass:env CRUZALUME_SENHA -keypass:env CRUZALUME_SENHA \
               -alias cruzalume -keyalg RSA -keysize 4096 -validity 36500 -dname "CN=Cruzalume"
-            openssl enc -aes-256-cbc -pbkdf2 -iter 1000000 -salt -in "$K" -out "$E" -pass env:CRUZALUME_SENHA
-            git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add "$E"; git commit -m "Guarda a chave oficial de assinatura, trancada com a senha dos segredos"
-            git push origin "HEAD:$GITHUB_REF_NAME"
+            mkdir -p "$E" && openssl enc -aes-256-cbc -pbkdf2 -iter 1000000 -salt -in "$K" -out "$E/chave-oficial.p12.enc" -pass env:CRUZALUME_SENHA
+            printf '%s\n' '# Chave oficial do Cruzalume' 'Trancada com o segredo CRUZALUME_SENHA. Não apague este ramo: sem ele, versões novas não instalam por cima.' > "$E/LEIAME.md"
+            cd "$E" && git init -q -b chave-oficial && git add . \
+              && git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Chave oficial de assinatura, trancada com a senha dos segredos" \
+              && git push -q "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" chave-oficial
           fi
           echo "CRUZALUME_CHAVE=$K" >> "$GITHUB_ENV"
       - uses: actions/setup-java@v4
