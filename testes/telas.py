@@ -79,7 +79,7 @@ with sync_playwright() as pw:
     resolver_fase(g, f); ok('Secreta adivinhada antes' in g.inner_text('.ganhos'), 'bônus da secreta')
     ok(g.locator('.abriu').count() == 0, 'capítulo 2 ainda fechado'); g.tap('#sair'); ok(tela(g) == 'mapa', 'volta ao mapa'); ok(g.locator('[data-f=n1c2f1]').is_disabled(), 'fase bloqueada não abre')
     g.tap('[data-f=n1c1f3]'); f = g.evaluate("CL.conteudo.achar('n1c1f3').fase"); resolver_fase(g, f); g.wait_for_timeout(700); ok('Mentes curiosas' in g.inner_text('.abriu'), 'terceira fase abre o capítulo 2'); foto(g, '10-desbloqueio'); g.tap('#sair'); ok(g.locator('[data-f=n1c2f1]').is_enabled(), 'capítulo 2 liberado no mapa')
-    g.evaluate("CL.ui.ir('mapa',{mundo:0})"); foto(g, '11-mapa'); g.tap('[data-m="1"]'); ok('Conclua mais' in g.inner_text('.trava'), 'mundo 2 mostra a condição'); foto(g, '12-mundo2'); g.tap('[data-m="2"]'); foto(g, '13-mundo3')
+    g.evaluate("CL.ui.ir('mapa',{mundo:0})"); foto(g, '11-mapa'); g.tap('[data-m="1"]'); ok('Conclua mais' in g.inner_text('.trava'), 'mundo 2 mostra a condição'); foto(g, '12-mundo2'); g.tap('[data-m="2"]'); foto(g, '13-mundo3'); g.tap('[data-m="3"]'); ok('Conclua mais' in g.inner_text('.trava') and 'Mirante' in g.inner_text('.faixa h1'), 'mundo 4 aparece e mostra a condição'); foto(g, '13c-mundo4')
     # níveis
     g.evaluate("CL.ui.ir('mapa',{mundo:0})"); g.tap('#nv'); g.tap('.op-nivel[data-n="3"]'); ok('Difícil' in g.inner_text('#nv'), 'mapa troca a dificuldade')
     g.tap('[data-f=n1c1f4]'); f = g.evaluate("CL.conteudo.achar('n1c1f4').fase"); ok(g.inner_text('#pista p >> nth=0') == f['palavras'][0]['m'], 'difícil usa a pista esperta'); ok(g.locator('.assunto').count() == 0, 'difícil esconde o assunto'); foto(g, '13a-dificil')
@@ -89,6 +89,11 @@ with sync_playwright() as pw:
     g.evaluate("CL.ui.ir('diario')"); foto(g, '14-diario'); g.tap('#jogarD'); f = g.evaluate("CL.jogador.faseDiaria(CL.jogador.hoje())"); foto(g, '15-diario-jogo'); resolver_fase(g, f)
     ok('Desafio do dia' in g.inner_text('.ganhos'), 'diário paga'); m = moedas(g); g.tap('#sair'); ok(tela(g) == 'inicio' and 'Feito' in g.inner_text('[data-ir=diario]'), 'início mostra diário feito'); g.tap('[data-ir=diario]'); ok(g.locator('#jogarD').count() == 0, 'diário não paga de novo'); foto(g, '16-diario-feito')
     g.evaluate("CL.ui.ir('premios')"); foto(g, '17-premios')
+    # desafios da semana
+    g.evaluate("CL.ui.ir('inicio')"); g.tap('[data-ir=semana]'); ok(tela(g) == 'semana' and g.locator('.missoes li').count() == 3, 'semana mostra 3 missões'); foto(g, '17a-semana')
+    g.tap('#jogarS'); f = g.evaluate("CL.jogador.faseSemanal(CL.jogador.semana().k)"); ok(tela(g) == 'jogo' and g.locator('.andar').count() == 8, 'torre da semana tem 8 andares'); foto(g, '17b-semana-jogo'); resolver_fase(g, f)
+    ok('Torre da semana' in g.inner_text('.ganhos'), 'torre da semana paga'); g.tap('#sair'); ok(tela(g) == 'semana' and g.locator('#jogarS').count() == 0, 'torre da semana não paga de novo'); foto(g, '17c-semana-feita')
+    g.evaluate("CL.ui.ir('inicio')"); ok('feitos' in g.inner_text('[data-ir=semana]') or 'Baú' in g.inner_text('[data-ir=semana]'), 'início mostra o progresso da semana'); g.tap('.topo [data-ir=premios]'); ok(tela(g) == 'premios', 'troféu do início abre os prêmios')
     v = g.evaluate("()=>{const s=new Set();for(let i=0;i<150;i++)s.add(JSON.stringify(CL.diario.gerar('2026-12-22')));for(let i=0;i<150;i++)s.add(JSON.stringify(CL.gerador.montar(['MINOTAURO','HAWKING','CHILE','MOUSE','VAR'],{semente:9,tentativas:40}))+'#');return s.size}"); ok(v == 2, 'mesma data gera sempre o mesmo tabuleiro')
     # ajustes persistem
     g.evaluate("CL.ui.ir('ajustes')"); [g.tap(f'[data-c={k}]') for k in ('som', 'musica', 'vibra')]; foto(g, '18-ajustes')
@@ -102,7 +107,7 @@ with sync_playwright() as pw:
     g.evaluate("CL.jogador.d.visto.ajuda=1;CL.jogador.d.visto.nivel=1"); ruim = []; menor = 99; teclas = 99
     for w, h in ((320, 568), (360, 640), (360, 740), (412, 915), (600, 960), (800, 1280)):
         g.set_viewport_size({'width': w, 'height': h})
-        for nome in ('inicio', 'mapa', 'diario', 'premios', 'ajustes'):
+        for nome in ('inicio', 'mapa', 'diario', 'semana', 'premios', 'ajustes'):
             g.evaluate("n=>CL.ui.ir(n)", nome); g.wait_for_timeout(30)
             v = g.evaluate("""()=>{const a=document.querySelector('#app').getBoundingClientRect();return [...document.querySelectorAll('#app button,#app h1,#app h2,#app p,.bt span,.topo b')].filter(e=>{const r=e.getBoundingClientRect();return r.width&&(r.left<a.left-1||r.right>a.right+1)||(e.scrollWidth>e.clientWidth+2&&!e.closest('.topo')&&!e.closest('.no'))}).map(e=>e.className+':'+e.textContent.slice(0,30)).concat(document.querySelector('.menu')&&document.querySelector('.menu').getBoundingClientRect().bottom>innerHeight+1?['menu cortado']:[])}""")
             if v: ruim.append((w, h, nome, v[:3]))
@@ -110,7 +115,7 @@ with sync_playwright() as pw:
           const cs=[...document.querySelectorAll('.casa')].map(e=>e.getBoundingClientRect());m=Math.min(m,...cs.map(c=>Math.min(c.width,c.height)));tk=Math.min(tk,document.querySelector('.tc').getBoundingClientRect().height);
           if(q.top<p.top-1||q.bottom>p.bottom+1||q.left<p.left||q.right>p.right||k.bottom>innerHeight+1||cs.some(c=>Math.abs(c.width-c.height)>1.5))o.push(id);const s=document.querySelector('.secreta div');if(s.getBoundingClientRect().right>document.querySelector('.secreta').getBoundingClientRect().right)o.push(id+' secreta'); const pi=document.querySelector('#pista');for(const p of CL.conteudo.achar(id).fase.palavras.flatMap(p=>[p,{r:p.r+' esperta',p:p.m,c:p.c}])){const d=document.createElement('p');d.textContent=p.p;const as=pi.querySelector('.assunto');if(as&&p.c)as.textContent=p.c;pi.lastElementChild.replaceWith(d);CL.ajustarPista();if(pi.scrollHeight>pi.parentNode.clientHeight)o.push(p.r+' pista')}} return [o,m,tk]}""")
         print(f'      {w}x{h}: menor casa {r[1]:.0f}px, tecla {r[2]:.0f}px'); r[0] and ruim.append((w, h, r[0][:5]))
-    ok(not ruim, 'telas e 60 fases cabem em 6 tamanhos ' + str(ruim or ''))
+    ok(not ruim, 'telas e todas as fases cabem em 6 tamanhos ' + str(ruim or ''))
     if FOTOS:
         g.set_viewport_size({'width': 360, 'height': 640}); g.evaluate("CL.ui.ir('jogo',{id:'n3c4f3'})"); foto(g, '19-pequena'); g.evaluate("CL.ui.ir('jogo',{id:'n2c4f5'})"); foto(g, '20-ceu'); g.evaluate("CL.ui.ir('inicio')"); foto(g, '21-inicio-pequeno')
     c.close()

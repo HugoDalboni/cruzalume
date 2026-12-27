@@ -1,7 +1,7 @@
 /* node --test testes/nucleo.test.js   (não precisa instalar nada) */
 const { test } = require('node:test'), a = require('node:assert/strict'), path = require('path');
 const CL = require('../ferramentas/base');
-['n1', 'n2', 'n3', 'diario'].forEach((f) => require(path.join('..', 'jogo', 'conteudo', f + '.js')));
+['n1', 'n2', 'n3', 'n4', 'diario'].forEach((f) => require(path.join('..', 'jogo', 'conteudo', f + '.js')));
 const T = CL.texto, todas = CL.conteudo.ordem.map((id) => CL.conteudo.achar(id).fase);
 const disco = () => { const m = {}; return { m, ler: (k) => m[k] || null, gravar: (k, v) => { m[k] = v; return true; } }; };
 const jog = (d, hoje) => new CL.Jogador(new CL.Cofre(d || disco()), hoje || (() => '2026-12-21'));
@@ -12,13 +12,13 @@ test('acentuação: aceita sem acento, recusa acento errado', () => {
   for (const [d, c, ok] of [['MACA', 'MAÇÃ', 1], ['maçã', 'MAÇÃ', 1], ['AVIAO', 'AVIÃO', 1], ['CORACAO', 'CORAÇÃO', 1], ['CORAÇAO', 'CORAÇÃO', 1], ['AVO', 'AVÔ', 1], ['AVÓ', 'AVÔ', 0], ['COCÔ', 'COCO', 0], ['ÇASA', 'CASA', 0], ['MACAS', 'MAÇÃ', 0], ['MAPA', 'MAÇÃ', 0]]) a.equal(T.palavraConfere(d, c), !!ok, d + ' x ' + c);
   let c = 'A', v = ''; for (let i = 0; i < 5; i++) { c = T.proximoAcento(c); v += c; } a.equal(v, 'ÁÀÂÃA');
 });
-test('conteúdo: 3 mundos, 4 capítulos, 5 fases, sem resposta nem pista repetida', () => {
-  a.equal(CL.conteudo.mundos.length, 3); CL.conteudo.mundos.forEach((m) => { a.equal(m.capitulos.length, 4); m.capitulos.forEach((c) => a.equal(c.fases.length, 5)); });
+test('conteúdo: 4 mundos, capítulos de 5 fases, sem resposta nem pista repetida', () => {
+  a.equal(CL.conteudo.mundos.length, 4); CL.conteudo.mundos.forEach((m, i) => { if (i < 3) a.equal(m.capitulos.length, 4); a.ok(m.capitulos.length >= 1); m.capitulos.forEach((c) => a.equal(c.fases.length, 5)); });
   const r = todas.flatMap((f) => f.palavras.map((p) => p.r)), p = todas.flatMap((f) => f.palavras.flatMap((x) => [x.p, x.m]));
   todas.forEach((f) => f.palavras.forEach((x) => a.ok(x.p && x.x && x.m && x.c, x.r)));
   a.equal(new Set(r).size, r.length); a.equal(new Set(p).size, p.length);
 });
-test('as 60 torres: mesmo tamanho, ligações com a mesma letra, tudo conectado, secreta correta', () => {
+test('todas as torres: mesmo tamanho, ligações com a mesma letra, tudo conectado, secreta correta', () => {
   todas.forEach((f) => {
     const tab = new CL.Tabuleiro(f); a.equal(f.tipo, 'torre', f.id); a.ok(f.palavras.length >= 6 && f.palavras.length <= 8, f.id);
     f.palavras.forEach((p, i) => { a.equal([...p.r].length, f.larg, f.id + ' ' + p.r); a.equal(p.l, i); a.equal(p.k, 0); a.equal(p.d, 'H'); });
@@ -29,7 +29,7 @@ test('as 60 torres: mesmo tamanho, ligações com a mesma letra, tudo conectado,
     a.equal(tab.secreta.cel.map((i) => T.semAcento(tab.celulas[i].ch)).join(''), T.semAcento(f.secreta.r)); a.equal(new Set(tab.secreta.cel).size, tab.secreta.cel.length);
   });
 });
-test('todas as 60 fases terminam digitando sem acento', () => todas.forEach((f) => { const t = new CL.Tabuleiro(f), ev = resolver(t); a.ok(t.completa && t.secreta.pronta, f.id); a.equal(ev.filter((e) => e.t === 'fim').length, 1); }));
+test('todas as fases terminam digitando sem acento', () => todas.forEach((f) => { const t = new CL.Tabuleiro(f), ev = resolver(t); a.ok(t.completa && t.secreta.pronta, f.id); a.equal(ev.filter((e) => e.t === 'fim').length, 1); }));
 test('resposta certa acende a casa ligada na outra pergunta, e palavra pronta não muda', () => {
   const t = new CL.Tabuleiro(todas[0]), p = t.palavras[0], ev = digitar(t, p.id, T.semAcento(p.r)); a.ok(p.pronta);
   const lib = ev.find((e) => e.t === 'liberou'); a.ok(lib && lib.cel.length >= 1, 'avisa quais casas acenderam');
@@ -77,7 +77,7 @@ test('desbloqueio de capítulos e mundos', () => {
   a.deepEqual(jogar('n1c1f3').abertos, ['n1c2']); let r;
   for (const id of CL.conteudo.ordem.slice(3, CL.config.fasesParaMundo)) r = jogar(id); a.ok(J.mundoAberto(1)); a.deepEqual(r.abertos, ['n2', 'n2c1']); a.ok(!J.capituloAberto(1, 1)); a.ok(!J.mundoAberto(2));
   a.ok(J.d.historico.some((h) => h.m === 'capitulo'));
-  for (const id of CL.conteudo.ordem.slice(CL.config.fasesParaMundo)) jogar(id); a.equal(J.feitasTotal(), 60); a.equal(J.proxima(null), null); a.equal(J.faseContinuar(), null); a.equal(J.d.historico.length, CL.config.historicoMax);
+  for (const id of CL.conteudo.ordem.slice(CL.config.fasesParaMundo)) jogar(id); a.equal(J.feitasTotal(), CL.conteudo.ordem.length); a.equal(J.proxima(null), null); a.equal(J.faseContinuar(), null); a.equal(J.d.historico.length, CL.config.historicoMax);
 });
 test('salva e retoma exatamente: letras firmes, rascunho, pista extra, seleção', () => {
   const d = disco(), J = jog(d), t = new CL.Tabuleiro(todas[7]); digitar(t, 'p1', T.semAcento(t.palavras[0].r)); t.selecionar('p2'); const c = t.cursor; t.digitar('Q'); t.abrirExtra(); J.guardarPartida(t);
@@ -150,3 +150,57 @@ test('atualização da 2.0.0 para a 2.0.1: fases feitas e presentes ficam, parti
   const J = jog(d); a.equal(J.d.v, 5); a.equal(J.d.moedas, 300); a.ok(J.feita('n1c1f1')); a.ok(!J.d.fases.n1c5f2); a.deepEqual(J.d.partidas, {}); a.equal(J.d.gratis.letra, 1); a.ok(J.d.pagos['presente:5']); a.ok(!J.d.campanhaNova);
 });
 test('cada pergunta acende letras em até 3 outras', () => todas.forEach((f) => { const t = new CL.Tabuleiro(f); t.palavras.forEach((p) => { const n = p.cel.filter((i) => t.celulas[i].liga).length; a.ok(n >= 1 && n <= CL.config.torre.ligacoes, f.id + ' ' + p.r + ': ' + n); }); }));
+
+/* ---------- lote de 27/12/2026 e desafios da semana ---------- */
+test('lote de 27/12: 5 torres novas no mundo 4, sem mexer nos mundos 1 a 3', () => {
+  const m = CL.conteudo.mundos[3]; a.equal(m.id, 'n4'); a.equal(CL.conteudo.fasesDoMundo(m), 5);
+  const r = m.capitulos.flatMap((c) => c.fases.flatMap((f) => f.palavras.map((p) => T.semAcento(p.r))));
+  ['AGUA', 'ROSA', 'EGUA', 'VERDE', 'SENNA', 'HERTZ', 'ANDES', 'INVERNO', 'RELOGIO', 'JANEIRO', 'GONZAGA', 'AZEVEDO', 'RICHTER', 'COULOMB', 'PARAGUAI', 'TITICACA', 'POTASSIO', 'SALVADOR', 'ARGENTINA', 'MEIRELLES'].forEach((x) => a.ok(r.includes(x), x));
+  a.equal(CL.conteudo.ordem.slice(0, 60).join(), CL.conteudo.mundos.slice(0, 3).flatMap((x) => x.capitulos.flatMap((c) => c.fases.map((f) => f.id))).join());
+  const J = jog(); a.ok(!J.mundoAberto(3), 'o mundo 4 abre como os outros, depois de fases do mundo 3');
+});
+test('semana: começa na segunda-feira e a torre da semana é válida por 5 anos', () => {
+  a.equal(CL.semanal.chave('2026-12-27'), '2026-12-21'); a.equal(CL.semanal.chave('2026-12-28'), '2026-12-28'); a.equal(CL.semanal.chave('2027-01-03'), '2026-12-28'); a.equal(CL.semanal.fim('2026-12-28'), '2027-01-03');
+  let k = '2026-12-28'; const tam = new Set();
+  for (let i = 0; i < 261; i++, k = CL.datas.diaMais(k, 7)) {
+    const f = CL.semanal.gerar(k); a.ok(f, k); a.equal(f.palavras.length, CL.config.semanal.linhas); a.equal(f.semanal, k); a.equal(f.id, 's' + k); tam.add(f.larg);
+    a.equal(new Set(f.palavras.map((p) => p.c)).size, f.palavras.length, k + ' temas repetidos');
+    const t = new CL.Tabuleiro(f); resolver(t); a.ok(t.completa && t.secreta.pronta, k);
+    if (i < 3) a.deepEqual(CL.semanal.gerar(k), f);
+    const m = CL.semanal.missoes(k); a.equal(m.length, CL.config.semanal.missoes); a.equal(m.filter((x) => x.desafio).length, 1); a.equal(new Set(m.map((x) => x.id)).size, m.length); a.deepEqual(CL.semanal.missoes(k), m);
+  }
+  a.deepEqual([...tam].sort(), [6, 7, 8]);
+});
+test('semana: contadores andam com as torres e zeram na semana seguinte', () => {
+  let h = '2026-12-28'; const J = jog(disco(), () => h), jogar = (f, n) => { const t = new CL.Tabuleiro(f, null, n || 2); resolver(t); return J.concluir(t); };
+  jogar(todas[0]); jogar(todas[0], 3); const c = J.semana().c;
+  a.equal(c.torres, 2); a.equal(c.novas, 1, 'rejogar não é fase nova'); a.equal(c.semDicas, 2); a.equal(c.dificil, 1); a.equal(c.dias, 1);
+  h = '2026-12-29'; jogar(CL.jogador ? todas[1] : todas[1]); a.equal(J.semana().c.dias, 2);
+  J.registrarPalavra(3); a.equal(J.semana().c.palavras, 3);
+  jogar(CL.diario.gerar(h)); a.equal(J.semana().c.diarios, 1);
+  h = '2027-01-04'; a.equal(J.semana().k, '2027-01-04'); a.equal(J.semana().c.torres, 0); a.ok(J.estadoSemana().missoes.every((m) => !m.paga));
+});
+test('semana: missões pagam uma vez, a torre paga uma vez, e o baú abre com tudo pronto', () => {
+  const h = '2026-12-28', J = jog(disco(), () => h), P = CL.config.premios, e0 = J.estadoSemana();
+  a.equal(e0.total, CL.config.semanal.missoes + 1); a.equal(e0.prontas, 0);
+  e0.missoes.forEach((m) => { J.d.semana.c[CL.semanal.MISSOES.find((x) => x.id === m.id).conta] = m.meta; });
+  const antes = J.d.moedas, r = J.conferirSemana(); a.equal(r.itens.length, e0.missoes.length); a.equal(r.bau, null, 'baú espera a torre da semana'); a.equal(J.d.moedas, antes + P.missao * e0.missoes.length);
+  a.equal(J.conferirSemana().itens.length, 0, 'missão não paga duas vezes');
+  const f = J.faseSemanal(J.semana().k), g = Object.assign({}, J.d.gratis), atual = J.d.atual, t = new CL.Tabuleiro(f, null, 2); resolver(t); const res = J.concluir(t);
+  a.ok(res.itens.some((x) => x.m === 'semanal' && x.n === P.semanal[1])); a.ok(res.itens.some((x) => x.m === 'bau' && x.n === P.bau)); a.deepEqual(res.bau.itens, CL.config.semanal.bau);
+  Object.keys(CL.config.semanal.bau).forEach((k) => a.equal(J.d.gratis[k], g[k] + CL.config.semanal.bau[k]));
+  a.equal(res.presente, null); a.equal(res.falta, null); a.equal(J.d.atual, atual, 'torre da semana não mexe no mapa'); a.ok(J.semanalFeita()); a.ok(J.estadoSemana().bau);
+  const t2 = new CL.Tabuleiro(f); resolver(t2); const r2 = J.concluir(t2); a.ok(!r2.itens.some((x) => ['semanal', 'bau', 'missao'].includes(x.m))); a.equal(r2.bau, null);
+});
+test('semana: torre começada fica guardada e a de semana passada é descartada', () => {
+  let h = '2026-12-30'; const d = disco(), J = jog(d, () => h), k = J.semana().k, f = J.faseSemanal(k), t = new CL.Tabuleiro(f, null, 2); t.digitar('Q'); J.guardarPartida(t);
+  a.equal(J.d.atual, null); const g = CL.semanal.gerar; CL.semanal.gerar = () => { throw new Error('não devia gerar de novo'); };
+  try { const K = jog(d, () => h), u = K.faseSemanal(k); a.deepEqual(u, f); a.deepEqual(new CL.Tabuleiro(u, K.d.partidas[u.id]).salvar(), t.salvar()); } finally { CL.semanal.gerar = g; }
+  h = '2027-01-05'; const K = jog(d, () => h); K.limparDiariosVelhos(); a.ok(!K.d.partidas['s' + k]);
+});
+test('atualização da 2.0.1 para a 2.1.0: progresso fica e os desafios da semana começam do zero', () => {
+  const d = disco(); new CL.Cofre(d).gravar({ v: 5, moedas: 410, pagos: { 'fase:n1c1f1': 30, 'presente:5': 1 }, fases: { n1c1f1: { q: 1, n: 2 } }, partidas: { n1c1f2: { f: [] } }, atual: 'n1c1f2', dias: {}, seq: {}, diarios: {}, cfg: {}, visto: {}, est: {}, historico: [], gratis: { letra: 2, escolher: 0, resolver: 0 } });
+  const J = jog(d); a.equal(J.d.v, 5); a.equal(J.d.moedas, 410); a.ok(J.feita('n1c1f1')); a.ok(J.d.partidas.n1c1f2); a.equal(J.d.atual, 'n1c1f2'); a.deepEqual(J.d.semanas, {});
+  const e = J.estadoSemana(); a.equal(e.prontas, 0); a.equal(e.torre, false); a.equal(J.d.gratis.letra, 2);
+});
+

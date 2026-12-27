@@ -7,6 +7,7 @@
   const novo = () => ({
     v: VERSAO, criado: Date.now(), moedas: CL.config.moedasIniciais, pagos: {}, historico: [],
     fases: {}, partidas: {}, atual: null, dias: {}, seq: { n: 0, ultimo: null, melhor: 0 }, diarios: {},
+    semana: null, semanas: {},                             // desafios da semana: contadores da semana atual e torres feitas
     cfg: { som: true, musica: true, vibra: true, idioma: 'pt-BR', nivel: 2 }, visto: {},
     gratis: { letra: 0, escolher: 0, resolver: 0 },        // dicas ganhas de presente, que não gastam moedas
     est: { palavras: 0, secretasAntes: 0, dicas: 0, gastas: 0, ganhas: 0, semDicas: 0 }
@@ -30,6 +31,8 @@
       d.v = 5;
     }
   };
+  /* Torre do dia e torre da semana não entram no mapa nem na fase em aberto. */
+  const especial = (f) => !!(f.diario || f.semanal);
   const dia = (d) => { const x = d || new Date(); return x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0'); };
   const diaMais = (k, n) => { const [a, m, d] = k.split('-').map(Number); return dia(new Date(a, m - 1, d + n)); };
 
@@ -87,8 +90,8 @@
       Object.keys(itens).forEach((k) => { this.d.gratis[k] = (this.d.gratis[k] || 0) + itens[k]; });
       return { n, itens };
     }
-    guardarPartida(tab) { this.d.partidas[tab.fase.id] = tab.salvar(); if (!tab.fase.diario) this.d.atual = tab.fase.id; this.salvar(); }
-    registrarPalavra(n) { this.d.est.palavras += n || 1; }
+    guardarPartida(tab) { this.d.partidas[tab.fase.id] = tab.salvar(); if (!especial(tab.fase)) this.d.atual = tab.fase.id; this.salvar(); }
+    registrarPalavra(n) { this.d.est.palavras += n || 1; this.semana().c.palavras += n || 1; }
 
     feita(id) { return !!this.d.fases[id]; }
     feitasNoCapitulo(c) { return c.fases.filter((f) => this.feita(f.id)).length; }
@@ -123,28 +126,74 @@
       const f = tab.fase, P = CL.config.premios, itens = [], id = f.id, nv = tab.menor;
       const antes = this._abertos();
       const add = (k, n, m, ate) => { const g = ate ? this._pagarAte(k, n, m) : this._pagar(k, n, m); if (g) itens.push({ m, n: g }); };
+      const sem = this.semana(), c = sem.c;
+      c.torres++; if (!tab.dicas) c.semDicas++; if (tab.antecipada) c.secretasAntes++; if (nv === 3) c.dificil++;
       if (f.diario) {
-        if (!this.d.diarios[f.diario]) this.d.diarios[f.diario] = { q: Date.now(), tema: f.titulo, s: f.secreta.r, dicas: tab.dicas, n: nv };
+        if (!this.d.diarios[f.diario]) { this.d.diarios[f.diario] = { q: Date.now(), tema: f.titulo, s: f.secreta.r, dicas: tab.dicas, n: nv }; c.diarios++; }
         add('diario:' + f.diario, P.diario[nv - 1], 'diario');
+      } else if (f.semanal) {
+        if (!this.d.semanas[f.semanal]) this.d.semanas[f.semanal] = { q: Date.now(), s: f.secreta.r, dicas: tab.dicas, n: nv };
+        add('semana:' + f.semanal, P.semanal[nv - 1], 'semanal');
       } else {
         const antes = this.d.fases[id];
+        if (!antes) c.novas++;
         if (!antes || antes.n < nv) this.d.fases[id] = { q: antes ? antes.q : Date.now(), dicas: tab.dicas, n: nv };
         add('fase:' + id, P.fase[nv - 1], 'fase', true);
         const p = CL.conteudo.achar(id);
         if (p.capitulo.fases.every((x) => this.feita(x.id))) add('cap:' + p.capitulo.id, P.capitulo, 'capitulo');
         if (this.feitasNoMundo(p.mundo) === CL.conteudo.fasesDoMundo(p.mundo)) add('mundo:' + p.mundo.id, P.mundo, 'mundo');
       }
-      const presente = f.diario ? null : this._presente();
+      const presente = especial(f) ? null : this._presente();
       const nova = itens.length > 0;
       if (tab.antecipada) { add('sec:' + id, P.secretaAntes, 'secretaAntes'); if (nova) this.d.est.secretasAntes++; } else add('sec:' + id, P.secreta, 'secreta');
       if (!tab.dicas) { const n = itens.length; add('limpa:' + id, P.semDicas, 'semDicas'); if (itens.length > n) this.d.est.semDicas++; }
       itens.push(...this._marcarDia());
+      sem.dias[this.hoje()] = 1; c.dias = Object.keys(sem.dias).length;
+      const semana = this._pagarSemana(); itens.push(...semana.itens);
       delete this.d.partidas[id];
-      if (!f.diario) this.d.atual = this.proxima(id) || id;
+      if (!especial(f)) this.d.atual = this.proxima(id) || id;
       this.salvar();
       const abertos = this._abertos().filter((x) => !antes.includes(x));
-      return { itens, total: itens.reduce((s, x) => s + x.n, 0), abertos, presente, falta: f.diario ? null : this.faltaPresente() };
+      return { itens, total: itens.reduce((s, x) => s + x.n, 0), abertos, presente, bau: semana.bau, falta: especial(f) ? null : this.faltaPresente() };
     }
+
+    /* ---------- desafios da semana ---------- */
+    /* Contadores da semana atual; numa semana nova, zeram. */
+    semana() {
+      const k = CL.semanal.chave(this.hoje()); let s = this.d.semana;
+      if (!s || s.k !== k) {
+        s = this.d.semana = { k, c: { torres: 0, novas: 0, diarios: 0, semDicas: 0, secretasAntes: 0, palavras: 0, dias: 0, dificil: 0 }, dias: {} };
+        Object.keys(this.d.semanas).sort().slice(0, -8).forEach((x) => { delete this.d.semanas[x]; });   // guarda só as últimas semanas
+      }
+      return s;
+    }
+    /* Estado para a tela: missões com progresso, torre e baú. */
+    estadoSemana() {
+      const s = this.semana(), pg = this.d.pagos;
+      const missoes = CL.semanal.missoes(s.k).map((m) => {
+        const paga = !!pg['missao:' + s.k + ':' + m.id], pronta = paga || (s.c[m.conta] || 0) >= m.meta;   // missão paga continua cumprida
+        return { id: m.id, meta: m.meta, feito: pronta ? m.meta : Math.min(m.meta, s.c[m.conta] || 0), pronta, paga };
+      });
+      const torre = !!this.d.semanas[s.k], prontas = missoes.filter((m) => m.pronta).length + (torre ? 1 : 0);
+      return { k: s.k, fim: CL.semanal.fim(s.k), missoes, torre, prontas, total: missoes.length + 1, bau: !!pg['bau:' + s.k] };
+    }
+    /* Paga missões cumpridas e o baú, uma vez cada. Quem chama grava. */
+    _pagarSemana() {
+      const e = this.estadoSemana(), P = CL.config.premios, itens = []; let bau = null;
+      e.missoes.forEach((m) => { if (m.pronta && !m.paga) { const n = this._pagar('missao:' + e.k + ':' + m.id, P.missao, 'missao'); if (n) itens.push({ m: 'missao', n, id: m.id }); } });
+      if (e.prontas === e.total && !e.bau) {
+        const n = this._pagar('bau:' + e.k, P.bau, 'bau'); if (n) itens.push({ m: 'bau', n });
+        const B = CL.config.semanal.bau; Object.keys(B).forEach((x) => { this.d.gratis[x] = (this.d.gratis[x] || 0) + B[x]; }); bau = { itens: B };
+      }
+      return { itens, bau };
+    }
+    /* Ao abrir a tela da semana: paga o que ficou pronto fora de uma torre (por exemplo, palavras). */
+    conferirSemana() { const r = this._pagarSemana(); if (r.itens.length) this.salvar(); return r; }
+    faseSemanal(k) {
+      const g = this.d.semanaFase; if (g && g.semanal === k) return g;
+      this.d.semanaFase = CL.semanal.gerar(k); this.salvar(); return this.d.semanaFase;
+    }
+    semanalFeita(k) { return !!this.d.semanas[k || this.semana().k]; }
     _abertos() {
       const v = [];
       CL.conteudo.mundos.forEach((m, i) => { if (this.mundoAberto(i)) v.push(m.id); m.capitulos.forEach((c, j) => { if (this.capituloAberto(i, j)) v.push(c.id); }); });
@@ -157,8 +206,8 @@
     }
     diarioFeito(k) { return !!this.d.diarios[k || this.hoje()]; }
     limparDiariosVelhos() {                   // partidas diárias de outros dias não voltam
-      const h = 'd' + this.hoje(); let mudou = false;
-      Object.keys(this.d.partidas).forEach((k) => { if (k[0] === 'd' && k !== h) { delete this.d.partidas[k]; mudou = true; } });
+      const h = 'd' + this.hoje(), s = 's' + CL.semanal.chave(this.hoje()); let mudou = false;
+      Object.keys(this.d.partidas).forEach((k) => { if ((k[0] === 'd' && k !== h) || (k[0] === 's' && k !== s)) { delete this.d.partidas[k]; mudou = true; } });
       if (mudou) this.salvar();
     }
     apagarTudo() { const cfg = this.d.cfg; this.d = novo(); this.d.cfg = cfg; this.salvar(); }

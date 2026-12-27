@@ -4,40 +4,40 @@ VAR | Árbitro de vídeo | Tem três letras | Estreou em Copas em 2018, na Rúss
 RIM | Órgão que filtra o sangue e produz a urina | Pode ter pedras | Tem formato de feijão e abriga os néfrons | Corpo humano
 SOL | A estrela que ilumina a Terra | Todos os planetas do sistema giram em torno dela | Concentra mais de 99% da massa do sistema e funde hidrogênio | Astronomia
 SOM | Onda que não se propaga no vácuo | O volume mede o quanto é alto | No espaço, ninguém ouviria o seu grito: falta ele | Física
-ARMSTRONG | Sobrenome do primeiro homem a pisar na Lua | Seu primeiro nome era Neil | Tem o mesmo sobrenome do trompetista de What a Wonderful World | Astronomia
-MARÉ | Sobe e desce por influência da Lua | Pode ser alta ou baixa | Quando está para peixe, é bom sinal; a de sizígia vem na lua nova | Natureza
-RODA | Invenção circular que revolucionou o transporte | A gigante fica no parque | Povos da antiga Mesoamérica a usavam em brinquedos, não no transporte | Invenções
-PILHA | Alimenta o controle remoto | A palito é a AAA | A de Volta empilhava discos de zinco e cobre | Invenções
-CORDA | Usada no cabo de guerra | O violão tem seis | Teoria da física que imagina partículas como fios vibrantes | Invenções
-IENE | Moeda do Japão | Tem quatro letras e três vogais | Seu símbolo é um Y cortado por dois traços | Economia
-REDE | Conjunto de computadores conectados | Na varanda, serve para descansar | Pode ser LAN, neural, social ou de pesca | Tecnologia
 CEARÁ | Estado de Fortaleza e de Jericoacoara | Quem nasce lá é cearense | Aboliu a escravidão quatro anos antes do resto do Brasil | Geografia
 ISTAMBUL | Maior cidade da Turquia | Fica entre a Europa e a Ásia | Já se chamou Bizâncio e Constantinopla | História
-POSEIDON | Deus grego dos mares | Carrega um tridente | Netuno, para os romanos; perseguiu Ulisses na volta para casa | Mitologia
-MECA | Cidade sagrada dos muçulmanos | Fica na Arábia Saudita | Orações são feitas em sua direção; abriga a Caaba | Religião
 ILHA | Terra cercada de água por todos os lados | Fernando de Noronha é formada por várias | "Nenhum homem é uma", escreveu o poeta John Donne | Natureza
-PROGRAMA | Conjunto de instruções executado pelo computador | O de TV tem apresentador | "Olá, mundo!" costuma ser o primeiro de quem aprende | Tecnologia
 HITCHCOCK | Diretor chamado de mestre do suspense | Alfred era seu primeiro nome | Aparecia de relance em seus próprios filmes, como em Os Pássaros | Cinema
-DESCARTES | Autor de "penso, logo existo" | René era seu primeiro nome | O plano com eixos x e y se chama cartesiano por causa dele | Filosofia
-MAGALHÃES | Português da primeira volta ao mundo | Dá nome a um estreito no sul do Chile | Morreu nas Filipinas, antes de completar a viagem | História
-MINGUANTE | Fase em que a parte iluminada da Lua vai diminuindo | Vem antes da nova | Nesta fase, a Lua parece um C no céu do hemisfério norte | Astronomia
 METANO | Gás que o gado libera na digestão | É formado por carbono e hidrogênio | Aquece mais que o CO2; sua fórmula é CH4 | Natureza
 PRESSÃO | Na panela, faz o feijão cozinhar mais rápido | O pneu é calibrado de acordo com ela | É medida em pascal, e Bowie a cantou com o Queen | Física
-ALAVANCA | Barra com que Arquimedes moveria o mundo | A gangorra funciona como uma | Tem fulcro, potência e resistência | Invenções
+
+# Do lote de 27/12/2026: ainda sem respostas suficientes do mesmo tamanho e de assuntos diferentes para uma torre.
+ÁFRICA | Continente onde fica o Egito | Lá vivem leões, girafas e zebras na savana | É o continente com mais países, mais de cinquenta | Geografia
+SÁBADO | Dia da semana depois da sexta-feira | Muita gente não trabalha nele | O nome vem do shabat, o dia de descanso judaico | Português
+OTTAWA | Capital do Canadá | Fica na província de Ontário | A rainha Vitória a escolheu como capital em 1857 | Geografia
+GRÉCIA | País onde surgiram os Jogos Olímpicos da Antiguidade | Atenas é a capital | Berço da democracia, tem milhares de ilhas no mar Egeu | História
+ASTANA | Capital do Cazaquistão | Fica na Ásia Central | Já se chamou Nur-Sultan e tomou o lugar de Almaty como capital em 1997 | Geografia
+CAIPIRINHA | Bebida brasileira de cachaça, limão e açúcar | Leva gelo e vai no copo baixo | A lei brasileira exige cachaça nela; com vodca, o drinque muda de nome | Culinária
+CAVAQUINHO | Pequeno instrumento de quatro cordas típico do samba | Parece um violão em miniatura | Veio de Portugal e inspirou o ukulele havaiano | Música
+MODERNISMO | Movimento artístico lançado na Semana de Arte de 1922 | Teve Tarsila do Amaral e Mário de Andrade | Seu Manifesto Antropófago propunha devorar a cultura estrangeira | Arte
+
+# Do lote de 27/12/2026, fora do tamanho da torre (3 letras, ou mais de 10). Só a pista do lote.
+# LUA | Satélite natural da Terra
+# TIL | Sinal gráfico (~) que indica som nasal
+# BIT | Menor unidade de informação na computação
+# MITOCÔNDRIA | Organela que produz energia para a célula
+# TORDESILHAS | Tratado de 1494 que dividiu as terras entre Portugal e Espanha
+# ENTOMOLOGIA | Ciência que estuda os insetos
+# FOTOSSÍNTESE | Processo em que as plantas usam luz para produzir glicose
 
 # Palavras secretas guardadas, no formato da linha "fase" dos mundos.
-fase TORRE | A de Pisa é inclinada
-fase DÉCADA | Período de dez anos
 fase BANCO | Guarda dinheiro; na praça, serve para sentar
 fase EVOLUÇÃO | Teoria sobre a mudança das espécies ao longo do tempo
 fase PRAÇA | Espaço público com bancos e coreto
-fase MEDALHA | Prêmio de ouro, prata ou bronze
 fase MIRANTE | Ponto alto de onde se admira a vista
 fase MISSÃO | Tarefa importante; a Apollo 11 foi uma
-fase TALENTO | Aptidão natural para fazer algo bem
 fase ESCRITA | Os sumérios inventaram a cuneiforme
 fase REGIÃO | O Brasil tem cinco: Norte, Sul, Nordeste...
 fase GÍRIA | Linguagem informal de um grupo
 fase LEITOR | Quem devora livros
-fase NOTURNO | Que acontece ou funciona à noite
 fase DISCO | Guarda arquivos no computador; o de vinil guarda músicas

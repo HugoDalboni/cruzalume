@@ -30,7 +30,7 @@
           <ul class="linhas">${Object.keys(d.gratis).map((k) => `<li><span>${t('presenteItens.' + k, { n: '' }).replace(/^\s*×\s*/, '')}</span><b>${d.gratis[k]}</b></li>`).join('')}</ul></section>
         <section class="bloco"><h2>${t('numeros')}</h2><div class="nums">${Object.keys(est).map((k) => `<div><b>${est[k]}</b><span>${t('est.' + k)}</span></div>`).join('')}</div></section>
         <section class="bloco"><h2>${t('historico')}</h2>${d.historico.length ? `<ul class="linhas">${d.historico.slice(0, 12).map((x) => ln(t('motivo.' + x.m) + ', ' + dataCurta(CL.datas.dia(new Date(x.q))), '+' + x.n, 1)).join('')}</ul>` : `<p>${t('historicoVazio')}</p>`}</section>
-        <section class="bloco"><h2>${t('comoGanhar')}</h2><ul class="linhas">${['fase', 'secreta', 'secretaAntes', 'semDicas', 'capitulo', 'mundo', 'diario'].map((k) => ln(t('motivo.' + k), Array.isArray(P[k]) ? P[k].join(' / ') : P[k], 1)).join('')}</ul></section>
+        <section class="bloco"><h2>${t('comoGanhar')}</h2><ul class="linhas">${['fase', 'secreta', 'secretaAntes', 'semDicas', 'capitulo', 'mundo', 'diario', 'semanal', 'missao', 'bau'].map((k) => ln(t('motivo.' + k), Array.isArray(P[k]) ? P[k].join(' / ') : P[k], 1)).join('')}</ul></section>
         <section class="bloco"><h2>${t('precos')}</h2><ul class="linhas">${[['dExtra', 'extra'], ['dLetra', 'letra'], ['dEscolher', 'escolher'], ['dResolver', 'resolver']].map(([a, b]) => ln(t(a), C.pesoDica.map((x) => x * C.custos[b]).filter((x, i, v) => v.indexOf(x) === i).join(' / '), 1)).join('')}</ul></section></main>`;
     }
   };

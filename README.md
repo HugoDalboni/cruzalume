@@ -1,6 +1,6 @@
 # Cruzalume
 
-Jogo Android de perguntas em torre, original e 100% offline. Cada fase é uma **torre de perguntas**: todas as respostas têm o mesmo número de letras, uma por andar, e cada resposta certa acende letras nas outras perguntas. São 60 fases (3 mundos, 4 capítulos por mundo, 5 fases por capítulo), 432 perguntas de campanha, cada uma com pista direta, pista extra e pista esperta, e um desafio diário com banco próprio de 121 perguntas. Cada pergunta de uma fase é de um assunto diferente (são 34 assuntos).
+Jogo Android de perguntas em torre, original e 100% offline. Cada fase é uma **torre de perguntas**: todas as respostas têm o mesmo número de letras, uma por andar, e cada resposta certa acende letras nas outras perguntas. São 65 fases (mundos 1 a 3 com 4 capítulos cada, e o mundo 4, Mirante das Novidades, que cresce a cada lote de perguntas; 5 fases por capítulo), 466 perguntas de campanha, cada uma com pista direta, pista extra e pista esperta, um desafio diário e desafios da semana com banco próprio de 121 perguntas. Cada pergunta de uma fase é de um assunto diferente (são 34 assuntos).
 
 ## Como a torre funciona
 - Cada andar é uma pergunta. Todas as respostas da torre têm o mesmo tamanho (4 a 10 letras), e a torre tem de 4 a 8 andares.
@@ -9,6 +9,13 @@ Jogo Android de perguntas em torre, original e 100% offline. Cada fase é uma **
 - A palavra secreta continua: as casas com número vermelho no canto formam a secreta, nessa ordem.
 - **Presentes:** a cada 5 fases novas concluídas o jogador ganha dicas grátis, que não gastam moedas e aparecem no botão Dica. O ritmo e os itens ficam em `config.js` (`presentes`).
 - O desafio diário também é uma torre: 6 perguntas do mesmo tamanho, cada uma de um tema diferente do banco diário.
+
+## Desafios da semana
+A semana vai de segunda a domingo, pela data do aparelho, e tudo é montado no próprio celular, sem internet (`jogo/js/nucleo/semanal.js`).
+- **Torre da semana:** 8 perguntas do banco diário, cada uma de um tema diferente, com 7, 8 ou 6 letras em rodízio. Vale 80, 100 ou 150 moedas, conforme o nível.
+- **Missões:** 3 por semana, sorteadas pela data: duas de constância (concluir torres, fases novas, desafios do dia, respostas certas, dias de jogo) e uma de habilidade (sem dicas, secreta antes do fim, nível Difícil). Cada uma paga 40 moedas na hora.
+- **Baú da semana:** com a torre e as 3 missões prontas, abre e paga 60 moedas e dicas grátis.
+- Números e itens em `config.js` (`premios.semanal`, `premios.missao`, `premios.bau` e `semanal`).
 
 ## Dificuldade
 | Nível | Pista | Dicas | Prêmio por fase |
@@ -67,7 +74,9 @@ Copie o APK, toque nele e permita "instalar apps desconhecidos" para o gerenciad
    Perguntas que ainda não entraram numa torre ficam em `conteudo-fonte/reserva.txt` (o gerador não lê esse arquivo).
 3. Rode `node --test testes/nucleo.test.js`.
 
-**Mundo novo:** crie `mundo4.txt` (primeira linha: `mundo n4 | Nome | Descrição | floresta`), gere e inclua `<script src="conteudo/n4.js"></script>` no `index.html`. O cenário pode ser `floresta`, `ceu` ou `oficina`; um cenário novo entra em `arte.js` e ganha cores em `estilo.css`.
+**Lote novo de perguntas:** acrescente um capítulo de 5 torres no fim de `mundo4.txt`. Fases já publicadas não mudam de lugar.
+
+**Mundo novo:** crie `mundo5.txt` (primeira linha: `mundo n5 | Nome | Descrição | floresta`), gere e inclua `<script src="conteudo/n5.js"></script>` no `index.html`. O cenário pode ser `floresta`, `ceu` ou `oficina`; um cenário novo entra em `arte.js` e ganha cores em `estilo.css`.
 
 **Cuidado depois de publicar:** o progresso salvo aponta para a posição das casas. Gerar de novo só muda uma fase se as perguntas dela mudarem, mas mudar uma fase embaralha a partida de quem estiver no meio dela.
 

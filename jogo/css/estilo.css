@@ -178,3 +178,14 @@ svg.presente{width:22px;height:22px;flex:none}
 @keyframes balanca{25%{transform:rotate(-12deg) scale(1.1)}75%{transform:rotate(12deg) scale(1.1)}}
 @media (prefers-reduced-motion:reduce){.casa.liberada,.casa.liberada::after,.caixa-presente,.caixa-presente svg.presente{animation:none}}
 .novidades{text-align:left;margin:4px 0 10px;padding-left:20px;list-style:disc}.novidades li{margin:3px 0;font-size:15px}.atu-estado{font-size:14.5px;margin-bottom:12px}
+/* Desafios da semana */
+.abas.muitas{gap:6px;padding-inline:8px}.abas.muitas button{font-size:11.500px;padding:6px 6px 7px;gap:3px 5px}.abas.muitas b{font-size:17px}
+.barra{display:block;height:8px;margin:6px 0 3px;border-radius:4px;background:var(--papel2);overflow:hidden}.barra u{display:block;height:100%;border-radius:4px;background:var(--lume2);transition:width .4s}
+.missoes{list-style:none;padding:0;margin:4px 0 0}.missoes li{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:10px 2px;border-top:1px solid var(--papel2)}
+.missoes b{display:block;font-size:15.500px;line-height:1.25}.missoes small{font-size:13px;opacity:.8}.missoes strong{display:flex;align-items:center;gap:4px;font:800 16px/1 var(--tit);white-space:nowrap}.missoes .moeda{width:18px;height:18px}
+.missoes li.ok strong{width:30px;height:30px;justify-content:center;border-radius:50%;background:var(--lume);color:var(--tinta)}.missoes li.ok strong .ic{width:18px;height:18px;stroke-width:3.400}.missoes li.ok .barra u{background:var(--verde,#3c9d5d)}
+.bau{display:flex;gap:14px;align-items:center}.bau svg.presente{width:56px;height:56px;flex:none}.bau h2{margin-bottom:4px}.bau p{font-size:15px;line-height:1.3}.bau>div{flex:1;min-width:0}
+.bau.aberto{background:#fff3d6;box-shadow:inset 0 0 0 2px var(--lume2)}.bau.aberto svg.presente{animation:balanca 1.400s ease-in-out 2}
+.topo .redondo+.redondo{margin-left:-2px}
+@media (prefers-reduced-motion:reduce){.bau.aberto svg.presente{animation:none}}
+

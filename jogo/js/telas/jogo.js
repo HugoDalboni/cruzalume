@@ -7,6 +7,7 @@
 
   function abrir(d) {
     if (d.diario) { const fase = CL.jogador.faseDiaria(d.diario); return { fase, nome: t('diario'), rotulo: fase.titulo, cena: 'oficina' }; }
+    if (d.semanal) { const fase = CL.jogador.faseSemanal(d.semanal); return { fase, nome: t('semanaTorre'), rotulo: fase.titulo, cena: 'ceu' }; }
     const p = CL.conteudo.achar(d.id), n = CL.conteudo.ordem.filter((x) => x.startsWith(p.mundo.id + 'c')).indexOf(d.id) + 1;
     return { fase: p.fase, nome: p.mundo.nome, rotulo: t('fase', { n }) + ', ' + p.capitulo.nome, cena: p.mundo.cena };
   }
@@ -48,7 +49,7 @@
       if (!v.nivel) { v.nivel = 1; J().salvar(); trocarNivel(ajuda); } else ajuda();
     },
     sair() { if (obs) obs.disconnect(); document.removeEventListener('keydown', fisico); if (tab && !tab.completa) J().guardarPartida(tab); tab = null; },
-    voltar() { if (escolhendo) { cancelarEscolha(true); return; } if (info.fase.diario) U.ir('diario'); else U.ir('mapa', { id: info.fase.id }); }
+    voltar() { if (escolhendo) { cancelarEscolha(true); return; } if (info.fase.diario) U.ir('diario'); else if (info.fase.semanal) U.ir('semana'); else U.ir('mapa', { id: info.fase.id }); }
   };
 
   function medir() {
@@ -83,7 +84,7 @@
     lp.querySelectorAll('i').forEach((e) => { e.className = tab.palavra(e.dataset.p).pronta ? 'on' : ''; });
     U.$('.pista', r).classList.toggle('mais', !!tab.extras[a.id]);
     const cab = a.secreta ? t('secreta') + ', ' + t('letras', { n: a.cel.length }) : `Nº ${a.num}, ${t('letras', { n: a.cel.length })}`;
-    U.$('#pista').innerHTML = `<small>${a.secreta || tab.torre ? '' : `<u class="${a.d}" role="img" aria-label="${t(a.d === 'H' ? 'horizontal' : 'vertical')}"></u>`}<span>${U.esc(cab)}</span>${!a.secreta && tab.nivel < 3 && !info.fase.diario ? `<b class="assunto">${U.esc(a.cat)}</b>` : ''}${a.pronta ? A.icone('certo') : ''}</small><p>${U.esc(tab.pista(a))}</p>${tab.extras[a.id] ? `<p class="extra">${U.esc(tab.pistaExtra(a))}</p>` : ''}`;
+    U.$('#pista').innerHTML = `<small>${a.secreta || tab.torre ? '' : `<u class="${a.d}" role="img" aria-label="${t(a.d === 'H' ? 'horizontal' : 'vertical')}"></u>`}<span>${U.esc(cab)}</span>${!a.secreta && tab.nivel < 3 && !info.fase.diario && !info.fase.semanal ? `<b class="assunto">${U.esc(a.cat)}</b>` : ''}${a.pronta ? A.icone('certo') : ''}</small><p>${U.esc(tab.pista(a))}</p>${tab.extras[a.id] ? `<p class="extra">${U.esc(tab.pistaExtra(a))}</p>` : ''}`;
     CL.ajustarPista();
   }
 

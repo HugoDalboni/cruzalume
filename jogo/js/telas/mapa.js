@@ -37,7 +37,7 @@
       }).join('');
       const ant = M[mundo - 1], falta = ant ? CL.config.fasesParaMundo - J.feitasNoMundo(ant) : 0;
       r.innerHTML = `${U.topo(t('mapa'), t('progressoGeral', { a: J.feitasTotal(), b: CL.conteudo.ordem.length }))}
-        <nav class="abas" role="tablist">${abas}</nav>
+        <nav class="abas${M.length > 3 ? ' muitas' : ''}" role="tablist">${abas}</nav>
         <main class="mundo"><div class="faixa">${A.cena(m.cena)}<div><h1>${U.esc(m.nome)}</h1><p>${U.esc(m.sobre)}</p></div></div>
         <button class="nivel" id="nv"><span>${t('nivel')}</span><b>${t('nomesNivel')[J.d.cfg.nivel - 1]}</b>${A.icone('dir')}</button>
         ${aberto ? '' : `<div class="trava">${A.icone('cadeado')}<b>${U.esc(t('fechadoMundo', { n: fases(falta), m: ant.nome }))}</b></div>`}${caps}<div class="fim-mapa"></div></main>`;

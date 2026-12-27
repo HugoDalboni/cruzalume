@@ -27,6 +27,7 @@
     ajustes: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>',
     trofeu: '<path d="M8 4h8v6a4 4 0 0 1-8 0V4zM8 6H4c0 3 1.500 5 4 5M16 6h4c0 3-1.500 5-4 5M12 14v4M8 20h8"/>',
     dia: '<rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M8 3v4M16 3v4"/>',
+    semana: '<rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M8 3v4M16 3v4M12 12.300l1.200 2.400 2.600.3-1.900 1.800.5 2.600-2.400-1.300-2.400 1.300.5-2.600-1.900-1.800 2.600-.3z"/>',
     apagar: '<path d="M9 6h11v12H9l-6-6 6-6zM12.500 9.500l5 5M17.500 9.500l-5 5"/>',
     cadeado: '<rect x="5" y="11" width="14" height="9" rx="2.500"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>', certo: '<path d="M5 13l4.500 4.500L19 7"/>', fechar: '<path d="M6 6l12 12M18 6L6 18"/>'
   };

@@ -19,3 +19,19 @@ jobs:
         working-directory: android
       - uses: actions/upload-artifact@v4
         with: { name: cruzalume-apk, path: android/app/build/outputs/apk/debug/*.apk }
+  telas:
+    # Joga de verdade num Chrome de celular, com toques, e guarda fotos das telas.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node ferramentas/gerar.js
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: python testes/telas.py fotos
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: fotos-das-telas, path: fotos, if-no-files-found: ignore }
+

@@ -1,0 +1,45 @@
+mundo n4 | Mirante das Novidades | Torres novas de todos os assuntos, a cada lote | ceu
+
+# Cada fase é uma torre: todas as respostas com o mesmo número de letras (4 a 10), de 4 a 8 perguntas.
+# Lote de 27/12/2026: 20 perguntas do lote, completadas com perguntas da reserva do mesmo tamanho.
+
+capitulo Brisa de Dezembro
+fase DÉCADA | Período de dez anos
+ÁGUA | Líquido de fórmula H2O | Cobre cerca de 70% da superfície da Terra | Fica mais densa a 4 °C, por isso o gelo boia sobre ela | Química
+ROSA | Guimarães ___, autor de Grande Sertão: Veredas | Também é uma flor com espinhos | Sobrenome do mineiro que criou Riobaldo e Diadorim | Literatura
+ÉGUA | Feminino de cavalo | O filhote dela é o potro | A mula nasce do cruzamento dela com o jumento | Animais
+MARÉ | Sobe e desce por influência da Lua | Pode ser alta ou baixa | Quando está para peixe, é bom sinal; a de sizígia vem na lua nova | Natureza
+RODA | Invenção circular que revolucionou o transporte | A gigante fica no parque | Povos da antiga Mesoamérica a usavam em brinquedos, não no transporte | Invenções
+IENE | Moeda do Japão | Tem quatro letras e três vogais | Seu símbolo é um Y cortado por dois traços | Economia
+REDE | Conjunto de computadores conectados | Na varanda, serve para descansar | Pode ser LAN, neural, social ou de pesca | Tecnologia
+MECA | Cidade sagrada dos muçulmanos | Fica na Arábia Saudita | Orações são feitas em sua direção; abriga a Caaba | Religião
+fase TORRE | A de Pisa é inclinada
+VERDE | Cor da mistura de azul com amarelo | É a cor das folhas | Na bandeira do Brasil, é a cor do retângulo de fundo | Arte
+SENNA | Sobrenome de Ayrton, tricampeão mundial de Fórmula 1 | Comemorava as vitórias com a bandeira do Brasil | Venceu seis vezes em Mônaco e morreu em Ímola, em 1994 | Esportes
+HERTZ | Unidade de medida de frequência | Seu símbolo é Hz | Nome do alemão que provou a existência das ondas de rádio | Física
+ANDES | Cordilheira que acompanha o oeste da América do Sul | Lá fica o Aconcágua | Os incas ergueram Machu Picchu numa de suas montanhas | Geografia
+PILHA | Alimenta o controle remoto | A palito é a AAA | A de Volta empilhava discos de zinco e cobre | Química
+CORDA | Usada no cabo de guerra | O violão tem seis | Teoria da física que imagina partículas como fios vibrantes | Invenções
+fase NOTURNO | Que acontece ou funciona à noite
+INVERNO | Estação mais fria do ano | No Sul do Brasil, às vezes traz neve | No hemisfério sul, começa no solstício de junho | Natureza
+RELÓGIO | Aparelho usado no pulso para ver as horas | Pode ser de ponteiros ou digital | O de sol marca a hora pela sombra de uma haste | Invenções
+JANEIRO | Primeiro mês do ano | Tem 31 dias | Homenageia Jano, deus romano de duas faces | Mitologia
+GONZAGA | Sobrenome do Rei do Baião, cantor de Asa Branca | Tocava sanfona de chapéu de couro | Sobrenome de Luiz, o pernambucano de Exu que levou o forró ao país | Música
+AZEVEDO | Sobrenome do autor de O Cortiço | Aluísio era seu primeiro nome | Sobrenome do maranhense que liderou o naturalismo no romance brasileiro | Literatura
+RICHTER | Escala criada em 1935 para medir a magnitude de terremotos | Leva o nome do sismólogo americano Charles | Cada ponto a mais nela é um tremor dez vezes maior na amplitude | Ciência
+COULOMB | Unidade de carga elétrica no Sistema Internacional | Seu símbolo é a letra C | Nome do francês que mediu a força entre cargas com uma balança de torção | Física
+fase TALENTO | Aptidão natural para fazer algo bem
+PARAGUAI | País sul-americano sem litoral, com capital em Assunção | Divide com o Brasil a usina de Itaipu | Além do espanhol, tem o guarani como idioma oficial | Geografia
+TITICACA | Lago navegável entre o Peru e a Bolívia | Fica a mais de 3.800 metros de altitude | Os uros vivem em ilhas flutuantes de junco feitas sobre ele | Natureza
+POTÁSSIO | Elemento químico de símbolo K | A banana é rica nele | Metal tão reativo que pega fogo em contato com a água | Química
+SALVADOR | Primeira capital do Brasil | Fica na Bahia | Foi a sede do governo-geral da colônia de 1549 a 1763 | História
+POSEIDON | Deus grego dos mares | Carrega um tridente | Netuno, para os romanos; perseguiu Ulisses na volta para casa | Mitologia
+PROGRAMA | Conjunto de instruções executado pelo computador | O de TV tem apresentador | "Olá, mundo!" costuma ser o primeiro de quem aprende | Tecnologia
+ALAVANCA | Barra com que Arquimedes moveria o mundo | A gangorra funciona como uma | Tem fulcro, potência e resistência | Invenções
+fase MEDALHA | Prêmio de ouro, prata ou bronze
+ARGENTINA | País do tango, com capital em Buenos Aires | Maior rival do Brasil no futebol | O nome vem da palavra latina para prata | Geografia
+MEIRELLES | Sobrenome do diretor do filme Cidade de Deus | Fernando era seu primeiro nome | Sobrenome do brasileiro que dirigiu Dois Papas e O Jardineiro Fiel | Cinema
+ARMSTRONG | Sobrenome do primeiro homem a pisar na Lua | Seu primeiro nome era Neil | Tem o mesmo sobrenome do trompetista de What a Wonderful World | História
+DESCARTES | Autor de "penso, logo existo" | René era seu primeiro nome | O plano com eixos x e y se chama cartesiano por causa dele | Filosofia
+MAGALHÃES | Português da primeira volta ao mundo | Dá nome a um estreito no sul do Chile | Morreu nas Filipinas, antes de completar a viagem | Mar e navios
+MINGUANTE | Fase em que a parte iluminada da Lua vai diminuindo | Vem antes da nova | Nesta fase, a Lua parece um C no céu do hemisfério norte | Astronomia
