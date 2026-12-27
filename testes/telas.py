@@ -74,7 +74,7 @@ with sync_playwright() as pw:
     ok(moedas(g) == 30 + g.evaluate("CL.jogador.d.historico.reduce((s,x)=>s+x.n,0)"), 'moedas somam com o histórico'); ok(g.locator('.fichas i').all_inner_texts() == list(f['secreta']['r']), 'mostra a palavra secreta')
     g.tap('#prox'); ok(g.evaluate("CL.jogador.d.atual") == 'n1c1f2', 'próxima fase abre a 2')
     # secreta antecipada, digitando na bandeja
-    f = g.evaluate("CL.conteudo.achar('n1c1f2').fase"); g.tap('[data-sec]'); [g.tap(f'.tc[data-k="{x}"]') for x in f['secreta']['r']]; g.wait_for_timeout(100)
+    f = g.evaluate("CL.conteudo.achar('n1c1f2').fase"); g.tap('[data-sec]'); [g.tap(f'.tc[data-k="{x}"]') for x in g.evaluate(SEM, f['secreta']['r'])]; g.wait_for_timeout(100)
     ok('pronta' in g.get_attribute('[data-sec]', 'class') and g.locator('.casa.firme').count() == len(f['secreta']['r']), 'secreta adivinhada acende na grade'); foto(g, '09-secreta')
     resolver_fase(g, f); ok('Secreta adivinhada antes' in g.inner_text('.ganhos'), 'bônus da secreta')
     ok(g.locator('.abriu').count() == 0, 'capítulo 2 ainda fechado'); g.tap('#sair'); ok(tela(g) == 'mapa', 'volta ao mapa'); ok(g.locator('[data-f=n1c2f1]').is_disabled(), 'fase bloqueada não abre')
