@@ -179,7 +179,7 @@ svg.presente{width:22px;height:22px;flex:none}
 @media (prefers-reduced-motion:reduce){.casa.liberada,.casa.liberada::after,.caixa-presente,.caixa-presente svg.presente{animation:none}}
 .novidades{text-align:left;margin:4px 0 10px;padding-left:20px;list-style:disc}.novidades li{margin:3px 0;font-size:15px}.atu-estado{font-size:14.5px;margin-bottom:12px}
 /* Desafios da semana */
-.abas.muitas{gap:6px;padding-inline:8px}.abas.muitas button{font-size:11.500px;padding:6px 6px 7px;gap:3px 5px}.abas.muitas b{font-size:17px}
+.abas.muitas{gap:6px;padding-inline:8px}.abas.muitas button{padding:7px 7px 8px;gap:3px 5px}.abas.muitas span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.abas.muitas b{font-size:17px}
 .barra{display:block;height:8px;margin:6px 0 3px;border-radius:4px;background:var(--papel2);overflow:hidden}.barra u{display:block;height:100%;border-radius:4px;background:var(--lume2);transition:width .4s}
 .missoes{list-style:none;padding:0;margin:4px 0 0}.missoes li{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:10px 2px;border-top:1px solid var(--papel2)}
 .missoes b{display:block;font-size:15.500px;line-height:1.25}.missoes small{font-size:13px;opacity:.8}.missoes strong{display:flex;align-items:center;gap:4px;font:800 16px/1 var(--tit);white-space:nowrap}.missoes .moeda{width:18px;height:18px}

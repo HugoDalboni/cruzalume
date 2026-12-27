@@ -19,7 +19,9 @@
     },
     montar(r) {
       const J = CL.jogador, M = CL.conteudo.mundos, m = M[mundo], aberto = J.mundoAberto(mundo), prox = J.faseContinuar();
-      const abas = M.map((x, i) => `<button role="tab" aria-selected="${i === mundo}" data-m="${i}">${J.mundoAberto(i) ? `<b>${i + 1}</b>` : A.icone('cadeado')}<span>${U.esc(x.nome)}</span><i><u style="width:${100 * J.feitasNoMundo(x) / CL.conteudo.fasesDoMundo(x)}%"></u></i></button>`).join('');
+      /* Com mais de 3 mundos, a aba mostra só a primeira palavra do nome; o nome inteiro fica na faixa do mundo. */
+      const curto = (x) => (M.length > 3 ? x.nome.split(' ')[0] : x.nome);
+      const abas = M.map((x, i) => `<button role="tab" aria-selected="${i === mundo}" aria-label="${U.esc(x.nome)}" data-m="${i}">${J.mundoAberto(i) ? `<b>${i + 1}</b>` : A.icone('cadeado')}<span>${U.esc(curto(x))}</span><i><u style="width:${100 * J.feitasNoMundo(x) / CL.conteudo.fasesDoMundo(x)}%"></u></i></button>`).join('');
       let n = 0;
       const caps = m.capitulos.map((c, j) => {
         const ab = J.capituloAberto(mundo, j), feitas = J.feitasNoCapitulo(c), H = TOPO + PASSO * 5, inv = j % 2;

@@ -93,7 +93,7 @@ with sync_playwright() as pw:
     g.evaluate("CL.ui.ir('inicio')"); g.tap('[data-ir=semana]'); ok(tela(g) == 'semana' and g.locator('.missoes li').count() == 3, 'semana mostra 3 missões'); foto(g, '17a-semana')
     g.tap('#jogarS'); f = g.evaluate("CL.jogador.faseSemanal(CL.jogador.semana().k)"); ok(tela(g) == 'jogo' and g.locator('.andar').count() == 8, 'torre da semana tem 8 andares'); foto(g, '17b-semana-jogo'); resolver_fase(g, f)
     ok('Torre da semana' in g.inner_text('.ganhos'), 'torre da semana paga'); g.tap('#sair'); ok(tela(g) == 'semana' and g.locator('#jogarS').count() == 0, 'torre da semana não paga de novo'); foto(g, '17c-semana-feita')
-    g.evaluate("CL.ui.ir('inicio')"); ok('feitos' in g.inner_text('[data-ir=semana]') or 'Baú' in g.inner_text('[data-ir=semana]'), 'início mostra o progresso da semana'); g.tap('.topo [data-ir=premios]'); ok(tela(g) == 'premios', 'troféu do início abre os prêmios')
+    g.evaluate("CL.ui.ir('inicio')"); ok('feitos' in g.inner_text('[data-ir=semana]') or 'Baú' in g.inner_text('[data-ir=semana]'), 'início mostra o progresso da semana'); g.tap('.topo [data-ir=premios]'); ok(tela(g) == 'premios', 'troféu do início abre os prêmios'); m = moedas(g)
     v = g.evaluate("()=>{const s=new Set();for(let i=0;i<150;i++)s.add(JSON.stringify(CL.diario.gerar('2026-12-22')));for(let i=0;i<150;i++)s.add(JSON.stringify(CL.gerador.montar(['MINOTAURO','HAWKING','CHILE','MOUSE','VAR'],{semente:9,tentativas:40}))+'#');return s.size}"); ok(v == 2, 'mesma data gera sempre o mesmo tabuleiro')
     # ajustes persistem
     g.evaluate("CL.ui.ir('ajustes')"); [g.tap(f'[data-c={k}]') for k in ('som', 'musica', 'vibra')]; foto(g, '18-ajustes')
